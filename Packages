@@ -1452,16 +1452,16 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.app.donk
-Version: 1.3
+Version: 1.4
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.app.donk
 Replaces: com.custom.app.donk
 Filename: ./debs/no_download/protected.deb
-Size: 51232
-MD5sum: 79860da2ad5091ad98454dac12ac2223
-SHA1: 557e13b92e8c5e38f961c3fc5718a29ee659b4d8
-SHA256: 66f71ecb4adeb94e40729dc8ad29db175aa7b95636c4f511fe16011150e11950
+Size: 60052
+MD5sum: 7ad0a0e5723ee49f7e5ee39c05c2ddb8
+SHA1: cd4d96fdfb4f72fdd4c9dc218beffd78cbcbd110
+SHA256: d7f90e6abb4826706ab993fce5dec868713f84a0d679957fa405885c2ea36cad
 Section: 软件精简
 Description: 去除酷安开屏及贴间广告
  - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与搜索圆钮
@@ -1475,16 +1475,16 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.app.donk
-Version: 1.3
+Version: 1.4
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.app.donk
 Replaces: com.custom.app.donk
 Filename: ./debs/no_download/protected.deb
-Size: 51172
-MD5sum: d948ba12042ead23230312b712bfc285
-SHA1: ab3af87371a54be4b45f3fb8b60fef358c55310a
-SHA256: a35b917d9ba04214bbaea1da10e5bd977fa42f880f8014887087840cdb46f3f0
+Size: 60172
+MD5sum: 4abe3e22de6c9eb2eb1cca4612773fb0
+SHA1: 588b9db5409bebdd43521703374eb5be1c3a2c5d
+SHA256: e2c419a5df0faa2b74df023a884894044c160b1a7fec405004a047bdf6d288cf
 Section: 软件精简
 Description: 去除酷安开屏及贴间广告
  - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与搜索圆钮
@@ -1674,16 +1674,16 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.dingtalk.donk
-Version: 1.4
+Version: 1.6
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.dingtalk.donk
 Replaces: com.custom.dingtalk.donk
 Filename: ./debs/no_download/protected.deb
-Size: 11652
-MD5sum: b7553c4cdf607495b4044988891caf13
-SHA1: 3a87c51f0de4604c2755f48c90ec6e516c0ae4ca
-SHA256: 8a739d90a8d526db36dbefdd20dc1e0250d71301f14c7e3f8369fb712846dc4b
+Size: 104276
+MD5sum: ddfe5268873aa7407b63d393b535e6e0
+SHA1: 54ef219e4943b6183180e56cdd44ac83862d1cd7
+SHA256: 2fc4d5fe0c3a0b140de0c3723a2f2d87e49683f38a16ced927c5f59dc39d929b
 Section: 软件增强
 Description: 个人自用小布丁
  - 解决钉钉在分组的同时，可以默认进入消息列而不是分组列
@@ -1699,16 +1699,16 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.dingtalk.donk
-Version: 1.4
+Version: 1.6
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.dingtalk.donk
 Replaces: com.custom.dingtalk.donk
 Filename: ./debs/no_download/protected.deb
-Size: 11636
-MD5sum: 24614ee04ef0a96ee1e86f2b866cad7a
-SHA1: 91ede6684dbbaf1ec830c7817a31ff6dc56a60af
-SHA256: 8d994d307c4d64e693a5050d5e1fbecf281dd9e78f4866904978b4f9d6972053
+Size: 104580
+MD5sum: fde2db362419a470302ba18c288b668a
+SHA1: f07b5239e79cf959ccdb6e91ec43ff01711f23ff
+SHA256: 4c6d4843170dd95ed719fed9f5e282f1dd4594b038fc29e854828ac054bf9cdc
 Section: 软件增强
 Description: 个人自用小布丁
  - 解决钉钉在分组的同时，可以默认进入消息列而不是分组列
@@ -1858,41 +1858,16 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.iphoneclient.donk
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.iphoneclient.donk
-Replaces: com.custom.iphoneclient.donk
-Filename: ./debs/no_download/protected.deb
-Size: 39428
-MD5sum: 3742a1a76f3771c4a23f4428490a8887
-SHA1: 401968319ff62246a4b3205164a84713a624815b
-SHA256: 801827b34dabd139faf16bd4b5f6952919ec6eab012999940b0a0397391f69d6
-Section: 软件精简
-Description: 去除原生底栏，替换为磨砂悬浮底栏与搜索圆钮
- - 长按右上角“+”号可快捷跳转至底栏“我的”
- - 开启去广告，净化首页信息流、搜索页卡片与浮层
- - 隐藏全部按钮时，圆钮自动放大为宽搜索条
- - 双指长按/双击呼出设置面板
- - 无独立设置页面，安装完成立即生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: AlipayLite精简-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.iphoneclient.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.iphoneclient.donk
-Version: 1.1
+Version: 1.2
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.iphoneclient.donk
 Replaces: com.custom.iphoneclient.donk
 Filename: ./debs/no_download/protected.deb
-Size: 39580
-MD5sum: 848089b255023063ed411573a4af614a
-SHA1: a6da045ea0988c13e1cc5ff1b94548bfb7421aab
-SHA256: a6fde5db396cbf9884e58f4abd5f538aa439345c7f773fd45f42f99a9f4b436e
+Size: 66484
+MD5sum: e65fa414a6d55f6dd0452cad34abf4b2
+SHA1: c8af62927951caa6cf53ab020c92a76ba0689154
+SHA256: 696cf7950e460e4e2e826e7c2e1d8e24e6b8466afbef3125e245bf5b3f937fc1
 Section: 软件精简
 Description: 去除原生底栏，替换为磨砂悬浮底栏与搜索圆钮
  - 长按右上角“+”号可快捷跳转至底栏“我的”
@@ -1904,6 +1879,31 @@ Description: 去除原生底栏，替换为磨砂悬浮底栏与搜索圆钮
 Author: donk
 Name: AlipayLite精简-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.iphoneclient.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.iphoneclient.donk
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.iphoneclient.donk
+Replaces: com.custom.iphoneclient.donk
+Filename: ./debs/no_download/protected.deb
+Size: 66144
+MD5sum: 439760dae01eb7e9d764636bd4ace624
+SHA1: 9b6e6259e42e22bb2a0b7a27399ff20c332bb13f
+SHA256: 38e7798e3683a2cba69b5ee12a111c34a2d52295964845b3ec1e661cdc644d23
+Section: 软件精简
+Description: 去除原生底栏，替换为磨砂悬浮底栏与搜索圆钮
+ - 长按右上角“+”号可快捷跳转至底栏“我的”
+ - 开启去广告，净化首页信息流、搜索页卡片与浮层
+ - 隐藏全部按钮时，圆钮自动放大为宽搜索条
+ - 双指长按/双击呼出设置面板
+ - 无独立设置页面，安装完成立即生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: AlipayLite精简-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.iphoneclient.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2039,47 +2039,99 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.kssmk
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.kssmk
-Replaces: com.custom.kssmk
-Filename: ./debs/no_download/protected.deb
-Size: 9988
-MD5sum: 855bc6a15d24998ce9667182f759a22e
-SHA1: 583856bc93fae4bcb5ed53cf786235e1faae83be
-SHA256: 21f95b500425c78a6a59492678a868dcf6591c4d78169ae283e033892d263b63
-Section: 软件精简
-Description: 去除开屏广告和启动弹窗
- - 长按底部可隐藏底部tab栏
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 鹿路通精简-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.kssmk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.kssmk
-Version: 1.1
+Package: com.custom.kssmk.donk
+Version: 1.2
 Architecture: iphoneos-arm64
 Maintainer: donk
-Conflicts: com.custom.kssmk
-Replaces: com.custom.kssmk
+Conflicts: com.custom.kssmk.donk
+Replaces: com.custom.kssmk.donk
 Filename: ./debs/no_download/protected.deb
-Size: 9980
-MD5sum: 6732ae2d84d25ce848abf90fe17ccc9e
-SHA1: 3b5e707d1d161e71d1b931e185fda8b2d9db20f9
-SHA256: 2ed263c114dcf11646d8abe43443999bfd6b24bc236ec38259d25a9e490cf72f
+Size: 36560
+MD5sum: c9c82258f3352f081bc70e69d9672e5a
+SHA1: 5c68b5cbfd422d27eed57d633096e91dbd2b7604
+SHA256: a63fec2bcfd6764214fa7325e8e86ba59499d0a7850da3ca526a6c8c4c9c9b27
 Section: 软件精简
-Description: 去除开屏广告和启动弹窗
- - 长按底部可隐藏底部tab栏
+Description: 昆山生活悬浮底栏：胶囊磨砂栏配左侧搜索，启动弹窗默认去除。
+ - 悬浮切换：点按走官方链，五页切换与原生一致
+ - 按钮自选：双指长按开面板，五槽和搜索开关自选
+ - 图标标题：图标手绘，标题读原生，选中黄底高亮
  - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 鹿路通精简-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.kssmk.json
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.kssmk.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.kssmk.donk
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.kssmk.donk
+Replaces: com.custom.kssmk.donk
+Filename: ./debs/no_download/protected.deb
+Size: 36856
+MD5sum: 6d58f0a5f8066dc3c45870378ff88002
+SHA1: f0a8d3b33e05528b4e5a6a805f72a875a1e738f4
+SHA256: 03bc82774c70b8fcc644ea435f4b78bad276071dfa4593c77a8226bcdf837f7e
+Section: 软件精简
+Description: 昆山生活悬浮底栏：胶囊磨砂栏配左侧搜索，启动弹窗默认去除。
+ - 悬浮切换：点按走官方链，五页切换与原生一致
+ - 按钮自选：双指长按开面板，五槽和搜索开关自选
+ - 图标标题：图标手绘，标题读原生，选中黄底高亮
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 鹿路通精简-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.kssmk.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.mihome.donk
+Version: 1.3
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.mihome.donk
+Replaces: com.custom.mihome.donk
+Filename: ./debs/no_download/protected.deb
+Size: 44872
+MD5sum: 97a4ec070676aab6a213f8d7d1c03f93
+SHA1: cc8fd98d45c53915ffebf266d45d9973a21615e3
+SHA256: cde9c597bf50f5152bbda72b3b01b2f8371b8eb9e38663d025a99de60b02d241
+Section: 软件精简
+Description: 给米家换一条磨砂悬浮底栏
+ - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与消息圆钮
+ - 自动唤醒摄像头：每次切换到首页自动唤醒摄像头播放，打开即可看监控
+ - 快捷设置面板：双指长按呼出设置，支持自定义底栏各按钮显隐、冷启动默认进首页、隐藏所有底栏
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 米家净化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.mihome.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.mihome.donk
+Version: 1.3
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.mihome.donk
+Replaces: com.custom.mihome.donk
+Filename: ./debs/no_download/protected.deb
+Size: 44920
+MD5sum: afcf79a43902c3c247fd57dfe7e49519
+SHA1: 484d17c2dd248b16b5b371f8f1fb67971a4f622c
+SHA256: d4c5e1dbff6890dd374392a7c7390c8b1fcc25464d5954f3adbfadc6b75d0bae
+Section: 软件精简
+Description: 给米家换一条磨砂悬浮底栏
+ - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与消息圆钮
+ - 自动唤醒摄像头：每次切换到首页自动唤醒摄像头播放，打开即可看监控
+ - 快捷设置面板：双指长按呼出设置，支持自定义底栏各按钮显隐、冷启动默认进首页、隐藏所有底栏
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 米家净化-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.mihome.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2127,47 +2179,55 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.netdisk
-Version: 1.0
+Package: com.custom.netdisk.donk
+Version: 1.5
 Architecture: iphoneos-arm64e
-Maintainer: lym
-Conflicts: com.custom.netdisk
-Replaces: com.custom.netdisk
+Maintainer: donk
+Conflicts: com.custom.netdisk.donk
+Replaces: com.custom.netdisk.donk
 Filename: ./debs/no_download/protected.deb
-Size: 10804
-MD5sum: 6df18f7ba3b42848438c946cc3d202c3
-SHA1: 114b576225014b5f6b0a05eff4d99c8b466e0824
-SHA256: 6cf2c5ee07d08c571f41e4f00aee224d3a12119e20ee826bb12b25d805ceb2a6
+Size: 90916
+MD5sum: 8b5f7631e46718c4ac47404aacac7c3e
+SHA1: 77f69af8f5e44f0ef776452c6e39890a910541ad
+SHA256: 435b1de0fd19af5b5287ea55aac4f8d09331930c8139e99c70a8d05def951bfa
 Section: 软件精简
-Description: 只保留“文件”和“我的”两个tab栏
- - 默认去除其它无用底栏
+Description: 百度网盘悬浮底栏与净化：去广告、文件导出、检测屏蔽合一。
+ - 悬浮底栏：胶囊磨砂定槽对位，点中先亮，二级页自动隐藏
+ - 页面净化：去开屏、SVIP卡与浮层推广，收拢不留空白
+ - 文件导出：传输列表行内导出，一键系统分享
+ - 检测屏蔽：拦截越狱检测，计数中文可查
+ - 个性设置：日月开关、震动等级、恢复上次页
  - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: lym
-Name: 百度网盘精简底栏-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.netdisk.json
+Author: donk
+Name: 百毒网盘净化-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.netdisk.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.netdisk
-Version: 1.0
+Package: com.custom.netdisk.donk
+Version: 1.5
 Architecture: iphoneos-arm64
-Maintainer: lym
-Conflicts: com.custom.netdisk
-Replaces: com.custom.netdisk
+Maintainer: donk
+Conflicts: com.custom.netdisk.donk
+Replaces: com.custom.netdisk.donk
 Filename: ./debs/no_download/protected.deb
-Size: 10792
-MD5sum: 935cadf584a934abc49b3e0e3b774d2e
-SHA1: ca32f80c574f676e1595ae2f0d01b5d7223e8801
-SHA256: 664087ac4dc4306bb452d479fcfc723781e470d8d9bd760c7d030b1f2848edcf
+Size: 91052
+MD5sum: 51b37a01d1814e8f2a213797c68c1ee4
+SHA1: 25ee457642c146bd9b5c939cce69c83616c10bdb
+SHA256: bcfa9eb26d75f3c405b7afe0bbe962189caed0781a1f7ad07be846b668110da6
 Section: 软件精简
-Description: 只保留“文件”和“我的”两个tab栏
- - 默认去除其它无用底栏
+Description: 百度网盘悬浮底栏与净化：去广告、文件导出、检测屏蔽合一。
+ - 悬浮底栏：胶囊磨砂定槽对位，点中先亮，二级页自动隐藏
+ - 页面净化：去开屏、SVIP卡与浮层推广，收拢不留空白
+ - 文件导出：传输列表行内导出，一键系统分享
+ - 检测屏蔽：拦截越狱检测，计数中文可查
+ - 个性设置：日月开关、震动等级、恢复上次页
  - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: lym
-Name: 百度网盘精简底栏-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.netdisk.json
+Author: donk
+Name: 百毒网盘净化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.netdisk.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2258,6 +2318,56 @@ Description: 去除底部“分享”和“发现”以及“种出好运”浮�
 Author: donk
 Name: 起点精简底栏-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.qdreaderappstore.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.qdreaderappstore.donk
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.qdreaderappstore.donk
+Replaces: com.custom.qdreaderappstore.donk
+Filename: ./debs/no_download/protected.deb
+Size: 80244
+MD5sum: 07e785941c39805edd8cfeb8d0793200
+SHA1: 6237302d518f259dd563ddb99031ec24668666cd
+SHA256: b864e2785da85733215b553d80defb84d69311279d4937f85b7d2cdd2c673719
+Section: 软件精简
+Description: 起点读书悬浮底栏与净化插件，界面清爽，找书顺手。
+ - 底栏：胶囊磨砂悬浮栏，四槽加搜索圆钮，面板逐项开关。
+ - 搜索：跨页点火直接进搜索，搜索页只留搜索历史。
+ - 净化：去每日导读、Ai找书、热门搜索和热搜榜。
+ - 屏蔽：拦开屏广告，带越狱检测屏蔽。
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 起点净化-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.qdreaderappstore.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.qdreaderappstore.donk
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.qdreaderappstore.donk
+Replaces: com.custom.qdreaderappstore.donk
+Filename: ./debs/no_download/protected.deb
+Size: 80044
+MD5sum: 2cee91d3d1c2813aa865de53c513857b
+SHA1: ba9a5927350c00ca20e56def7c05602e4cc996f3
+SHA256: fdc462f54ab9c6a16a20e6d77c236af9bae8d7faab7796e7db9834fe2ebfcb63
+Section: 软件精简
+Description: 起点读书悬浮底栏与净化插件，界面清爽，找书顺手。
+ - 底栏：胶囊磨砂悬浮栏，四槽加搜索圆钮，面板逐项开关。
+ - 搜索：跨页点火直接进搜索，搜索页只留搜索历史。
+ - 净化：去每日导读、Ai找书、热门搜索和热搜榜。
+ - 屏蔽：拦开屏广告，带越狱检测屏蔽。
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 起点净化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.qdreaderappstore.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2443,39 +2553,17 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.tlsmartbike
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.tlsmartbike
-Replaces: com.custom.tlsmartbike
-Filename: ./debs/no_download/protected.deb
-Size: 6904
-MD5sum: a8f072bf99922cc8850645fc4ff34448
-SHA1: d409f5e189a0841378beb072923b170877d3f319
-SHA256: 9bb42c50408f007971737bbb8995c19324f6d68563550ce33395477bc64b03f5
-Section: 软件精简
-Description: 移除台铃智能底栏
- - 并增加双指长按进入设置项
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 台铃智能精简-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.tlsmartbike.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.tlsmartbike
-Version: 1.0
+Package: com.custom.tlsmartbike.donk
+Version: 1.3
 Architecture: iphoneos-arm64
 Maintainer: donk
-Conflicts: com.custom.tlsmartbike
-Replaces: com.custom.tlsmartbike
+Conflicts: com.custom.tlsmartbike.donk
+Replaces: com.custom.tlsmartbike.donk
 Filename: ./debs/no_download/protected.deb
-Size: 6904
-MD5sum: 6270e526c88bbe8aac59ed32ca775e0d
-SHA1: 1c9854efee774766d76ce0e943d6ad474b4385c1
-SHA256: 70132d06921b963cc0ba36bac29e2c7c5052fa51d001657ced9eec2acb810107
+Size: 57580
+MD5sum: 8b44258039b54f16416823271da59e3e
+SHA1: 787683351ccb0d4334b4a5a970232a47ed55115d
+SHA256: 378fafbe57715b2f4e2f4f01736b6128ac0b28fd8be6a2f276fa79fc78669238
 Section: 软件精简
 Description: 移除台铃智能底栏
  - 并增加双指长按进入设置项
@@ -2483,7 +2571,29 @@ Description: 移除台铃智能底栏
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 台铃智能精简-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.tlsmartbike.json
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.tlsmartbike.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.tlsmartbike.donk
+Version: 1.3
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.tlsmartbike.donk
+Replaces: com.custom.tlsmartbike.donk
+Filename: ./debs/no_download/protected.deb
+Size: 57292
+MD5sum: de28bca87ebe30c9ebb43703032dfc6e
+SHA1: 7ac308c93f5da83e53049398a0872a04f8bddc63
+SHA256: cf1ef185885b4ac5bdb325703700fe908b6de669cf10bc013cd1fa4879c15deb
+Section: 软件精简
+Description: 移除台铃智能底栏
+ - 并增加双指长按进入设置项
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 台铃智能精简-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.tlsmartbike.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2870,90 +2980,6 @@ Description: 转换器：把 rootless 包转换/修补成 RootHide 格式
 Author: roothide
 Name: RootHidePatcher 中文版-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.dao.patcher.json
-
-Package: com.dao.sileo
-Version: 2.5.1-13
-Architecture: iphoneos-arm64e
-Maintainer: 刀刀
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Conflicts: com.dao.sileo
-Replaces: org.coolstar.sileo, com.dao.sileo
-Filename: ./debs/Sileo-RootHide.deb
-Size: 3013996
-MD5sum: ab7dcdb7d47d69f1b93d65b1868b4b46
-SHA1: a5b0594a0fb26cb2c446160cf42a953671855abb
-SHA256: f41b3394d4c49c9b30b208a10ea5741c7da61ebd0919635214dbb0ba5a91c5ed
-Section: 越狱增强
-Description: 刀刀补充汉化，并在插件列表左侧增加架构指示器(arm64e → 绿色、arm64 → 蓝色、arm → 橙色、all → 灰色)
- - 可识别刀刀源内的 RootHidePatcher 中文版，转换插件一条龙。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Amy While
-Name: Sileo-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.dao.sileo.json
-
-Package: com.dao.sileo
-Version: 2.5.1-13.1
-Architecture: iphoneos-arm64e
-Maintainer: 刀刀
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Conflicts: com.dao.sileo
-Replaces: org.coolstar.sileo, com.dao.sileo
-Filename: ./debs/Sileo指示器-RootHide.deb
-Size: 3005344
-MD5sum: 5b1ab72134eb11f9ba310619f9432808
-SHA1: 0cebbe9d041ca5a2b2ef23e86fec2db737e86072
-SHA256: d54840d0ce4de0037097ff1b33497311b72b31501c8c9424ed5f2139deb57d93
-Section: 越狱增强
-Description: 刀刀补充汉化，并在插件列表左侧增加架构指示器(arm64e → 绿色、arm64 → 蓝色、arm → 橙色、all → 灰色)
- - 可识别刀刀源内的 RootHidePatcher 中文版，转换插件一条龙。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Amy While
-Name: Sileo指示器-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.dao.sileo.json
-
-Package: com.dao.sileo
-Version: 2.5.1-15
-Architecture: iphoneos-arm64e
-Maintainer: 刀刀
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Conflicts: com.dao.sileo
-Replaces: org.coolstar.sileo, com.dao.sileo
-Filename: ./debs/Sileo颜色指示器-RootHide.deb
-Size: 3007880
-MD5sum: 2f2536327f43570dd5501f7bda5045b7
-SHA1: b1c1f58bde12bb3d14467f1c7bfe4cd0ce303f49
-SHA256: 8c1bf7e22fac877154499ee0bbea1b5ec6bd84e0eff256f120d41a330738433c
-Section: 越狱增强
-Description: 刀刀补充汉化，并在插件列表左侧增加架构指示器(arm64e → 绿色、arm64 → 蓝色、arm → 橙色、all → 灰色)
- - 可识别刀刀源内的 RootHidePatcher 中文版，转换插件一条龙。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Amy While
-Name: Sileo颜色指示器-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.dao.sileo.json
-
-Package: com.dao.sileo
-Version: 2.5.1-15
-Architecture: iphoneos-arm64
-Maintainer: 刀刀
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Conflicts: com.dao.sileo
-Replaces: org.coolstar.sileo, com.dao.sileo
-Filename: ./debs/Sileo颜色指示器-Rootless.deb
-Size: 3007704
-MD5sum: 64a37cdd4bde66f4f5971183592c115f
-SHA1: b29ef774e361cb50e60e9d3ce54d1b5ade51642a
-SHA256: 21ce485be2f694ec41df6fd6ba48038326283af50f3b8a34ef5b8a15eb468b47
-Section: 越狱增强
-Description: 刀刀补充汉化，并在插件列表左侧增加架构指示器(arm64e → 绿色、arm64 → 蓝色、arm → 橙色、all → 灰色)
- - 可识别刀刀源内的 RootHidePatcher 中文版，转换插件一条龙。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Amy While
-Name: Sileo颜色指示器-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.dao.sileo.json
 
 Package: com.daodao.nocshare
 Version: 1.1.3
