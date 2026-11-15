@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 去除开屏广告和启动弹窗\n- 长按底部可隐藏底部tab栏\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 昆山生活悬浮底栏：胶囊磨砂栏配左侧搜索，启动弹窗默认去除。\n- 悬浮切换：点按走官方链，五页切换与原生一致\n- 按钮自选：双指长按开面板，五槽和搜索开关自选\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.1"
+          "text": "1.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年10月07日"
+          "text": "2026年11月14日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.1\n- 彻底解决不能隐藏中间按钮问题"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.2\n- 彻底解决不能隐藏中间按钮问题"}
       ]
     }
   ]

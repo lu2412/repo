@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 刀刀补充汉化，并在插件列表左侧增加架构指示器(arm64e → 绿色、arm64 → 蓝色、arm → 橙色、all → 灰色)\n- 可识别刀刀源内的 RootHidePatcher 中文版，转换插件一条龙。\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 给米家换一条磨砂悬浮底栏\n- 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与消息圆钮\n- 自动唤醒摄像头：每次切换到首页自动唤醒摄像头播放，打开即可看监控\n- 快捷设置面板：双指长按呼出设置，支持自定义底栏各按钮显隐、冷启动默认进首页、隐藏所有底栏\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -27,12 +27,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件作者",
-          "text": "Amy While"
+          "text": "donk"
         },
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "2.5.1-15"
+          "text": "1.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年11月03日"
+          "text": "2026年11月14日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 2.5.1-15\n- 初始版本"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.3\n- 初始发布"}
       ]
     }
   ]

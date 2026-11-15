@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 移除台铃智能底栏\n- 并增加双指长按进入设置项\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 百度网盘悬浮底栏与净化：去广告、文件导出、检测屏蔽合一。\n- 悬浮底栏：胶囊磨砂定槽对位，点中先亮，二级页自动隐藏\n- 页面净化：去开屏、SVIP卡与浮层推广，收拢不留空白\n- 文件导出：传输列表行内导出，一键系统分享\n- 检测屏蔽：拦截越狱检测，计数中文可查\n- 个性设置：日月开关、震动等级、恢复上次页\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.0"
+          "text": "1.5"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年10月11日"
+          "text": "2026年11月15日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.0\n- 彻底解决不能隐藏中间按钮问题"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.5\n- 初始发布"}
       ]
     }
   ]
