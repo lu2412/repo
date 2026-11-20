@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 默认去除电信开屏广告\n- 精简底部tab栏，去除首页及我下方广告\n- 插件无设置项安装即可生效\n- 支持目前最新版13.4.0\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。\n- 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘\n- 卡片风格：精选、新闻、软件源、软件包四页卡片化\n- 槽位定制：长按拖动排序，角标镜像与默认进入页\n- 弹窗屏蔽：拦软件源刷新报错弹窗，返回不闪烁\n- 架构指示：包列表标注 arm64e 与 arm64 色条\n- 唤起手势：双指长按任意界面可以唤出插件设置\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -27,12 +27,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件作者",
-          "text": "lym"
+          "text": "donk"
         },
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.0"
+          "text": "1.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年10月05日"
+          "text": "2026年11月20日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.0\n- 初始发布"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.2\n- 初始版本"}
       ]
     }
   ]

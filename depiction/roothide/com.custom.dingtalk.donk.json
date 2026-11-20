@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 个人自用小布丁\n- 解决钉钉在分组的同时，可以默认进入消息列而不是分组列\n- 默认全局头像圆角功能\n- 去除聊天页面上方工具栏\n- 统一配色去除置顶色差\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群头像快捷入口。\n- 悬浮底栏：磨砂胶囊，可排序、设默认页，角标同步\n- 卡片界面：消息、聊天、工作台统一圆角卡片\n- 头像入口：点头像进群文件，长按搜聊天记录\n- 防撤回：撤回留提示并存档，重启不丢\n- 个性设置：震动、隐藏底栏、恢复上次页面\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.6"
+          "text": "1.7"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年11月14日"
+          "text": "2026年11月20日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.6\n- 修复iOS27隐藏底栏会临时出现问题"}, {"class": "DepictionSeparatorView"}, {"class": "DepictionMarkdownView", "markdown": "### 版本 1.2\n- 去除聊天页面上方工具栏\n- 统一配色去除置顶色差\n- 新增默认全局头像圆角功能"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.7\n- 修复iOS27隐藏底栏会临时出现问题"}, {"class": "DepictionSeparatorView"}, {"class": "DepictionMarkdownView", "markdown": "### 版本 1.2\n- 去除聊天页面上方工具栏\n- 统一配色去除置顶色差\n- 新增默认全局头像圆角功能"}
       ]
     }
   ]
