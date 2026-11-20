@@ -1627,49 +1627,51 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.ctclient
+Package: com.custom.ctclient.donk
 Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: lym
-Conflicts: com.custom.ctclient
-Replaces: com.custom.ctclient
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.ctclient.donk
+Replaces: com.custom.ctclient.donk
 Filename: ./debs/no_download/protected.deb
-Size: 8772
-MD5sum: 3865d2fa5dbf3ac126cb5fa3ad4e6831
-SHA1: 6a879dd65013fb4e05d154281f2bbd841cfb237c
-SHA256: 9a7a4f14eaac53ed78fba53e6892ba593d45985498347817cc9b7cf23269baee
+Size: 117188
+MD5sum: d9ec8a65e4511e412ae4b2d59a5187d2
+SHA1: b2eb5aa8bae1922234a6c3a16e27919d673ee920
+SHA256: fef675904580c768258e6f665a54cd45cda938866cae6c112f0288287b61e7f1
 Section: 软件精简
-Description: 默认去除电信开屏广告
- - 精简底部tab栏，去除首页及我下方广告
- - 插件无设置项安装即可生效
- - 支持目前最新版13.4.0
+Description: 中国电信简洁首页：全屏盖层重构原首页，只留数据与常用入口。
+ - 话费流量：实时显示原首页数据，点按直达账单、流量、语音详�
+ - 快捷入口：搜索、服务大厅、在线客服、充话费直达官方页，右滑返回
+ - 个人入口：头像进个人页，齿轮直达电信设置
+ - 底栏与开屏：原底栏同色隐藏、子页自动让位，开屏广告无痕跳过
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: lym
-Name: 中国电信精简-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.ctclient.json
+Author: donk
+Name: 电信精简-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.ctclient.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.ctclient
+Package: com.custom.ctclient.donk
 Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: lym
-Conflicts: com.custom.ctclient
-Replaces: com.custom.ctclient
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.ctclient.donk
+Replaces: com.custom.ctclient.donk
 Filename: ./debs/no_download/protected.deb
-Size: 8780
-MD5sum: 314d8a3b7870b5def3138b86c27033c6
-SHA1: 8e8ecaf207a314e586e09302127dc5040431b493
-SHA256: e5aa7da4f00d8f0d36c6888e698025803cec8d5fe963eaf06c0a859b8e4aab1e
+Size: 117176
+MD5sum: 9afe17c89409c36d10e4bc5febee7d39
+SHA1: 2af38576b5be44111c3250e1a0fb6cb13332acf5
+SHA256: b65b60da90917cb3559730badede97587c65737a300b7c037bfccec955a9bd8b
 Section: 软件精简
-Description: 默认去除电信开屏广告
- - 精简底部tab栏，去除首页及我下方广告
- - 插件无设置项安装即可生效
- - 支持目前最新版13.4.0
+Description: 中国电信简洁首页：全屏盖层重构原首页，只留数据与常用入口。
+ - 话费流量：实时显示原首页数据，点按直达账单、流量、语音详�
+ - 快捷入口：搜索、服务大厅、在线客服、充话费直达官方页，右滑返回
+ - 个人入口：头像进个人页，齿轮直达电信设置
+ - 底栏与开屏：原底栏同色隐藏、子页自动让位，开屏广告无痕跳过
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: lym
-Name: 中国电信精简-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.ctclient.json
+Author: donk
+Name: 电信精简-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.ctclient.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -1715,6 +1717,58 @@ Description: 个人自用小布丁
  - 默认全局头像圆角功能
  - 去除聊天页面上方工具栏
  - 统一配色去除置顶色差
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 钉钉默认消息列-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.dingtalk.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.dingtalk.donk
+Version: 1.7
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.dingtalk.donk
+Replaces: com.custom.dingtalk.donk
+Filename: ./debs/no_download/protected.deb
+Size: 118384
+MD5sum: dfc79b6c3ec333906784762f5e59ed20
+SHA1: ce2f1f50d3a38a18642d21fdcb658cced3c62cdd
+SHA256: 714538ed5bfe6174f57dc78f32bdbfba3f261fe6370ea25b42821febd5bd2df7
+Section: 软件增强
+Description: 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群头像快捷入口。
+ - 悬浮底栏：磨砂胶囊，可排序、设默认页，角标同步
+ - 卡片界面：消息、聊天、工作台统一圆角卡片
+ - 头像入口：点头像进群文件，长按搜聊天记录
+ - 防撤回：撤回留提示并存档，重启不丢
+ - 个性设置：震动、隐藏底栏、恢复上次页面
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 钉钉默认消息列-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.dingtalk.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.dingtalk.donk
+Version: 1.7
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.dingtalk.donk
+Replaces: com.custom.dingtalk.donk
+Filename: ./debs/no_download/protected.deb
+Size: 118876
+MD5sum: cbcceef5d39c2d5ab3efc8be5eef2871
+SHA1: 78f4fe6efbe2836faefbd583e86a43d8b40d07f3
+SHA256: 27051f0d9340af9e23919156e194c5067222c7560d4061db48ab7be6265a5146
+Section: 软件增强
+Description: 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群头像快捷入口。
+ - 悬浮底栏：磨砂胶囊，可排序、设默认页，角标同步
+ - 卡片界面：消息、聊天、工作台统一圆角卡片
+ - 头像入口：点头像进群文件，长按搜聊天记录
+ - 防撤回：撤回留提示并存档，重启不丢
+ - 个性设置：震动、隐藏底栏、恢复上次页面
  - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
@@ -2414,6 +2468,54 @@ Name: 多看阅读精简-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.reader.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.sileostore.donk
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.sileostore.donk
+Replaces: com.custom.sileostore.donk
+Filename: ./debs/Sileo悬浮底栏-Rootless.deb
+Size: 88984
+MD5sum: d630ec2ecad082678e99c36c3dde8514
+SHA1: 44eb4c861bb69a20a422abf2e87afe6c19bbc8b3
+SHA256: 0e57d4ebdd3368fb811f7c404c6b40f244fa80ed34bf4302335d106acfedd8b5
+Section: 越狱增强
+Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。
+ - 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘
+ - 卡片风格：精选、新闻、软件源、软件包四页卡片化
+ - 槽位定制：长按拖动排序，角标镜像与默认进入页
+ - 弹窗屏蔽：拦软件源刷新报错弹窗，返回不闪烁
+ - 架构指示：包列表标注 arm64e 与 arm64 色条
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: Sileo悬浮底栏-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.sileostore.donk.json
+
+Package: com.custom.sileostore.donk
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.sileostore.donk
+Replaces: com.custom.sileostore.donk
+Filename: ./debs/Sileo悬浮底栏-RootHide.deb
+Size: 88960
+MD5sum: dcff11e3508359fcb1a29d1dacf5c470
+SHA1: 701da6ea025382de56234e02ff56cd241676cf54
+SHA256: 82ef5bde194946112be035120dece03b1042d99ba94bd6d0620457e22abb86d4
+Section: 越狱增强
+Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。
+ - 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘
+ - 卡片风格：精选、新闻、软件源、软件包四页卡片化
+ - 槽位定制：长按拖动排序，角标镜像与默认进入页
+ - 弹窗屏蔽：拦软件源刷新报错弹窗，返回不闪烁
+ - 架构指示：包列表标注 arm64e 与 arm64 色条
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: Sileo悬浮底栏-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.sileostore.donk.json
 
 Package: com.custom.taobao4iphone
 Version: 1.2
