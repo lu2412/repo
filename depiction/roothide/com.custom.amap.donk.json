@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 隐藏精简高德首页瀑布流\n- 搜索结果页工具、打车页广告等界面\n- 移除官方底栏，提供可自定义的原生悬浮控制面板。\n- 双指长按或长按首页右上角➕号可唤出设置面板\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 高德地图净化与悬浮底栏：自建磨砂悬浮栏替代原生底栏，首页与打车页深度净化，搜索框轮转字可去可改。\n- 悬浮底栏：五槽开关可调，左缘右滑返回首页\n- 首页净化：信息流、横幅、活动专区与弹窗广告清理\n- 搜索框：轮转推荐词隐藏，长按可自定义显示文字\n- 打车页：只保留回家/上班一栏及以上内容\n- 面板呼出：双指长按页面\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.4"
+          "text": "1.6"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年11月02日"
+          "text": "2026年11月24日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.4\n- 修复地图详情页面不能上下滑动的问题\n- 增加：移除底栏的情况下，长按右上角设置按钮触发弹窗。"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.6\n- 修复地图详情页面不能上下滑动的问题\n- 增加：移除底栏的情况下，长按右上角设置按钮触发弹窗。"}
       ]
     }
   ]

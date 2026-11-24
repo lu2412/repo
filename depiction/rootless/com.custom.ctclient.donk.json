@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 中国电信简洁首页：全屏盖层重构原首页，只留数据与常用入口。\n- 话费流量：实时显示原首页数据，点按直达账单、流量、语音详情\n- 快捷入口：搜索、服务大厅、在线客服、充话费直达官方页，右滑返回\n- 个人入口：头像进个人页，齿轮直达电信设置\n- 底栏与开屏：原底栏同色隐藏、子页自动让位，开屏广告无痕跳过\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口，开屏广告与原底栏一并去掉。\n- 话费账单：主卡大字显示，点按直达详细账单\n- 流量语音：双半卡并排，实时数据自动抓取\n- 常用入口：搜索、服务大厅、客服、充话费直达\n- 原版切换：右上角一键互切，原版顶栏搜索旁带圆环的「新版」钮切回\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.0"
+          "text": "1.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年11月20日"
+          "text": "2026年11月22日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.0\n- 初始发布"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.2\n- 初始发布"}
       ]
     }
   ]
