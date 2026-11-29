@@ -1,51 +1,3 @@
-Package: byg.iosios.net.nyyh
-Version: 1.2.522-1+debug
-Architecture: iphoneos-arm64
-Maintainer: liuwenyi
-Installed-Size: 304
-Depends: mobilesubstrate
-Conflicts: byg.iosios.net.nyyh
-Replaces: byg.iosios.net.nyyh
-Filename: ./debs/农业银行屏蔽-Rootless.deb
-Size: 32836
-MD5sum: b9581bf115341758016f8bfa4292dd89
-SHA1: dcca3cc579397d9970607eb5565d2b1c0eb5d734
-SHA256: df2a43017456a6478cd44e9ea58ee0d4394b2b9774240cee0db8009e85c43e49
-Section: 软件增强
-Description: 支持目前中国农业银行11.2.0版本
- - 改善农业银行app闪退问题
- - RootHide隐根越狱使用正常
- - Rootless无根用户自测，如无效请卸载
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: liuwenyi
-Name: 农业银行屏蔽-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/byg.iosios.net.nyyh.json
-
-Package: byg.iosios.net.nyyh
-Version: 1.2.522-1+debug
-Architecture: iphoneos-arm64e
-Maintainer: liuwenyi
-Installed-Size: 304
-Depends: mobilesubstrate
-Conflicts: byg.iosios.net.nyyh
-Replaces: byg.iosios.net.nyyh
-Filename: ./debs/农业银行屏蔽-RootHide.deb
-Size: 33804
-MD5sum: db44209b869f68dde28bfe8187e0b85e
-SHA1: 709e64d2fbe2ed40c6f8c4669b99e0aff51693eb
-SHA256: e307a3a46137c15b2145255eab73aba219fc734b79bded786931342f0d87b819
-Section: 软件增强
-Description: 支持目前中国农业银行11.2.0版本
- - 改善农业银行app闪退问题
- - RootHide隐根越狱使用正常
- - Rootless无根用户自测，如无效请卸载
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: liuwenyi
-Name: 农业银行屏蔽-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/byg.iosios.net.nyyh.json
-
 Package: cn.octoforce.copyvault
 Version: 1.9.0
 Architecture: iphoneos-arm64
@@ -517,27 +469,6 @@ Description: 单指双击通知页面任意位置清除消息通知
 Author: 半生年华
 Name: 单指双击清除通知-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.HalfLifetime.tongz.json
-
-Package: com.abyss.repomgr
-Version: 1.4.4
-Architecture: iphoneos-arm64e
-Maintainer: Ty
-Depends: firmware (>= 15.0)
-Conflicts: com.abyss.sileo, com.abyss.repomgr
-Replaces: com.abyss.sileo, com.abyss.repomgr
-Filename: ./debs/Repo越狱源管理-RootHide_1.4.4.deb
-Size: 768652
-MD5sum: db80166242c21536d8dc852ad798cb63
-SHA1: 361199895b678ab8e6a1da9567ae8871d4abf5bb
-SHA256: a1b82a05c245f8c1da161f5ea6a9131123f06baa24ef91c01d15352158365092
-Section: 越狱增强
-Description: 一键建源：快速创建、多仓切换与批量上传。
- - 便捷管理：自动生成索引、管理插件更新与删除。
- - 安全设计：GitHub Token仅加密保存在iOS的Keychain中。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Ty
-Name: Repo越狱源管理-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.abyss.repomgr.json
 
 Package: com.apple.DocumentsApp
 Version: 1.0.0-1+debug
@@ -1402,46 +1333,6 @@ Description: 给Choicy增加已设置置顶 / 进程页面本地缓存。(支持
 Author: crctdd
 Name: Choicy新补丁-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.crctdd.choicy-patch.json
-
-Package: com.crctdd.ios27animation
-Version: 0.1.3
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 272
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27, com.crctdd.ios27animation
-Replaces: com.crctdd.ios27animation
-Filename: ./debs/iOS27 Animation-RootHide_0.1.3.deb
-Size: 40476
-MD5sum: 6a2a388e1a12d71f72c4337a2c155e0d
-SHA1: 14fa28d51cf27d5e37310fa2b08391ea30f98705
-SHA256: 2bd05ece8aab07caa95b8183488a2ee52ee057b7f3d05a1d19f61e063716d696
-Section: 系统增强
-Description: i0S27过渡动画；无设置项。（支持i0S15-17)
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: crctdd
-Name: iOS27 Animation-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.crctdd.ios27animation.json
-
-Package: com.crctdd.ios27animation
-Version: 0.1.3
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 272
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27, com.crctdd.ios27animation
-Replaces: com.crctdd.ios27animation
-Filename: ./debs/iOS27 Animation-Rootless_0.1.3.deb
-Size: 40560
-MD5sum: c423735e6691bc154a8452bba781aa2f
-SHA1: 1790e966a310d8c668649d0b5c8ad98c1ba14abf
-SHA256: e090abb338c996c55363bde2ce75410aa3f086b57de247b98206a4a1a54b8410
-Section: 系统增强
-Description: i0S27过渡动画；无设置项。（支持i0S15-17)
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: crctdd
-Name: iOS27 Animation-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.crctdd.ios27animation.json
 
 Package: com.custom.amap.donk
 Version: 1.6
@@ -6491,6 +6382,48 @@ Description: 为您的设置开关添加一些日月风格
 Author: Finn Gaida
 Name: DayNightSwitch 日月开关-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/de.finngaida.daynightswitch.json
+
+Package: im.mjh.abcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 236
+Conflicts: im.mjh.abcjailbreakbypass
+Replaces: im.mjh.abcjailbreakbypass
+Filename: ./debs/农业银行屏蔽-Rootless_1.0.0.deb
+Size: 62712
+MD5sum: bc286e61123fd20ef32f3429f45bdb10
+SHA1: d4ca4952f9ddc4c42a2747cebb7f87d93c2aa0c1
+SHA256: c11734c93338599c1afc6109db51233c97dc3fc00045b4b5211e9cdcdfc7210a
+Section: 软件增强
+Description: 中国农业银行App屏蔽越狱检测，阻止越狱风险提示与异常终止。
+ - 面向中国农业银行11.3.0，运行时注入，不修改App
+ - 包、不重新签名。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Junhong
+Name: 农业银行屏蔽-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/im.mjh.abcjailbreakbypass.json
+
+Package: im.mjh.abcjailbreakbypass.roothide
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 236
+Conflicts: im.mjh.abcjailbreakbypass.roothide
+Replaces: im.mjh.abcjailbreakbypass.roothide
+Filename: ./debs/农业银行屏蔽-RootHide_1.0.0.deb
+Size: 57768
+MD5sum: 67d2e9c1bba83afd6827d55c5184748d
+SHA1: ba24c11bcc5cbe59cb310fdf523fe5f52aade3a5
+SHA256: d3b8e6738a3a82fa664929d5a83da49f9b926c014c3a240b53c40c6ab0cd4748
+Section: 软件增强
+Description: 中国农业银行App屏蔽越狱检测，阻止越狱风险提示与异常终止。
+ - 面向中国农业银行11.3.0，运行时注入，不修改App
+ - 包、不重新签名。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Junhong
+Name: 农业银行屏蔽-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/im.mjh.abcjailbreakbypass.roothide.json
 
 Package: iosign.hidesim2
 Version: 0.1-1
