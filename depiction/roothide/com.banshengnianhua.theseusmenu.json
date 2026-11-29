@@ -16,13 +16,8 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 悬浮多任务窗口工具，基于 Pullover Pro 进行修改。\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
-        }, {
-      "class": "DepictionScreenshotsView",
-      "itemCornerRadius": 15,
-      "itemSize": "{300,533}",
-      "screenshots": [{"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/pull.png"}, {"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/pull1.png"}]
-    },
+          "markdown": "### 插件介绍\n- 为系统编辑菜单更换液态风格\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+        },
         {
           "class": "DepictionHeaderView",
           "title": "详细信息",
@@ -32,12 +27,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件作者",
-          "text": "Tsangbaby"
+          "text": "半生年华"
         },
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "2.1.1"
+          "text": "1.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -47,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年09月20日"
+          "text": "2026年11月29日"
         }
       ]
     },
@@ -55,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 2.1.1\n- 初始发布"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.0\n- 初始发布"}
       ]
     }
   ]
