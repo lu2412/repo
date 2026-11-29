@@ -801,6 +801,44 @@ Author: Axs <qiaozhani000@163.com>
 Name: 转转助手-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.axs.zzfilter.json
 
+Package: com.banshengnianhua.theseusmenu
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Depends: mobilesubstrate, roothide (>= 0.0.1)
+Conflicts: com.ning.theseusmenu, com.banshengnianhua.theseusmenu
+Replaces: com.ning.theseusmenu, com.banshengnianhua.theseusmenu
+Filename: ./debs/编辑菜单美化-RootHide_1.0.deb
+Size: 40668
+MD5sum: beac16226d72fdcec757f576f95856ce
+SHA1: 718a92abf53dd7d87d1353542d16fdaf7af2c07e
+SHA256: 82c018d0e93b9716ccecb0f073c2a3eeb85694bf5bb858438fdebe60537db9d4
+Section: 轻量插件
+Description: 为系统编辑菜单更换液态风格
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: 半生年华
+Name: 编辑菜单美化-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.banshengnianhua.theseusmenu.json
+
+Package: com.banshengnianhua.theseusmenu
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Depends: mobilesubstrate
+Conflicts: com.ning.theseusmenu, com.banshengnianhua.theseusmenu
+Replaces: com.ning.theseusmenu, com.banshengnianhua.theseusmenu
+Filename: ./debs/编辑菜单美化-Rootless_1.0.deb
+Size: 40084
+MD5sum: d89198ce56061b5338e39ee24e3f96ef
+SHA1: aec2b86aa4424ee18054f124a312bcb7354df832
+SHA256: 4bea60d1d17d73b18632a4a574b3f88a9cefbf7a0fe8178c6816e2544daa9ec9
+Section: 轻量插件
+Description: 为系统编辑菜单更换液态风格
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: 半生年华
+Name: 编辑菜单美化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.banshengnianhua.theseusmenu.json
+
 Package: com.banshengnianhua.tracex
 Version: 1.0.8
 Architecture: iphoneos-arm64e
@@ -2056,50 +2094,6 @@ Name: AlipayLite精简-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.iphoneclient.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.jdmobile
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: Local User
-Conflicts: com.custom.jdmobile.roothide, com.custom.jdmobile.roothide
-Replaces: com.custom.jdmobile.roothide, com.custom.jdmobile.roothide
-Filename: ./debs/京东优化-RootHide_1.0.deb
-Size: 20500
-MD5sum: 4b4ca6d599428f2fb0f956a76df36af3
-SHA1: e8df53a94875f7d8e2a56c1fad9f6031d6f230d8
-SHA256: abea2d9c20762fc8846d713dd68a02c642ff55b2368b4522175a01c631bb02b1
-Section: 软件精简
-Description: 隐藏京东首页底栏、逛、消息、购物车、我的、隐藏搜索推荐
- - 去购物车推荐、去我的页推荐、去优惠页横幅、去消息页推荐
- - 禁用首页下拉、去右上角广告、去除开屏广告
- - 京东底栏长按弹出面板
- - 支持目前商城16.0.50版本
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Local User
-Name: 京东优化-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.jdmobile.json
-
-Package: com.custom.jdmobile
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: Local User
-Conflicts: com.custom.jdmobile.rootless, com.custom.jdmobile.rootless
-Replaces: com.custom.jdmobile.rootless, com.custom.jdmobile.rootless
-Filename: ./debs/京东优化-Rootless_1.0.deb
-Size: 20484
-MD5sum: 58f73790915804e7f5b8ff97616efb29
-SHA1: 3a0624a0f29d3a1ed6bec9de4017530878fccaa6
-SHA256: f7a45b69f30b764de8ea8a8a38b3ae4a97960535a891bd3a741be977cf824bd2
-Section: 软件精简
-Description: 隐藏京东首页底栏、逛、消息、购物车、我的、隐藏搜索推荐
- - 去购物车推荐、去我的页推荐、去优惠页横幅、去消息页推荐
- - 禁用首页下拉、去右上角广告、去除开屏广告
- - 京东底栏长按弹出面板
- - 支持目前商城16.0.50版本
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Local User
-Name: 京东优化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.jdmobile.json
 
 Package: com.custom.jegotrip
 Version: 1.0
@@ -5773,44 +5767,6 @@ Description: 通用隐藏软件底栏
 Author: Local User
 Name: 通用UiTabBar隐藏-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.tongyong.json
-
-Package: com.tsangbaby.pulloverx
-Version: 2.1.1
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro, com.tsangbaby.pulloverx
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro, com.tsangbaby.pulloverx
-Filename: ./debs/PullOver X优化版-RootHide.deb
-Size: 621372
-MD5sum: 0a010e91299620c259ec216937103e8c
-SHA1: d8db390b1aecda00073f683bd9b0e3d63fb0b465
-SHA256: badd879f592694a88cacd1e930e5c6f4dd56c7db1f1bcb5920c727aee01435a8
-Section: 分屏插件
-Description: 悬浮多任务窗口工具，基于 Pullover Pro进行修改。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Tsangbaby
-Name: PullOver X优化版-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.tsangbaby.pulloverx.json
-
-Package: com.tsangbaby.pulloverx
-Version: 2.1.1
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro, com.tsangbaby.pulloverx
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro, com.tsangbaby.pulloverx
-Filename: ./debs/PullOver X优化版-Rootless.deb
-Size: 623452
-MD5sum: 0f9ec37b2ed57c59c635eba6a05f338b
-SHA1: 50c6da213caa3217e44513850839e2f788f8d061
-SHA256: 4a129ff8dc2e484baeefdc71c525b283a39e431804accfb01e7c335b0f4d3607
-Section: 分屏插件
-Description: 悬浮多任务窗口工具，基于 Pullover Pro进行修改。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Tsangbaby
-Name: PullOver X优化版-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.tsangbaby.pulloverx.json
 
 Package: com.tweaksettings
 Version: 1.1-1
