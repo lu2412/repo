@@ -665,46 +665,6 @@ Author: crctdd
 Name: 相册视频进度条-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.apple.ccamera.json
 
-Package: com.aptzh
-Version: 1.3-3+debug
-Architecture: iphoneos-arm64e
-Maintainer: Custom
-Installed-Size: 240
-Conflicts: com.aptzh, com.aptzh
-Replaces: com.aptzh, com.aptzh
-Filename: ./debs/Sileo刷新报错汉化-RootHide.deb
-Size: 29500
-MD5sum: f08bbb7b5ea89bb82af4f2099d0815c6
-SHA1: 253d20d86eb12b1c7a73c6a9834c05faa9a6a641
-SHA256: e5b261ea7317b8abe883b4c385b1ac86a3c274a1e92f444042a85cf4aefb92a5
-Section: 越狱增强
-Description: Sileo软件源刷新、dpkg安装日志完整汉化，覆盖全部报错与输出文本
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Custom
-Name: Sileo刷新报错汉化-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.aptzh.json
-
-Package: com.aptzh
-Version: 1.3-3+debug
-Architecture: iphoneos-arm64
-Maintainer: Custom
-Installed-Size: 240
-Conflicts: com.aptzh, com.aptzh
-Replaces: com.aptzh, com.aptzh
-Filename: ./debs/Sileo刷新报错汉化-Rootless.deb
-Size: 28856
-MD5sum: 4c2bed946523bec6654f7ec4968fe51b
-SHA1: baa8974b67b1f0ba7b1c0fb78c6e01ec34e3c2b1
-SHA256: 1ab4987651f012a8fa0dec083d7fc26515dbc5a6ee125c404bf6d91a842d9cee
-Section: 越狱增强
-Description: Sileo软件源刷新、dpkg安装日志完整汉化，覆盖全部报错与输出文本
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Custom
-Name: Sileo刷新报错汉化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.aptzh.json
-
 Package: com.axs.ahsfilter
 Version: 5.2.0-3
 Architecture: iphoneos-arm64
@@ -6120,60 +6080,6 @@ Author: wkk
 Name: 禁止卸载-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.wkk.iconx.json
 
-Package: com.wkk.installedpackages
-Version: 1.0-1
-Architecture: iphoneos-arm64e
-Maintainer: wkk
-Installed-Size: 912
-Depends: firmware (>= 15.0)
-Conflicts: com.wkk.installedpackages
-Replaces: com.wkk.installedpackages
-Filename: ./debs/Sileo插件管理器-RootHide.deb
-Size: 432284
-MD5sum: a1699cc989f3f90096611b95029c6181
-SHA1: 495aebe322f8bb5ecb758dbda4a893f0f1ba71a8
-SHA256: d6f4afa6c2096cedea9bdf9bb14d9cb6fcfcb5d35b7d64a2e273eaa144c6753a
-Section: 越狱增强
-Description: 快速卸载越狱插件
- - Seo打开缓慢替代工具。安装后桌面生成独立图
- - 标
- - 进入插件列表，点击插件包名即可一键卸
- - 载，无需等待Sileo加载。
- - 支持RootHide/Rootless(iOS16),自动读取
- - dpkg已安装包，点击弹窗确认卸载，卸载完成自
- - 动刷新列表。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: wkk
-Name: Sileo插件管理器-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.wkk.installedpackages.json
-
-Package: com.wkk.installedpackages
-Version: 1.0-1
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Installed-Size: 912
-Depends: firmware (>= 15.0)
-Conflicts: com.wkk.installedpackages
-Replaces: com.wkk.installedpackages
-Filename: ./debs/Sileo插件管理器-Rootless.deb
-Size: 432152
-MD5sum: e05544df992cfa31f55b4d834a00ae3b
-SHA1: 916f54f1cd48fff1b40b1e426999c4af672f7236
-SHA256: c4e69f8cdb189b485e1f94b1a203ee6193289ba1dff8bbe0ea1550a1328753d2
-Section: 越狱增强
-Description: 快速卸载越狱插件
- - Seo打开缓慢替代工具。安装后桌面生成独立图
- - 标
- - 进入插件列表，点击插件包名即可一键卸
- - 载，无需等待Sileo加载。
- - 支持RootHide/Rootless(iOS16),自动读取
- - dpkg已安装包，点击弹窗确认卸载，卸载完成自
- - 动刷新列表。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: wkk
-Name: Sileo插件管理器-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.wkk.installedpackages.json
-
 Package: com.wkk.keyboardx
 Version: 1.1-6
 Architecture: iphoneos-arm64
@@ -6281,52 +6187,6 @@ Description: 自定义快捷录屏的灵动岛录制指示点
 Author: wkk
 Name: RecordEyeX-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.wkk.recordeyex.json
-
-Package: com.wkk.sileosourcesearch
-Version: 1.0-2
-Architecture: iphoneos-arm64e
-Maintainer: wkk
-Installed-Size: 108
-Conflicts: com.wkk.sileosourcesearch, com.wkk.sileosourcesearch, com.wkk.sileosourcesearch
-Replaces: com.wkk.sileosourcesearch, com.wkk.sileosourcesearch, com.wkk.sileosourcesearch
-Filename: ./debs/Sileo 源搜索-RootHide.deb
-Size: 17736
-MD5sum: 1b122cc908873a16996c45a3e7d79c95
-SHA1: b00835c71fcff388a4df7e181c1d36a2aa545642
-SHA256: 5108141146d8a5fee2452b04afb48ec739f58ce56be82386b23b25e9ca4569f4
-Section: 越狱增强
-Description: 为Sileo软件源页面增加源名称和网址模糊搜索
- - 点击搜索结果可直接进入对应软件源
- - 同时在软件源左滑菜单中增加置顶和取消置顶
- - 按置顶先后顺序排列，最多可置顶5个软件源。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: wkk
-Name: Sileo 源搜索-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.wkk.sileosourcesearch.json
-
-Package: com.wkk.sileosourcesearch
-Version: 1.0-2
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Installed-Size: 108
-Conflicts: com.wkk.sileosourcesearch, com.wkk.sileosourcesearch, com.wkk.sileosourcesearch
-Replaces: com.wkk.sileosourcesearch, com.wkk.sileosourcesearch, com.wkk.sileosourcesearch
-Filename: ./debs/Sileo 源搜索-Rootless.deb
-Size: 17592
-MD5sum: 1c71ccc8b92f7a79c743368b31227443
-SHA1: 8cfdeba9c8c80494ef40ec3ef01d9a93594bf160
-SHA256: 1f62dfc3195b3b0f4a7372dd5a8919ede22c54616f17105062be9c8114ae9666
-Section: 越狱增强
-Description: 为Sileo软件源页面增加源名称和网址模糊搜索
- - 点击搜索结果可直接进入对应软件源
- - 同时在软件源左滑菜单中增加置顶和取消置顶
- - 按置顶先后顺序排列，最多可置顶5个软件源。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: wkk
-Name: Sileo 源搜索-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.wkk.sileosourcesearch.json
 
 Package: com.wkk.systembox
 Version: 1.5-8end
