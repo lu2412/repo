@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 支持目前中国农业银行11.2.0版本\n- 改善农业银行app闪退问题\n- RootHide隐根越狱使用正常\n- Rootless无根用户自测，如无效请卸载\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 中国农业银行App屏蔽越狱检测，阻止越狱风险提示与异常终止。\n- 面向中国农业银行11.3.0，运行时注入，不修改App\n- 包、不重新签名。\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -27,12 +27,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件作者",
-          "text": "liuwenyi"
+          "text": "Junhong"
         },
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.2.522-1+debug"
+          "text": "1.0.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年09月18日"
+          "text": "2026年11月30日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.2.522-1+debug\n- 初始版本"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.0.0\n- 初始发布"}
       ]
     }
   ]

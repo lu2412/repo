@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 一键建源：快速创建、多仓切换与批量上传。\n- 便捷管理：自动生成索引、管理插件更新与删除。\n- 安全设计：GitHub Token仅加密保存在iOS的Keychain中。\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 中国农业银行App屏蔽越狱检测，阻止越狱风险提示与异常终止。\n- 面向中国农业银行11.3.0，运行时注入，不修改App\n- 包、不重新签名。\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -27,12 +27,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件作者",
-          "text": "Ty"
+          "text": "Junhong"
         },
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.4.4"
+          "text": "1.0.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年11月09日"
+          "text": "2026年11月30日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.4.4\n- 初始发布"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.0.0\n- 初始发布"}
       ]
     }
   ]
