@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 核心功能：底栏毛玻璃全悬浮、全Tab真全屏穿透、智能过滤广告与直播、角标完美同步。\n- 便捷交互：支持震动反馈、Q弹果冻动画、自由隐藏显示项。\n- 无缝唤醒：无独立App页面，安装即生效；支持双指长按底栏或长按左上角菜单唤出设置面板。\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 悬浮底栏：液态胶囊＋拖动药丸＋滚动收起\n- 手风琴面板：四分类原位展开，六滑杆调外观\n- 无水印保存：笔记评论图片视频去水印保存\n- 频道顶栏：频道改名排序＋顶部玻璃\n- 纯净模式：过滤首页广告与直播\n- 面板呼出：双指长按底栏，或长按左上角菜单\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "1.2"
+          "text": "2.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年10月25日"
+          "text": "2026年11月27日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.2\n- 彻底解决不能隐藏中间按钮问题"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 2.0\n- 彻底解决不能隐藏中间按钮问题"}
       ]
     }
   ]
