@@ -1,0 +1,29 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://lu2412.github.io/repo/icon/hengfu.png",
+  "tintColor": "#87A2FF",
+  "minVersion": "0.4",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {"class": "DepictionMarkdownView", "markdown": "### 插件介绍\n- M哥在原Sileo基础上增强一些功能\n- 可自行下载体验\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"},
+        {"class": "DepictionSeparatorView"},
+        {"class": "DepictionHeaderView", "title": "插件信息", "useBoldText": true, "useBottomMargin": true},
+        {"class": "DepictionTableTextView", "title": "插件版本", "text": "2.5.1-18"},
+        {"class": "DepictionTableTextView", "title": "插件作者", "text": "wwg151 <wwg151@users.noreply.github.com>"},
+        {"class": "DepictionTableTextView", "title": "支持系统", "text": "iOS 15 - iOS 16.5"},
+        {"class": "DepictionTableTextView", "title": "最后更新", "text": "2026年11月29日"},
+        {"class": "DepictionTableTextView", "title": "下载次数", "text": "统计服务接入后显示"},
+        {"class": "DepictionSeparatorView"},
+        {"class": "DepictionButtonView", "text": "捐赠给开发者", "action": "https://qr.alipay.com/fkx19423rvx2js7rku0hk9f", "openExternal": true}
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [{"class": "DepictionMarkdownView", "markdown": "### 版本 2.5.1-18\n- 初始发布"}]
+    }
+  ]
+}
