@@ -11,11 +11,7 @@
         {"class": "DepictionMarkdownView", "markdown": "### 插件介绍\n- M哥在原Sileo基础上增强一些功能\n- 可自行下载体验\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"},
         {"class": "DepictionSeparatorView"},
         {"class": "DepictionHeaderView", "title": "插件信息", "useBoldText": true, "useBottomMargin": true},
-        {"class": "DepictionTableTextView", "title": "插件版本", "text": "2.5.1-18"},
-        {"class": "DepictionTableTextView", "title": "插件作者", "text": "wwg151 <wwg151@users.noreply.github.com>"},
-        {"class": "DepictionTableTextView", "title": "支持系统", "text": "iOS 15 - iOS 16.5"},
-        {"class": "DepictionTableTextView", "title": "最后更新", "text": "2026年11月29日"},
-        {"class": "DepictionTableTextView", "title": "下载次数", "text": "统计服务接入后显示"},
+        {"class": "DepictionMarkdownView", "markdown": "<table style=\"width:100%;border-collapse:collapse;color:#000;\"><tr><td style=\"width:50%;padding:8px;color:#000;\"><b>插件版本</b><br>2.5.1-18</td><td style=\"padding:8px;color:#000;\"><b>插件作者</b><br>wwg151 <wwg151@users.noreply.github.com></td></tr><tr><td style=\"padding:8px;color:#000;\"><b>支持系统</b><br>iOS 15 - iOS 16.5</td><td style=\"padding:8px;color:#000;\"><b>最后更新</b><br>2026年11月29日</td></tr><tr><td style=\"padding:8px;color:#000;\"><b>下载次数</b><br>统计服务接入后显示</td><td style=\"padding:8px;color:#000;\"><b>架构</b><br>iphoneos-arm64</td></tr></table>"},
         {"class": "DepictionSeparatorView"},
         {"class": "DepictionButtonView", "text": "捐赠给开发者", "action": "https://qr.alipay.com/fkx19423rvx2js7rku0hk9f", "openExternal": true}
       ]
