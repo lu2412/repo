@@ -1,29 +1,5 @@
 Package: byg.iosios.net.nyyh
 Version: 1.2.522-1+debug
-Architecture: iphoneos-arm64e
-Maintainer: liuwenyi
-Installed-Size: 304
-Depends: mobilesubstrate
-Conflicts: byg.iosios.net.nyyh
-Replaces: byg.iosios.net.nyyh
-Filename: ./debs/农业银行屏蔽-RootHide.deb
-Size: 33804
-MD5sum: db44209b869f68dde28bfe8187e0b85e
-SHA1: 709e64d2fbe2ed40c6f8c4669b99e0aff51693eb
-SHA256: e307a3a46137c15b2145255eab73aba219fc734b79bded786931342f0d87b819
-Section: 软件增强
-Description: 支持目前中国农业银行11.2.0版本
- - 改善农业银行app闪退问题
- - RootHide隐根越狱使用正常
- - Rootless无根用户自测，如无效请卸载
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: liuwenyi
-Name: 农业银行屏蔽-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/byg.iosios.net.nyyh.json
-
-Package: byg.iosios.net.nyyh
-Version: 1.2.522-1+debug
 Architecture: iphoneos-arm64
 Maintainer: liuwenyi
 Installed-Size: 304
@@ -45,6 +21,30 @@ Description: 支持目前中国农业银行11.2.0版本
 Author: liuwenyi
 Name: 农业银行屏蔽-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/byg.iosios.net.nyyh.json
+
+Package: byg.iosios.net.nyyh
+Version: 1.2.522-1+debug
+Architecture: iphoneos-arm64e
+Maintainer: liuwenyi
+Installed-Size: 304
+Depends: mobilesubstrate
+Conflicts: byg.iosios.net.nyyh
+Replaces: byg.iosios.net.nyyh
+Filename: ./debs/农业银行屏蔽-RootHide.deb
+Size: 33804
+MD5sum: db44209b869f68dde28bfe8187e0b85e
+SHA1: 709e64d2fbe2ed40c6f8c4669b99e0aff51693eb
+SHA256: e307a3a46137c15b2145255eab73aba219fc734b79bded786931342f0d87b819
+Section: 软件增强
+Description: 支持目前中国农业银行11.2.0版本
+ - 改善农业银行app闪退问题
+ - RootHide隐根越狱使用正常
+ - Rootless无根用户自测，如无效请卸载
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: liuwenyi
+Name: 农业银行屏蔽-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/byg.iosios.net.nyyh.json
 
 Package: cn.octoforce.copyvault
 Version: 1.9.0
@@ -84,24 +84,6 @@ Sileodepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copy
 
 Package: cn.octoforce.squidextender
 Version: 3.7.4
-Architecture: iphoneos-arm64
-Maintainer: SquidForce, Backup
-Installed-Size: 9988
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
-Conflicts: com.squidforce.squidextender
-Filename: ./debs/cn.octoforce.squidextender_3.7.4_iphoneos-arm64.deb
-Size: 2285648
-MD5sum: 45dde3a23335439365856cc0188eda82
-SHA1: 975da4bf4fd829492247bec00cae42a700fa43d9
-SHA256: 8eeba5b29c5e31b1f78f05db30f66ca5ea6ca1bbf80e821c4a3e5dda60a627cf
-Section: 乌贼插件
-Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
-Author: SquidForce, Backup
-Name: SquidExtender(激活码版)
-Sileodepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
-
-Package: cn.octoforce.squidextender
-Version: 3.7.4
 Architecture: iphoneos-arm64e
 Maintainer: SquidForce, Backup
 Installed-Size: 9988
@@ -113,6 +95,24 @@ Size: 6854422
 MD5sum: 079974c577c21695fa1ee7bdae2159cb
 SHA1: cbcbf2de78392ddc6518f6b2253a40bc41af6aa4
 SHA256: f8295018db8d2d3f2f443e1b5fa15da0c24ea397723d625408e3ac21bdc2f76d
+Section: 乌贼插件
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
+Author: SquidForce, Backup
+Name: SquidExtender(激活码版)
+Sileodepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
+
+Package: cn.octoforce.squidextender
+Version: 3.7.4
+Architecture: iphoneos-arm64
+Maintainer: SquidForce, Backup
+Installed-Size: 9988
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
+Conflicts: com.squidforce.squidextender
+Filename: ./debs/cn.octoforce.squidextender_3.7.4_iphoneos-arm64.deb
+Size: 2285648
+MD5sum: 45dde3a23335439365856cc0188eda82
+SHA1: 975da4bf4fd829492247bec00cae42a700fa43d9
+SHA256: 8eeba5b29c5e31b1f78f05db30f66ca5ea6ca1bbf80e821c4a3e5dda60a627cf
 Section: 乌贼插件
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
 Author: SquidForce, Backup
@@ -282,29 +282,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.25mao.msgfilt
 Version: 1.0-7
-Architecture: iphoneos-arm64
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0)
-Conflicts: com.25mao.msgfilt
-Replaces: com.25mao.msgfilt
-Filename: ./debs/消息屏蔽助手-Rootless.deb
-Size: 145272
-MD5sum: 81518806797b343adc40a6bbb709524b
-SHA1: 7123eaa9c9317bbebbf1ecf4999dc1850f8226b6
-SHA256: a145aadfb9d5bfcc32670a9f4cdfab7b08c04cedeab4fac33efeabb82a4adc70
-Section: 微信插件
-Description: 微信消息屏蔽助手
- - ### 版本1.0.7
- - 更换为新的公众号
- - 新增插件总开关
- - 新增可选是否屏蔽红包/转账消息
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Mao
-Name: 消息屏蔽助手-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.25mao.msgfilt.json
-
-Package: com.25mao.msgfilt
-Version: 1.0-7
 Architecture: iphoneos-arm64e
 Maintainer: admin@25mao.com
 Depends: firmware (>= 5.0)
@@ -325,6 +302,29 @@ Description: 微信消息屏蔽助手
 Author: Mao
 Name: 消息屏蔽助手-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.25mao.msgfilt.json
+
+Package: com.25mao.msgfilt
+Version: 1.0-7
+Architecture: iphoneos-arm64
+Maintainer: admin@25mao.com
+Depends: firmware (>= 5.0)
+Conflicts: com.25mao.msgfilt
+Replaces: com.25mao.msgfilt
+Filename: ./debs/消息屏蔽助手-Rootless.deb
+Size: 145272
+MD5sum: 81518806797b343adc40a6bbb709524b
+SHA1: 7123eaa9c9317bbebbf1ecf4999dc1850f8226b6
+SHA256: a145aadfb9d5bfcc32670a9f4cdfab7b08c04cedeab4fac33efeabb82a4adc70
+Section: 微信插件
+Description: 微信消息屏蔽助手
+ - ### 版本1.0.7
+ - 更换为新的公众号
+ - 新增插件总开关
+ - 新增可选是否屏蔽红包/转账消息
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Mao
+Name: 消息屏蔽助手-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.25mao.msgfilt.json
 
 Package: com.25mao.wcplugins
 Version: 0.1-7
@@ -372,30 +372,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.25mao.wxurlexpand
 Version: 0.2-0
-Architecture: iphoneos-arm64
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0)
-Conflicts: com.25mao.wxurlexpand
-Replaces: com.25mao.wxurlexpand
-Filename: ./debs/微信URL scheme扩展-Rootless.deb
-Size: 34292
-MD5sum: 666c21d5c0c0f62823f40eee2e3f1baa
-SHA1: ed7fa506b0eb36035698ad96a9454305c88056c3
-SHA256: 8560ca1067beb9ecae1c8f721288cf8a3481338d11b407528163313310bd880a
-Section: 微信插件
-Description: 扩展微信URLScheme接口，方便从外部调用，添加以下接口
- - 发送消息 weixin://aiwmao/user=用户/群id&msg=消息内容，多个用户使用#分开
- - 打开聊天框 weixin://aiwmao/chat=用户/群id
- - 打开小程序 weixin://aiwmao/weapp=小程序原始id
- - 打开网页 weixin://aiwmao/url=网页链接
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Mao
-Name: 微信URL scheme扩展-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.25mao.wxurlexpand.json
-
-Package: com.25mao.wxurlexpand
-Version: 0.2-0
 Architecture: iphoneos-arm64e
 Maintainer: admin@25mao.com
 Depends: firmware (>= 5.0)
@@ -417,6 +393,30 @@ Description: 扩展微信URLScheme接口，方便从外部调用，添加以下�
 Author: Mao
 Name: 微信URL scheme扩展-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.25mao.wxurlexpand.json
+
+Package: com.25mao.wxurlexpand
+Version: 0.2-0
+Architecture: iphoneos-arm64
+Maintainer: admin@25mao.com
+Depends: firmware (>= 5.0)
+Conflicts: com.25mao.wxurlexpand
+Replaces: com.25mao.wxurlexpand
+Filename: ./debs/微信URL scheme扩展-Rootless.deb
+Size: 34292
+MD5sum: 666c21d5c0c0f62823f40eee2e3f1baa
+SHA1: ed7fa506b0eb36035698ad96a9454305c88056c3
+SHA256: 8560ca1067beb9ecae1c8f721288cf8a3481338d11b407528163313310bd880a
+Section: 微信插件
+Description: 扩展微信URLScheme接口，方便从外部调用，添加以下接口
+ - 发送消息 weixin://aiwmao/user=用户/群id&msg=消息内容，多个用户使用#分开
+ - 打开聊天框 weixin://aiwmao/chat=用户/群id
+ - 打开小程序 weixin://aiwmao/weapp=小程序原始id
+ - 打开网页 weixin://aiwmao/url=网页链接
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Mao
+Name: 微信URL scheme扩展-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.25mao.wxurlexpand.json
 
 Package: com.HBWechatHelper.ailun
 Version: 2.1.8
@@ -541,48 +541,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.apple.DocumentsApp
 Version: 1.0.0-1+debug
-Architecture: iphoneos-arm64
-Maintainer: 半生年华
-Installed-Size: 76
-Depends: mobilesubstrate
-Conflicts: com.apple.DocumentsApp
-Replaces: com.apple.DocumentsApp
-Filename: ./debs/移除软件底栏-Rootless.deb
-Size: 4172
-MD5sum: 2da43816934be8325b6c64b5478c9fde
-SHA1: 232fb483d99ba348f439bdd31809768e7cf969cf
-SHA256: 4ade3bd4fe68de8578eb13a783addb9033d1e6af302ea9b4810b3eb53cb3859b
-Section: 软件精简
-Description: 仅针对性移除 钉钉 酷安 App Store 香色闺阁 支付宝 米家app的底栏
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 半生年华
-Name: 移除软件底栏-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.apple.DocumentsApp.json
-
-Package: com.apple.DocumentsApp
-Version: 1.0.0-1+debug
-Architecture: iphoneos-arm64e
-Maintainer: 半生年华
-Installed-Size: 76
-Depends: mobilesubstrate
-Conflicts: com.apple.DocumentsApp, com.apple.DocumentsApp
-Replaces: com.apple.DocumentsApp, com.apple.DocumentsApp
-Filename: ./debs/移除底栏-RootHide.deb
-Size: 4768
-MD5sum: 78d903ee8c682b7169cb4516db9e02e8
-SHA1: 5e9212ff04eb7277b090e9a8ad91332cb0718aa8
-SHA256: cd42206852cba5d93fb750a9a73915f7b01139b83033075efe825a095b46fcb7
-Section: 美化插件
-Description: 仅针对性移除 钉钉 酷安 App Store 香色闺阁的底栏
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 半生年华
-Name: 移除底栏-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.apple.DocumentsApp.json
-
-Package: com.apple.DocumentsApp
-Version: 1.0.0-1+debug
 Architecture: iphoneos-arm64e
 Maintainer: 半生年华
 Installed-Size: 76
@@ -622,6 +580,48 @@ Description: 仅针对性移除 钉钉 酷安 App Store 香色闺阁的底栏
 Author: 半生年华
 Name: 移除底栏-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.apple.DocumentsApp.json
+
+Package: com.apple.DocumentsApp
+Version: 1.0.0-1+debug
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Installed-Size: 76
+Depends: mobilesubstrate
+Conflicts: com.apple.DocumentsApp
+Replaces: com.apple.DocumentsApp
+Filename: ./debs/移除软件底栏-Rootless.deb
+Size: 4172
+MD5sum: 2da43816934be8325b6c64b5478c9fde
+SHA1: 232fb483d99ba348f439bdd31809768e7cf969cf
+SHA256: 4ade3bd4fe68de8578eb13a783addb9033d1e6af302ea9b4810b3eb53cb3859b
+Section: 软件精简
+Description: 仅针对性移除 钉钉 酷安 App Store 香色闺阁 支付宝 米家app的底栏
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: 半生年华
+Name: 移除软件底栏-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.apple.DocumentsApp.json
+
+Package: com.apple.DocumentsApp
+Version: 1.0.0-1+debug
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Installed-Size: 76
+Depends: mobilesubstrate
+Conflicts: com.apple.DocumentsApp, com.apple.DocumentsApp
+Replaces: com.apple.DocumentsApp, com.apple.DocumentsApp
+Filename: ./debs/移除底栏-RootHide.deb
+Size: 4768
+MD5sum: 78d903ee8c682b7169cb4516db9e02e8
+SHA1: 5e9212ff04eb7277b090e9a8ad91332cb0718aa8
+SHA256: cd42206852cba5d93fb750a9a73915f7b01139b83033075efe825a095b46fcb7
+Section: 美化插件
+Description: 仅针对性移除 钉钉 酷安 App Store 香色闺阁的底栏
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: 半生年华
+Name: 移除底栏-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.apple.DocumentsApp.json
 
 Package: com.apple.ccamera
 Version: 0.0.5
@@ -667,26 +667,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.aptzh
 Version: 1.3-3+debug
-Architecture: iphoneos-arm64
-Maintainer: Custom
-Installed-Size: 240
-Conflicts: com.aptzh, com.aptzh
-Replaces: com.aptzh, com.aptzh
-Filename: ./debs/Sileo刷新报错汉化-Rootless.deb
-Size: 28856
-MD5sum: 4c2bed946523bec6654f7ec4968fe51b
-SHA1: baa8974b67b1f0ba7b1c0fb78c6e01ec34e3c2b1
-SHA256: 1ab4987651f012a8fa0dec083d7fc26515dbc5a6ee125c404bf6d91a842d9cee
-Section: 越狱增强
-Description: Sileo软件源刷新、dpkg安装日志完整汉化，覆盖全部报错与输出文本
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Custom
-Name: Sileo刷新报错汉化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.aptzh.json
-
-Package: com.aptzh
-Version: 1.3-3+debug
 Architecture: iphoneos-arm64e
 Maintainer: Custom
 Installed-Size: 240
@@ -705,30 +685,25 @@ Author: Custom
 Name: Sileo刷新报错汉化-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.aptzh.json
 
-Package: com.axs.ahsfilter
-Version: 5.2.0-3
-Architecture: iphoneos-arm64e
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 712
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.axs.ahsfilter
-Replaces: com.axs.ahsfilter
-Filename: ./debs/ 爱回收助手-RootHide_5.2.0-3.deb
-Size: 124848
-MD5sum: 2388208a530d2e2224bd11e3ff493c61
-SHA1: fe3cde564d0e2ce3a8ae532acd20eb9870f4e4d1
-SHA256: 22e3f0e2b9e5d83a8c7268b8433cc5037a2986196d79fc71f8dd1999719ec348
-Section: 软件增强
-Description: 爱回收助手：点击悬浮球开启面板
- - 长按悬浮球或点「开始爬取」按关键词直连严选接口翻页抓全（不依赖 App 是否加载过列表）。
- - 自动补全系统版本/电池效率/充电次数等机况，列表带序号
- - 按机型/内存/成色/电池/价格/系统版本区间筛选
- - 复制单条或全部详情链接，并可在 App 内直接打开对应商品详情页
- - 数据仅保存在本机沙盒，不上传任何内容
+Package: com.aptzh
+Version: 1.3-3+debug
+Architecture: iphoneos-arm64
+Maintainer: Custom
+Installed-Size: 240
+Conflicts: com.aptzh, com.aptzh
+Replaces: com.aptzh, com.aptzh
+Filename: ./debs/Sileo刷新报错汉化-Rootless.deb
+Size: 28856
+MD5sum: 4c2bed946523bec6654f7ec4968fe51b
+SHA1: baa8974b67b1f0ba7b1c0fb78c6e01ec34e3c2b1
+SHA256: 1ab4987651f012a8fa0dec083d7fc26515dbc5a6ee125c404bf6d91a842d9cee
+Section: 越狱增强
+Description: Sileo软件源刷新、dpkg安装日志完整汉化，覆盖全部报错与输出文本
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Axs <qiaozhani000@163.com>
-Name: 爱回收助手-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.axs.ahsfilter.json
+Author: Custom
+Name: Sileo刷新报错汉化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.aptzh.json
 
 Package: com.axs.ahsfilter
 Version: 5.2.0-3
@@ -754,6 +729,31 @@ Description: 爱回收助手：点击悬浮球开启面板
 Author: Axs <qiaozhani000@163.com>
 Name: 爱回收助手-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.axs.ahsfilter.json
+
+Package: com.axs.ahsfilter
+Version: 5.2.0-3
+Architecture: iphoneos-arm64e
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 712
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.axs.ahsfilter
+Replaces: com.axs.ahsfilter
+Filename: ./debs/ 爱回收助手-RootHide_5.2.0-3.deb
+Size: 124848
+MD5sum: 2388208a530d2e2224bd11e3ff493c61
+SHA1: fe3cde564d0e2ce3a8ae532acd20eb9870f4e4d1
+SHA256: 22e3f0e2b9e5d83a8c7268b8433cc5037a2986196d79fc71f8dd1999719ec348
+Section: 软件增强
+Description: 爱回收助手：点击悬浮球开启面板
+ - 长按悬浮球或点「开始爬取」按关键词直连严选接口翻页抓全（不依赖 App 是否加载过列表）。
+ - 自动补全系统版本/电池效率/充电次数等机况，列表带序号
+ - 按机型/内存/成色/电池/价格/系统版本区间筛选
+ - 复制单条或全部详情链接，并可在 App 内直接打开对应商品详情页
+ - 数据仅保存在本机沙盒，不上传任何内容
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Axs <qiaozhani000@163.com>
+Name: 爱回收助手-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.axs.ahsfilter.json
 
 Package: com.axs.zzfilter
 Version: 5.2.0-8
@@ -803,31 +803,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.banshengnianhua.tracex
 Version: 1.0.8
-Architecture: iphoneos-arm64
-Maintainer: 半生年华
-Installed-Size: 584
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.banshengnianhua.tracex
-Replaces: com.banshengnianhua.tracex
-Filename: ./debs/no_download/protected.deb
-Size: 46900
-MD5sum: 61149d84bdd0d628d4e90be26b4b4c8d
-SHA1: a0d452918bfa76fa8cb019c706f2d2476ab0344d
-SHA256: efcd5dbc62bde2a56d02fe5c05b0e7fdeceb192ceef52bd18206eab014041766
-Section: 越狱增强
-Description: 可选择目标App的原生交互与函数入口追踪工具。
- - 记录触摸/View 层级、UIControl与手势target/action、页面跳转、NSURLSession/WKWebView请求和外部URL。
- - 只有明确开启的普通用户App才加载重型追踪核心；系统/越狱App不加载TraceXCore。
- - 每次目标App新进程启动都会重置Documents/TraceX.log。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 半生年华
-Name: TraceX日志抓取-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.banshengnianhua.tracex.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.banshengnianhua.tracex
-Version: 1.0.8
 Architecture: iphoneos-arm64e
 Maintainer: 半生年华
 Installed-Size: 584
@@ -851,29 +826,30 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.be-huge.floating-view
-Version: 1.6.0-1
-Architecture: iphoneos-arm64e
-Maintainer: be-huge
-Installed-Size: 3136
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Conflicts: com.be-huge.floating-view
-Replaces: com.be-huge.floating-view
-Filename: ./debs/FloatingView分屏-RootHide.deb
-Size: 618504
-MD5sum: 20cce224fd24412559444cc5610a5a54
-SHA1: c76dc49809a8d2285b079637714e33c484b9b059
-SHA256: e77c4b5b67efbdb3bd3641021ae115aa7a115cefb195839f225b1ad9163a9c94
-Section: 分屏插件
-Description: FloatingView分屏
- - 移除设备授权，此版本可以与外部插件（灵动岛插件）能直接调用直达通知
- - 160-6版本则被移除了这个功能，特此打包这个版本，方便群友使用。
- - 如果安装无效请下载上方链接内的配置文件
- - 在插件内选择从文件中倒入配置即可使用
+Package: com.banshengnianhua.tracex
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Installed-Size: 584
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.banshengnianhua.tracex
+Replaces: com.banshengnianhua.tracex
+Filename: ./debs/no_download/protected.deb
+Size: 46900
+MD5sum: 61149d84bdd0d628d4e90be26b4b4c8d
+SHA1: a0d452918bfa76fa8cb019c706f2d2476ab0344d
+SHA256: efcd5dbc62bde2a56d02fe5c05b0e7fdeceb192ceef52bd18206eab014041766
+Section: 越狱增强
+Description: 可选择目标App的原生交互与函数入口追踪工具。
+ - 记录触摸/View 层级、UIControl与手势target/action、页面跳转、NSURLSession/WKWebView请求和外部URL。
+ - 只有明确开启的普通用户App才加载重型追踪核心；系统/越狱App不加载TraceXCore。
+ - 每次目标App新进程启动都会重置Documents/TraceX.log。
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: be-huge
-Name: FloatingView分屏-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.be-huge.floating-view.json
+Author: 半生年华
+Name: TraceX日志抓取-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.banshengnianhua.tracex.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
 
 Package: com.be-huge.floating-view
 Version: 1.6.0-1
@@ -898,6 +874,30 @@ Description: FloatingView分屏
 Author: be-huge
 Name: FloatingView分屏-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.be-huge.floating-view.json
+
+Package: com.be-huge.floating-view
+Version: 1.6.0-1
+Architecture: iphoneos-arm64e
+Maintainer: be-huge
+Installed-Size: 3136
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Conflicts: com.be-huge.floating-view
+Replaces: com.be-huge.floating-view
+Filename: ./debs/FloatingView分屏-RootHide.deb
+Size: 618504
+MD5sum: 20cce224fd24412559444cc5610a5a54
+SHA1: c76dc49809a8d2285b079637714e33c484b9b059
+SHA256: e77c4b5b67efbdb3bd3641021ae115aa7a115cefb195839f225b1ad9163a9c94
+Section: 分屏插件
+Description: FloatingView分屏
+ - 移除设备授权，此版本可以与外部插件（灵动岛插件）能直接调用直达通知
+ - 160-6版本则被移除了这个功能，特此打包这个版本，方便群友使用。
+ - 如果安装无效请下载上方链接内的配置文件
+ - 在插件内选择从文件中倒入配置即可使用
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: be-huge
+Name: FloatingView分屏-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.be-huge.floating-view.json
 
 Package: com.binglan.kongzhidiy
 Version: 2.3.6-end
@@ -943,26 +943,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.binglanqjsy.deb
 Version: 4.1.6-end
-Architecture: iphoneos-arm64
-Maintainer: 冰蓝
-Installed-Size: 2496
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.binglanqjsy.deb
-Replaces: com.binglanqjsy.deb
-Filename: ./debs/冰蓝全局水印-Rootless.deb
-Size: 337132
-MD5sum: 360ad995bc2eba4aa7f0c3f42b9fb6db
-SHA1: 4667111c94d738b04af872b0826d42136392de77
-SHA256: 4c8baf0819e0fb816ee2fca3958dc64c53ff787d3691391a01eccc5c1356f59f
-Section: 系统增强
-Description: 添加全局水印相关功能，支持截图水印，录屏水印，套壳截图，套壳录屏
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 冰蓝
-Name: 冰蓝全局水印-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.binglanqjsy.deb.json
-
-Package: com.binglanqjsy.deb
-Version: 4.1.6-end
 Architecture: iphoneos-arm64e
 Maintainer: 冰蓝
 Installed-Size: 2496
@@ -981,26 +961,25 @@ Author: 冰蓝
 Name: 冰蓝全局水印-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.binglanqjsy.deb.json
 
-Package: com.boardswipe
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: AnubisTweaks
-Installed-Size: 1036
+Package: com.binglanqjsy.deb
+Version: 4.1.6-end
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 2496
 Depends: mobilesubstrate, preferenceloader
-Conflicts: com.boardswipe
-Replaces: com.boardswipe
-Filename: ./debs/BoardSwipe键盘手势-RootHide.deb
-Size: 488980
-MD5sum: c130c6a8f1208939e44d7f4207c46348
-SHA1: ced1061629f03435075685d7a1a8a9ebbd07c238
-SHA256: 9c885160ebdefc1d760339d5f36e6377f94692a98aadddea0a6668b08663cec6
-Section: 键盘插件
-Description: 键盘手势增强插件
- - 向下滑动关闭键盘，向上滑动切换键盘
+Conflicts: com.binglanqjsy.deb
+Replaces: com.binglanqjsy.deb
+Filename: ./debs/冰蓝全局水印-Rootless.deb
+Size: 337132
+MD5sum: 360ad995bc2eba4aa7f0c3f42b9fb6db
+SHA1: 4667111c94d738b04af872b0826d42136392de77
+SHA256: 4c8baf0819e0fb816ee2fca3958dc64c53ff787d3691391a01eccc5c1356f59f
+Section: 系统增强
+Description: 添加全局水印相关功能，支持截图水印，录屏水印，套壳截图，套壳录屏
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: AnubisTweaks
-Name: BoardSwipe键盘手势-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.boardswipe.json
+Author: 冰蓝
+Name: 冰蓝全局水印-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.binglanqjsy.deb.json
 
 Package: com.boardswipe
 Version: 1.0.0
@@ -1022,6 +1001,27 @@ Description: 键盘手势增强插件
 Author: AnubisTweaks
 Name: BoardSwipe键盘手势-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.boardswipe.json
+
+Package: com.boardswipe
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: AnubisTweaks
+Installed-Size: 1036
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.boardswipe
+Replaces: com.boardswipe
+Filename: ./debs/BoardSwipe键盘手势-RootHide.deb
+Size: 488980
+MD5sum: c130c6a8f1208939e44d7f4207c46348
+SHA1: ced1061629f03435075685d7a1a8a9ebbd07c238
+SHA256: 9c885160ebdefc1d760339d5f36e6377f94692a98aadddea0a6668b08663cec6
+Section: 键盘插件
+Description: 键盘手势增强插件
+ - 向下滑动关闭键盘，向上滑动切换键盘
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: AnubisTweaks
+Name: BoardSwipe键盘手势-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.boardswipe.json
 
 Package: com.brend0n.nopassafterrespringsafe
 Version: 0.0.3
@@ -1069,27 +1069,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.bvm.wuzeililiang
 Version: 1.0.1-1
-Architecture: iphoneos-arm64e
-Maintainer: BVN
-Installed-Size: 328
-Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: com.bvm.wuzeililiang
-Replaces: com.bvm.wuzeililiang
-Filename: ./debs/乌贼本地离线授权-RootHide.deb
-Size: 38256
-MD5sum: 2ec92db5a8c76929a073c77cab6d64e6
-SHA1: 6fe635e3637989b562faab10938363e7f0f00069
-SHA256: 1e4a71954948cf7b10c9833e32c4e1a5b1c86c5ea5e1b5422c7d0282e8b0c6be
-Section: 乌贼插件
-Description: 乌贼三件套通杀插件，内置DCrack 离线授权（本地生成、绑定设备、无需激活服务器）
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: BVN
-Name: 乌贼本地离线授权-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.bvm.wuzeililiang.json
-
-Package: com.bvm.wuzeililiang
-Version: 1.0.1-1
 Architecture: iphoneos-arm64
 Maintainer: BVN
 Installed-Size: 328
@@ -1109,26 +1088,26 @@ Author: BVN
 Name: 乌贼本地离线授权-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.bvm.wuzeililiang.json
 
-Package: com.cclocation
-Version: 1.1.0-1
+Package: com.bvm.wuzeililiang
+Version: 1.0.1-1
 Architecture: iphoneos-arm64e
-Maintainer: Mr.Zhang <mr_zhang_00@163.com>
-Installed-Size: 164
-Depends: com.opa334.ccsupport
-Conflicts: com.cclocation
-Replaces: com.cclocation
-Filename: ./debs/CCLocation定位-RootHide.deb
-Size: 14344
-MD5sum: be81824997fb18188f65b440ce194920
-SHA1: 208c13cb47b804a2b636a21b6e8112ea50454aa9
-SHA256: 31ba67226cc2475d73f770d8cfcaaa18a3bd45417ee644cc447c1165393f9937
-Section: 控制中心
-Description: 控制中心添加定位开关模块
- - 安装后可去设置-控制中心添加对应模块
+Maintainer: BVN
+Installed-Size: 328
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.bvm.wuzeililiang
+Replaces: com.bvm.wuzeililiang
+Filename: ./debs/乌贼本地离线授权-RootHide.deb
+Size: 38256
+MD5sum: 2ec92db5a8c76929a073c77cab6d64e6
+SHA1: 6fe635e3637989b562faab10938363e7f0f00069
+SHA256: 1e4a71954948cf7b10c9833e32c4e1a5b1c86c5ea5e1b5422c7d0282e8b0c6be
+Section: 乌贼插件
+Description: 乌贼三件套通杀插件，内置DCrack 离线授权（本地生成、绑定设备、无需激活服务器）
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Mr.Zhang <mr_zhang_00@163.com>
-Name: CCLocation定位-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.cclocation.json
+Author: BVN
+Name: 乌贼本地离线授权-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.bvm.wuzeililiang.json
 
 Package: com.cclocation
 Version: 1.1.0-1
@@ -1151,24 +1130,26 @@ Author: Mr.Zhang <mr_zhang_00@163.com>
 Name: CCLocation定位-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.cclocation.json
 
-Package: com.ccmusic
-Version: 1.0.5
+Package: com.cclocation
+Version: 1.1.0-1
 Architecture: iphoneos-arm64e
-Maintainer: simon
-Depends: mobilesubstrate, firmware (>= 13.0)
-Conflicts: com.wkk.ccmusic, com.ccmusic
-Replaces: com.wkk.ccmusic, com.ccmusic
-Filename: ./debs/控制中心音乐动画-RootHide.deb
-Size: 30048
-MD5sum: 3bb16c008dc53b8f079665588e98418b
-SHA1: f16863e73b2c9f2dcf83104b7e9be563ce2ec7fe
-SHA256: 6e602cc3f720a9e232878d06bea36387dc9f527f25e5d0a9f4c66e3e41c2f336
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Installed-Size: 164
+Depends: com.opa334.ccsupport
+Conflicts: com.cclocation
+Replaces: com.cclocation
+Filename: ./debs/CCLocation定位-RootHide.deb
+Size: 14344
+MD5sum: be81824997fb18188f65b440ce194920
+SHA1: 208c13cb47b804a2b636a21b6e8112ea50454aa9
+SHA256: 31ba67226cc2475d73f770d8cfcaaa18a3bd45417ee644cc447c1165393f9937
 Section: 控制中心
-Description: 为控制中心的音乐模块添加动画效果
+Description: 控制中心添加定位开关模块
+ - 安装后可去设置-控制中心添加对应模块
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: simon
-Name: 控制中心音乐动画-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.ccmusic.json
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Name: CCLocation定位-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.cclocation.json
 
 Package: com.ccmusic
 Version: 1.0.5
@@ -1189,27 +1170,24 @@ Author: simon
 Name: 控制中心音乐动画-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.ccmusic.json
 
-Package: com.ccweathermodule
-Version: 1.0.2
+Package: com.ccmusic
+Version: 1.0.5
 Architecture: iphoneos-arm64e
 Maintainer: simon
-Installed-Size: 444
-Depends: firmware (>= 14.0)
-Conflicts: com.wkk.ccweathermodule
-Replaces: com.wkk.ccweathermodule
-Filename: ./debs/CCWeather天气-RootHide.deb
-Size: 96012
-MD5sum: c59f22c5ece1c7da0b7d6d023bf2df71
-SHA1: 7a9f99815aa9bf6c0ad4c0a7d1d495343191b9a5
-SHA256: 139fabb7627db7ba74eb9135a4cf233a9711727b7a927bcf26249a57978f7442
+Depends: mobilesubstrate, firmware (>= 13.0)
+Conflicts: com.wkk.ccmusic, com.ccmusic
+Replaces: com.wkk.ccmusic, com.ccmusic
+Filename: ./debs/控制中心音乐动画-RootHide.deb
+Size: 30048
+MD5sum: 3bb16c008dc53b8f079665588e98418b
+SHA1: f16863e73b2c9f2dcf83104b7e9be563ce2ec7fe
+SHA256: 6e602cc3f720a9e232878d06bea36387dc9f527f25e5d0a9f4c66e3e41c2f336
 Section: 控制中心
-Description: 控制中心添加天气模块
- - 显示当前天气、温度和每小时预报。
- - 安装后可去设置-控制中心添加对应模块
+Description: 为控制中心的音乐模块添加动画效果
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: simon
-Name: CCWeather天气-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.ccweathermodule.json
+Name: 控制中心音乐动画-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.ccmusic.json
 
 Package: com.ccweathermodule
 Version: 1.0.2
@@ -1232,6 +1210,28 @@ Description: 控制中心添加天气模块
 Author: simon
 Name: CCWeather天气-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.ccweathermodule.json
+
+Package: com.ccweathermodule
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: simon
+Installed-Size: 444
+Depends: firmware (>= 14.0)
+Conflicts: com.wkk.ccweathermodule
+Replaces: com.wkk.ccweathermodule
+Filename: ./debs/CCWeather天气-RootHide.deb
+Size: 96012
+MD5sum: c59f22c5ece1c7da0b7d6d023bf2df71
+SHA1: 7a9f99815aa9bf6c0ad4c0a7d1d495343191b9a5
+SHA256: 139fabb7627db7ba74eb9135a4cf233a9711727b7a927bcf26249a57978f7442
+Section: 控制中心
+Description: 控制中心添加天气模块
+ - 显示当前天气、温度和每小时预报。
+ - 安装后可去设置-控制中心添加对应模块
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: simon
+Name: CCWeather天气-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.ccweathermodule.json
 
 Package: com.colorblack.pan123noads
 Version: 1.0.17-1+debug
@@ -1277,29 +1277,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.colorfulclouds.minimalui
 Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: 半生年华
-Installed-Size: 304
-Depends: mobilesubstrate
-Conflicts: com.colorfulclouds.minimalui
-Replaces: com.colorfulclouds.minimalui
-Filename: ./debs/彩云UI设计-Rootless_1.0.deb
-Size: 50160
-MD5sum: 6d7a474bbdc7e954b08ba8c8af3b39f6
-SHA1: b1388e9779d7d4595b25107cd522980d833f69b2
-SHA256: 97aa2adfdc8b6195a8df7488e1274fffead48a31068c847e6c6d18445f355913
-Section: 软件精简
-Description: 对彩云天气的UI重新设计
- - 双指长按:弹出设置项
- - 仅支持7.61.1版本及一下，不支持最新版本
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 半生年华
-Name: 彩云UI设计-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.colorfulclouds.minimalui.json
-
-Package: com.colorfulclouds.minimalui
-Version: 1.0
 Architecture: iphoneos-arm64e
 Maintainer: 半生年华
 Installed-Size: 304
@@ -1321,26 +1298,28 @@ Author: 半生年华
 Name: 彩云UI设计-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.colorfulclouds.minimalui.json
 
-Package: com.crctdd.autocopyverify
-Version: 0.0.5
+Package: com.colorfulclouds.minimalui
+Version: 1.0
 Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 1524
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Conflicts: com.crctdd.autocopyverify
-Replaces: com.crctdd.autocopyverify
-Filename: ./debs/自动复制验证码-Rootless_0.0.5.deb
-Size: 100600
-MD5sum: 2123b0474fbed80e658553fdb99a9bdc
-SHA1: 92dc07b7bcac77919afd4f9b246c3723b566a643
-SHA256: a69af2d0d411cd4e550c534557a76781b99ff838b919edc0859cccb515fd1b9d
-Section: 轻量插件
-Description: 自动复制短信、系统邮件、部分主流第三方邮件的验证码到剪切板
- - 第三方邮件只能从临时通知框内获取，获取不到则无法复制；无设置项。（支持iOS 15-17）
+Maintainer: 半生年华
+Installed-Size: 304
+Depends: mobilesubstrate
+Conflicts: com.colorfulclouds.minimalui
+Replaces: com.colorfulclouds.minimalui
+Filename: ./debs/彩云UI设计-Rootless_1.0.deb
+Size: 50160
+MD5sum: 6d7a474bbdc7e954b08ba8c8af3b39f6
+SHA1: b1388e9779d7d4595b25107cd522980d833f69b2
+SHA256: 97aa2adfdc8b6195a8df7488e1274fffead48a31068c847e6c6d18445f355913
+Section: 软件精简
+Description: 对彩云天气的UI重新设计
+ - 双指长按:弹出设置项
+ - 仅支持7.61.1版本及一下，不支持最新版本
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: crctdd
-Name: 自动复制验证码-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.crctdd.autocopyverify.json
+Author: 半生年华
+Name: 彩云UI设计-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.colorfulclouds.minimalui.json
 
 Package: com.crctdd.autocopyverify
 Version: 0.0.5
@@ -1363,26 +1342,26 @@ Author: crctdd
 Name: 自动复制验证码-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.crctdd.autocopyverify.json
 
-Package: com.crctdd.choicy-patch
-Version: 0.0.2
+Package: com.crctdd.autocopyverify
+Version: 0.0.5
 Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 208
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, com.opa334.choicy (>= 1.4), com.opa334.altlist (>= 1.0.4)
-Conflicts: com.crctdd.choicy-patch
-Replaces: com.crctdd.choicy-patch
-Filename: ./debs/Choicy新补丁-Rootless.deb
-Size: 17572
-MD5sum: ee7c27bd4d0696d8e8ce13debdfbeccf
-SHA1: 541c1e1e9d2856c755b88a1f159c0f38587b1746
-SHA256: 37e45d95755cc1a7289133db5e2d48d066f07d9ea5fd4dc1a5089e74344713a3
-Section: 越狱增强
-Description: 给Choicy增加已设置置顶 / 进程页面本地缓存。(支持iOS 15-17)
- - 插件无设置项安装即可生效
+Installed-Size: 1524
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.autocopyverify
+Replaces: com.crctdd.autocopyverify
+Filename: ./debs/自动复制验证码-Rootless_0.0.5.deb
+Size: 100600
+MD5sum: 2123b0474fbed80e658553fdb99a9bdc
+SHA1: 92dc07b7bcac77919afd4f9b246c3723b566a643
+SHA256: a69af2d0d411cd4e550c534557a76781b99ff838b919edc0859cccb515fd1b9d
+Section: 轻量插件
+Description: 自动复制短信、系统邮件、部分主流第三方邮件的验证码到剪切板
+ - 第三方邮件只能从临时通知框内获取，获取不到则无法复制；无设置项。（支持iOS 15-17）
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: crctdd
-Name: Choicy新补丁-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.crctdd.choicy-patch.json
+Name: 自动复制验证码-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.crctdd.autocopyverify.json
 
 Package: com.crctdd.choicy-patch
 Version: 0.0.2
@@ -1405,22 +1384,85 @@ Author: crctdd
 Name: Choicy新补丁-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.crctdd.choicy-patch.json
 
+Package: com.crctdd.choicy-patch
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 208
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, com.opa334.choicy (>= 1.4), com.opa334.altlist (>= 1.0.4)
+Conflicts: com.crctdd.choicy-patch
+Replaces: com.crctdd.choicy-patch
+Filename: ./debs/Choicy新补丁-Rootless.deb
+Size: 17572
+MD5sum: ee7c27bd4d0696d8e8ce13debdfbeccf
+SHA1: 541c1e1e9d2856c755b88a1f159c0f38587b1746
+SHA256: 37e45d95755cc1a7289133db5e2d48d066f07d9ea5fd4dc1a5089e74344713a3
+Section: 越狱增强
+Description: 给Choicy增加已设置置顶 / 进程页面本地缓存。(支持iOS 15-17)
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: crctdd
+Name: Choicy新补丁-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.crctdd.choicy-patch.json
+
+Package: com.crctdd.ios27animation
+Version: 0.1.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27, com.crctdd.ios27animation
+Replaces: com.crctdd.ios27animation
+Filename: ./debs/iOS27 Animation-RootHide_0.1.3.deb
+Size: 40476
+MD5sum: 6a2a388e1a12d71f72c4337a2c155e0d
+SHA1: 14fa28d51cf27d5e37310fa2b08391ea30f98705
+SHA256: 2bd05ece8aab07caa95b8183488a2ee52ee057b7f3d05a1d19f61e063716d696
+Section: 系统增强
+Description: i0S27过渡动画；无设置项。（支持i0S15-17)
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: crctdd
+Name: iOS27 Animation-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.crctdd.ios27animation.json
+
+Package: com.crctdd.ios27animation
+Version: 0.1.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27, com.crctdd.ios27animation
+Replaces: com.crctdd.ios27animation
+Filename: ./debs/iOS27 Animation-Rootless_0.1.3.deb
+Size: 40560
+MD5sum: c423735e6691bc154a8452bba781aa2f
+SHA1: 1790e966a310d8c668649d0b5c8ad98c1ba14abf
+SHA256: e090abb338c996c55363bde2ce75410aa3f086b57de247b98206a4a1a54b8410
+Section: 系统增强
+Description: i0S27过渡动画；无设置项。（支持i0S15-17)
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: crctdd
+Name: iOS27 Animation-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.crctdd.ios27animation.json
+
 Package: com.custom.amap.donk
-Version: 1.4
+Version: 1.6
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.amap.donk
 Replaces: com.custom.amap.donk
 Filename: ./debs/no_download/protected.deb
-Size: 62672
-MD5sum: 8eeb9ce7c00e1a198d0bd370a32e5982
-SHA1: 99864634f92756ed7c9a92c7e80dfc5bca6a97fc
-SHA256: f26013329b2935a69b4fc197d789b5bb319f0e496fdab4c26ad5987e1e4da0bb
+Size: 71108
+MD5sum: d2e0ace49590b344bf53ba25887e5cac
+SHA1: 2630be1a3f34d92fd1987bc38411c6a0c7484508
+SHA256: 8069716e3add05daf27983f9a0053329f34f40dfd97fae114a4302ac0baf15a9
 Section: 软件精简
-Description: 隐藏精简高德首页瀑布流
- - 搜索结果页工具、打车页广告等界面
- - 移除官方底栏，提供可自定义的原生悬浮控制面板。
- - 双指长按或长按首页右上角➕号可唤出设置面板
+Description: 高德地图净化与悬浮底栏：自建磨砂悬浮栏替代原生底栏，首页与打车页深度净化，搜索框轮转字可去可改。
+ - 悬浮底栏：五槽开关可调，左缘右滑返回首页
+ - 首页净化：信息流、横幅、活动专区与弹窗广告清理
+ - 搜索框：轮转推荐词隐藏，长按可自定义显示文字
+ - 打车页：只保留回家/上班一栏及以上内容
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 高德净化-RootHide
@@ -1429,21 +1471,23 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.amap.donk
-Version: 1.4
+Version: 1.6
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.amap.donk
 Replaces: com.custom.amap.donk
 Filename: ./debs/no_download/protected.deb
-Size: 62460
-MD5sum: 21842978a389c57aa3895af7563db6da
-SHA1: 4a0979a821d30eca64a4066aaa7d9929139fd3a9
-SHA256: 48f3099655357d1b7fabee561f6f55608f4aa23b4442aa33281a2df1e00ffeae
+Size: 70608
+MD5sum: 7cb5196ebb6e3675701f0e0b09219a0a
+SHA1: 6620bee6a05acf6d6e021cbf54ede03aeba8e253
+SHA256: d5c39c6069266e4bacac0b80cde7060681132522a36cff051d9be1742f56bf9e
 Section: 软件精简
-Description: 隐藏精简高德首页瀑布流
- - 搜索结果页工具、打车页广告等界面
- - 移除官方底栏，提供可自定义的原生悬浮控制面板。
- - 双指长按或长按首页右上角➕号可唤出设置面板
+Description: 高德地图净化与悬浮底栏：自建磨砂悬浮栏替代原生底栏，首页与打车页深度净化，搜索框轮转字可去可改。
+ - 悬浮底栏：五槽开关可调，左缘右滑返回首页
+ - 首页净化：信息流、横幅、活动专区与弹窗广告清理
+ - 搜索框：轮转推荐词隐藏，长按可自定义显示文字
+ - 打车页：只保留回家/上班一栏及以上内容
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 高德净化-Rootless
@@ -1452,39 +1496,16 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.app.donk
-Version: 1.4
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.app.donk
-Replaces: com.custom.app.donk
-Filename: ./debs/no_download/protected.deb
-Size: 60052
-MD5sum: 7ad0a0e5723ee49f7e5ee39c05c2ddb8
-SHA1: cd4d96fdfb4f72fdd4c9dc218beffd78cbcbd110
-SHA256: d7f90e6abb4826706ab993fce5dec868713f84a0d679957fa405885c2ea36cad
-Section: 软件精简
-Description: 去除酷安开屏及贴间广告
- - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与搜索圆钮
- - 直达越狱：启动酷安可直达“iOS越狱”话题并默认最新排序
- - 快捷设置面板：长按左上角头像呼出设置，支持自定义底栏各按钮显隐、震动反馈开关与挡位调节
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 酷安净化-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.app.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.app.donk
-Version: 1.4
+Version: 2.0
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.app.donk
 Replaces: com.custom.app.donk
 Filename: ./debs/no_download/protected.deb
-Size: 60172
-MD5sum: 4abe3e22de6c9eb2eb1cca4612773fb0
-SHA1: 588b9db5409bebdd43521703374eb5be1c3a2c5d
-SHA256: e2c419a5df0faa2b74df023a884894044c160b1a7fec405004a047bdf6d288cf
+Size: 106996
+MD5sum: c0516c8c758bdcc0061de67929aadbd3
+SHA1: 9a7de0a8fdc4fb553951cdff8d24ddb88e849823
+SHA256: e42373aa81219c90ee86c972696154e28cbad27eaea4e51a1ee7214658d1f5eb
 Section: 软件精简
 Description: 去除酷安开屏及贴间广告
  - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与搜索圆钮
@@ -1494,6 +1515,29 @@ Description: 去除酷安开屏及贴间广告
 Author: donk
 Name: 酷安净化-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.app.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.app.donk
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.app.donk
+Replaces: com.custom.app.donk
+Filename: ./debs/no_download/protected.deb
+Size: 107240
+MD5sum: 465c8ff48b799b8d67591f88899ed639
+SHA1: 066fab8c6f668fd822ad85fdf6da19cc41b24c9e
+SHA256: 489280e699677aad57b88d37b92d83d26eeffbdc4c3d162fbda19d18f2830538
+Section: 软件精简
+Description: 去除酷安开屏及贴间广告
+ - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与搜索圆钮
+ - 直达越狱：启动酷安可直达“iOS越狱”话题并默认最新排序
+ - 快捷设置面板：长按左上角头像呼出设置，支持自定义底栏各按钮显隐、震动反馈开关与挡位调节
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 酷安净化-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.app.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -1628,22 +1672,22 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.ctclient.donk
-Version: 1.0
+Version: 1.2
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.ctclient.donk
 Replaces: com.custom.ctclient.donk
 Filename: ./debs/no_download/protected.deb
-Size: 117188
-MD5sum: d9ec8a65e4511e412ae4b2d59a5187d2
-SHA1: b2eb5aa8bae1922234a6c3a16e27919d673ee920
-SHA256: fef675904580c768258e6f665a54cd45cda938866cae6c112f0288287b61e7f1
+Size: 367320
+MD5sum: 2c5e2677c916432c1dc4136b69d1fe1c
+SHA1: 48ecd5261617717e620732affc5c42fa2c731f5a
+SHA256: dcbdd8aa086f9067a12af0df2fc972b7585bdd5d2eade70f29c6148ef9ecd840
 Section: 软件精简
-Description: 中国电信简洁首页：全屏盖层重构原首页，只留数据与常用入口。
- - 话费流量：实时显示原首页数据，点按直达账单、流量、语音详�
- - 快捷入口：搜索、服务大厅、在线客服、充话费直达官方页，右滑返回
- - 个人入口：头像进个人页，齿轮直达电信设置
- - 底栏与开屏：原底栏同色隐藏、子页自动让位，开屏广告无痕跳过
+Description: 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口，开屏广告与原底栏一并去掉。
+ - 话费账单：主卡大字显示，点按直达详细账单
+ - 流量语音：双半卡并排，实时数据自动抓取
+ - 常用入口：搜索、服务大厅、客服、充话费直达
+ - 原版切换：右上角一键互切，原版顶栏搜索旁带圆环的「新版」钮切回
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 电信精简-RootHide
@@ -1652,22 +1696,22 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.ctclient.donk
-Version: 1.0
+Version: 1.2
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.ctclient.donk
 Replaces: com.custom.ctclient.donk
 Filename: ./debs/no_download/protected.deb
-Size: 117176
-MD5sum: 9afe17c89409c36d10e4bc5febee7d39
-SHA1: 2af38576b5be44111c3250e1a0fb6cb13332acf5
-SHA256: b65b60da90917cb3559730badede97587c65737a300b7c037bfccec955a9bd8b
+Size: 367836
+MD5sum: b3bd9cdef7bb972b25b701ee629aa912
+SHA1: 5f992c11beb98986b368479f25d28ead3760234a
+SHA256: 9ce8ebbf23106959f40a2ad8c20f996988c2b5c317bd47c2619f2cfb3e5191a1
 Section: 软件精简
-Description: 中国电信简洁首页：全屏盖层重构原首页，只留数据与常用入口。
- - 话费流量：实时显示原首页数据，点按直达账单、流量、语音详�
- - 快捷入口：搜索、服务大厅、在线客服、充话费直达官方页，右滑返回
- - 个人入口：头像进个人页，齿轮直达电信设置
- - 底栏与开屏：原底栏同色隐藏、子页自动让位，开屏广告无痕跳过
+Description: 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口，开屏广告与原底栏一并去掉。
+ - 话费账单：主卡大字显示，点按直达详细账单
+ - 流量语音：双半卡并排，实时数据自动抓取
+ - 常用入口：搜索、服务大厅、客服、充话费直达
+ - 原版切换：右上角一键互切，原版顶栏搜索旁带圆环的「新版」钮切回
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 电信精简-Rootless
@@ -1676,92 +1720,16 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.dingtalk.donk
-Version: 1.6
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.dingtalk.donk
-Replaces: com.custom.dingtalk.donk
-Filename: ./debs/no_download/protected.deb
-Size: 104276
-MD5sum: ddfe5268873aa7407b63d393b535e6e0
-SHA1: 54ef219e4943b6183180e56cdd44ac83862d1cd7
-SHA256: 2fc4d5fe0c3a0b140de0c3723a2f2d87e49683f38a16ced927c5f59dc39d929b
-Section: 软件增强
-Description: 个人自用小布丁
- - 解决钉钉在分组的同时，可以默认进入消息列而不是分组列
- - 默认全局头像圆角功能
- - 去除聊天页面上方工具栏
- - 统一配色去除置顶色差
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 钉钉默认消息列-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.dingtalk.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.dingtalk.donk
-Version: 1.6
+Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.dingtalk.donk
 Replaces: com.custom.dingtalk.donk
 Filename: ./debs/no_download/protected.deb
-Size: 104580
-MD5sum: fde2db362419a470302ba18c288b668a
-SHA1: f07b5239e79cf959ccdb6e91ec43ff01711f23ff
-SHA256: 4c6d4843170dd95ed719fed9f5e282f1dd4594b038fc29e854828ac054bf9cdc
-Section: 软件增强
-Description: 个人自用小布丁
- - 解决钉钉在分组的同时，可以默认进入消息列而不是分组列
- - 默认全局头像圆角功能
- - 去除聊天页面上方工具栏
- - 统一配色去除置顶色差
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 钉钉默认消息列-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.dingtalk.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.dingtalk.donk
-Version: 1.7
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.dingtalk.donk
-Replaces: com.custom.dingtalk.donk
-Filename: ./debs/no_download/protected.deb
-Size: 118384
-MD5sum: dfc79b6c3ec333906784762f5e59ed20
-SHA1: ce2f1f50d3a38a18642d21fdcb658cced3c62cdd
-SHA256: 714538ed5bfe6174f57dc78f32bdbfba3f261fe6370ea25b42821febd5bd2df7
-Section: 软件增强
-Description: 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群头像快捷入口。
- - 悬浮底栏：磨砂胶囊，可排序、设默认页，角标同步
- - 卡片界面：消息、聊天、工作台统一圆角卡片
- - 头像入口：点头像进群文件，长按搜聊天记录
- - 防撤回：撤回留提示并存档，重启不丢
- - 个性设置：震动、隐藏底栏、恢复上次页面
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 钉钉默认消息列-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.dingtalk.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.dingtalk.donk
-Version: 1.7
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.dingtalk.donk
-Replaces: com.custom.dingtalk.donk
-Filename: ./debs/no_download/protected.deb
-Size: 118876
-MD5sum: cbcceef5d39c2d5ab3efc8be5eef2871
-SHA1: 78f4fe6efbe2836faefbd583e86a43d8b40d07f3
-SHA256: 27051f0d9340af9e23919156e194c5067222c7560d4061db48ab7be6265a5146
+Size: 125920
+MD5sum: d167b7cf0e5d2c9c6ce3b7290fbd7108
+SHA1: da134a17a8886e929443ca0701c4be6b90cbc386
+SHA256: 32a67ff783a4fd92b4982c76401699efec67b1153fc078046593f9538ae7d2e8
 Section: 软件增强
 Description: 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群头像快捷入口。
  - 悬浮底栏：磨砂胶囊，可排序、设默认页，角标同步
@@ -1774,6 +1742,32 @@ Description: 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群�
 Author: donk
 Name: 钉钉默认消息列-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.dingtalk.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.dingtalk.donk
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.dingtalk.donk
+Replaces: com.custom.dingtalk.donk
+Filename: ./debs/no_download/protected.deb
+Size: 126060
+MD5sum: 58de0bba39bc0023eeb5511757da0724
+SHA1: 22d5a370b9a9f4096cfdd6e745a521a0c8e4d1a3
+SHA256: 931e4b0548978c25b06276c1bab831064a88aeca8f7448dbef83e0a27f13743a
+Section: 软件增强
+Description: 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群头像快捷入口。
+ - 悬浮底栏：磨砂胶囊，可排序、设默认页，角标同步
+ - 卡片界面：消息、聊天、工作台统一圆角卡片
+ - 头像入口：点头像进群文件，长按搜聊天记录
+ - 防撤回：撤回留提示并存档，重启不丢
+ - 个性设置：震动、隐藏底栏、恢复上次页面
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 钉钉默认消息列-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.dingtalk.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -1821,25 +1815,55 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.fleamarket.donk
-Version: 1.0
+Package: com.custom.discover.donk
+Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: donk
-Conflicts: com.custom.fleamarket.donk
-Replaces: com.custom.fleamarket.donk
+Conflicts: com.custom.discover.donk
+Replaces: com.custom.discover.donk
 Filename: ./debs/no_download/protected.deb
-Size: 37808
-MD5sum: b27e573e98c39f9b2509dee29ac156e9
-SHA1: fc9b61510774383528825c07df9cc9843eb6abd6
-SHA256: 1c479b31ccac7aa55e4c4930a71618d826ac933869616659db9af7b69f0772ac
+Size: 129972
+MD5sum: 6949ffd7502722d2d764af433b33d3d4
+SHA1: 24057a2935a046fcddf377495a05f6c90148e933
+SHA256: 7ca22f9fb77d483d9299bfcf0f814fb2e63f0e92f3129bf2e4684d0ce8c0efcd
 Section: 软件精简
-Description: 闲鱼默认去开屏秒进主页面
- - 实时开/关底栏按钮
- - 闲鱼任意页面双指长按弹窗调整界面
+Description:
+ - 悬浮底栏：液态胶囊＋拖动药丸＋滚动收起
+ - 手风琴面板：四分类原位展开，六滑杆调外观
+ - 无水印保存：笔记评论图片视频去水印保存
+ - 频道顶栏：频道改名排序＋顶部玻璃
+ - 纯净模式：过滤首页广告与直播
+ - 面板呼出：双指长按底栏，或长按左上角菜单
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 闲鱼净化-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.fleamarket.donk.json
+Name: 小红薯精简-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.discover.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.discover.donk
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.discover.donk
+Replaces: com.custom.discover.donk
+Filename: ./debs/no_download/protected.deb
+Size: 129908
+MD5sum: ad3c684d1f9347b0d8c807f377582b54
+SHA1: 8a0ab3aef22bfa30b5b28b8c828add4698ae9b8c
+SHA256: 063b1191fdfbb75e330107028261c2d3562de05b5f41d259db31306e8605fadd
+Section: 软件精简
+Description:
+ - 悬浮底栏：液态胶囊＋拖动药丸＋滚动收起
+ - 手风琴面板：四分类原位展开，六滑杆调外观
+ - 无水印保存：笔记评论图片视频去水印保存
+ - 频道顶栏：频道改名排序＋顶部玻璃
+ - 纯净模式：过滤首页广告与直播
+ - 面板呼出：双指长按底栏，或长按左上角菜单
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 小红薯精简-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.discover.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -1865,26 +1889,75 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.iphoneclient
+Package: com.custom.fleamarket.donk
 Version: 1.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: donk
-Conflicts: com.custom.iphoneclient
-Replaces: com.custom.iphoneclient
+Conflicts: com.custom.fleamarket.donk
+Replaces: com.custom.fleamarket.donk
 Filename: ./debs/no_download/protected.deb
-Size: 9080
-MD5sum: f0c97ccb48a26d35a0e01f04d5211ca7
-SHA1: 12f1308e468deeb224e40f8c24a1feb8562ae769
-SHA256: f329160f4524312517fce997cc4ae02c1142a5859bf74a168c679cbe0ea6eea8
+Size: 37808
+MD5sum: b27e573e98c39f9b2509dee29ac156e9
+SHA1: fc9b61510774383528825c07df9cc9843eb6abd6
+SHA256: 1c479b31ccac7aa55e4c4930a71618d826ac933869616659db9af7b69f0772ac
 Section: 软件精简
-Description: 去除AlipayLite底栏
- - 并把搜索框移动到原底栏位置
- - 长按右上角“+”号可快捷跳转至底栏“我的”
- - 无独立设置页面，安装完成立即生效
+Description: 闲鱼默认去开屏秒进主页面
+ - 实时开/关底栏按钮
+ - 闲鱼任意页面双指长按弹窗调整界面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: AlipayLite精简-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.iphoneclient.json
+Name: 闲鱼净化-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.fleamarket.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.ios.donk
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.ios.donk
+Replaces: com.custom.ios.donk
+Filename: ./debs/no_download/protected.deb
+Size: 77968
+MD5sum: c0ae620062e2e970888b635b54657ffa
+SHA1: c3c8aa097f3fbb2f9a04392f4ad666de1775d9b9
+SHA256: d11400ab25fc92b1dff4ecc78a837416194dee5fcd0ce06ba6e3e23222a77485
+Section: 软件精简
+Description: Telegram 悬浮磨砂底栏＋净化：原生底栏换成 A 式胶囊磨砂，设置页压栈进出、滑动返回不闪，底部渐隐雾层一并去除。
+ - 底栏：四槽胶囊＋搜索圆钮，槽位可开关、长按拖动排序，角标同步镜像
+ - 净化：隐藏新建按钮与动态入口
+ - 外观：高度、大小、描边、玻璃浓度四滑杆即时调节
+ - 页签：恢复上次页签与默认进入页可设
+ - 面板呼出：长按聊天页右上「•••」钮
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 飞机悬浮-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.ios.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.ios.donk
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.ios.donk
+Replaces: com.custom.ios.donk
+Filename: ./debs/no_download/protected.deb
+Size: 77904
+MD5sum: 1956e0a8f1c7016b264974d5ddb722e3
+SHA1: abc06fc50cfda600c1a0ad0cb8b1073666ed8ccf
+SHA256: 9052776c9cc05307f986666ad189239a85c9504d1594c143852890051791b755
+Section: 软件精简
+Description: Telegram 悬浮磨砂底栏＋净化：原生底栏换成 A 式胶囊磨砂，设置页压栈进出、滑动返回不闪，底部渐隐雾层一并去除。
+ - 底栏：四槽胶囊＋搜索圆钮，槽位可开关、长按拖动排序，角标同步镜像
+ - 净化：隐藏新建按钮与动态入口
+ - 外观：高度、大小、描边、玻璃浓度四滑杆即时调节
+ - 页签：恢复上次页签与默认进入页可设
+ - 面板呼出：长按聊天页右上「•••」钮
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 飞机悬浮-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.ios.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -1908,6 +1981,29 @@ Description: 去除AlipayLite底栏
 Author: donk
 Name: AlipayLite精简-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.iphoneclient.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.iphoneclient
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.iphoneclient
+Replaces: com.custom.iphoneclient
+Filename: ./debs/no_download/protected.deb
+Size: 9080
+MD5sum: f0c97ccb48a26d35a0e01f04d5211ca7
+SHA1: 12f1308e468deeb224e40f8c24a1feb8562ae769
+SHA256: f329160f4524312517fce997cc4ae02c1142a5859bf74a168c679cbe0ea6eea8
+Section: 软件精简
+Description: 去除AlipayLite底栏
+ - 并把搜索框移动到原底栏位置
+ - 长按右上角“+”号可快捷跳转至底栏“我的”
+ - 无独立设置页面，安装完成立即生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: AlipayLite精简-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.iphoneclient.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -1963,28 +2059,6 @@ PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.jdmobile
 Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: Local User
-Conflicts: com.custom.jdmobile.rootless, com.custom.jdmobile.rootless
-Replaces: com.custom.jdmobile.rootless, com.custom.jdmobile.rootless
-Filename: ./debs/京东优化-Rootless_1.0.deb
-Size: 20484
-MD5sum: 58f73790915804e7f5b8ff97616efb29
-SHA1: 3a0624a0f29d3a1ed6bec9de4017530878fccaa6
-SHA256: f7a45b69f30b764de8ea8a8a38b3ae4a97960535a891bd3a741be977cf824bd2
-Section: 软件精简
-Description: 隐藏京东首页底栏、逛、消息、购物车、我的、隐藏搜索推荐
- - 去购物车推荐、去我的页推荐、去优惠页横幅、去消息页推荐
- - 禁用首页下拉、去右上角广告、去除开屏广告
- - 京东底栏长按弹出面板
- - 支持目前商城16.0.50版本
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Local User
-Name: 京东优化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.jdmobile.json
-
-Package: com.custom.jdmobile
-Version: 1.0
 Architecture: iphoneos-arm64e
 Maintainer: Local User
 Conflicts: com.custom.jdmobile.roothide, com.custom.jdmobile.roothide
@@ -2004,6 +2078,28 @@ Description: 隐藏京东首页底栏、逛、消息、购物车、我的、隐�
 Author: Local User
 Name: 京东优化-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.jdmobile.json
+
+Package: com.custom.jdmobile
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Local User
+Conflicts: com.custom.jdmobile.rootless, com.custom.jdmobile.rootless
+Replaces: com.custom.jdmobile.rootless, com.custom.jdmobile.rootless
+Filename: ./debs/京东优化-Rootless_1.0.deb
+Size: 20484
+MD5sum: 58f73790915804e7f5b8ff97616efb29
+SHA1: 3a0624a0f29d3a1ed6bec9de4017530878fccaa6
+SHA256: f7a45b69f30b764de8ea8a8a38b3ae4a97960535a891bd3a741be977cf824bd2
+Section: 软件精简
+Description: 隐藏京东首页底栏、逛、消息、购物车、我的、隐藏搜索推荐
+ - 去购物车推荐、去我的页推荐、去优惠页横幅、去消息页推荐
+ - 禁用首页下拉、去右上角广告、去除开屏广告
+ - 京东底栏长按弹出面板
+ - 支持目前商城16.0.50版本
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Local User
+Name: 京东优化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.jdmobile.json
 
 Package: com.custom.jegotrip
 Version: 1.0
@@ -2143,30 +2239,6 @@ PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.mihome.donk
 Version: 1.3
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.mihome.donk
-Replaces: com.custom.mihome.donk
-Filename: ./debs/no_download/protected.deb
-Size: 44872
-MD5sum: 97a4ec070676aab6a213f8d7d1c03f93
-SHA1: cc8fd98d45c53915ffebf266d45d9973a21615e3
-SHA256: cde9c597bf50f5152bbda72b3b01b2f8371b8eb9e38663d025a99de60b02d241
-Section: 软件精简
-Description: 给米家换一条磨砂悬浮底栏
- - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与消息圆钮
- - 自动唤醒摄像头：每次切换到首页自动唤醒摄像头播放，打开即可看监控
- - 快捷设置面板：双指长按呼出设置，支持自定义底栏各按钮显隐、冷启动默认进首页、隐藏所有底栏
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 米家净化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.mihome.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.mihome.donk
-Version: 1.3
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.mihome.donk
@@ -2189,25 +2261,75 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.musically
-Version: 1.0
-Architecture: iphoneos-arm64e
+Package: com.custom.mihome.donk
+Version: 1.3
+Architecture: iphoneos-arm64
 Maintainer: donk
-Conflicts: com.custom.musically
-Replaces: com.custom.musically
+Conflicts: com.custom.mihome.donk
+Replaces: com.custom.mihome.donk
 Filename: ./debs/no_download/protected.deb
-Size: 9688
-MD5sum: 12ad0229d7428ab394bf85c83db842f5
-SHA1: c91eebfbbabbf528b4497c3d295807942ccf107e
-SHA256: 42c41580a4717d0e8157ca6801f0221791d52bb6ec4f6691bdeee66f071202af
+Size: 44872
+MD5sum: 97a4ec070676aab6a213f8d7d1c03f93
+SHA1: cc8fd98d45c53915ffebf266d45d9973a21615e3
+SHA256: cde9c597bf50f5152bbda72b3b01b2f8371b8eb9e38663d025a99de60b02d241
 Section: 软件精简
-Description: 精简tikTok底栏tab栏
- - 长按底部触发弹窗，可自行选项
+Description: 给米家换一条磨砂悬浮底栏
+ - 磨砂悬浮底栏：隐藏官方底栏，替换为自适应磨砂悬浮胶囊与消息圆钮
+ - 自动唤醒摄像头：每次切换到首页自动唤醒摄像头播放，打开即可看监控
+ - 快捷设置面板：双指长按呼出设置，支持自定义底栏各按钮显隐、冷启动默认进首页、隐藏所有底栏
  - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: tikTok精简底栏-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.musically.json
+Name: 米家净化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.mihome.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.mobilebusiness.donk
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.mobilebusiness.donk
+Replaces: com.custom.mobilebusiness.donk
+Filename: ./debs/no_download/protected.deb
+Size: 214524
+MD5sum: 4946e582f9f2faaa4a3710b1306ebea2
+SHA1: 47b37468d9b8becd1bc87b9b02eed30cf7787fbe
+SHA256: 43bda8e4959ac7ff78580279002238323c3ed01300f6f54bb6f9dc3162947752
+Section: 软件精简
+Description: 联通首页整页重构，粉红新版面只留话费、流量、语音和常用入口，清爽直达。
+ - 话费流量：点卡直达余量与账单详�
+ - 常用入口：搜索、服务大厅、充话费一键直达
+ - 在线客服：通通助手秒开，图标指纹自学认人
+ - 开屏广告：冷启动与切回前台一并屏蔽
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 联通优化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.mobilebusiness.donk.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.mobilebusiness.donk
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.mobilebusiness.donk
+Replaces: com.custom.mobilebusiness.donk
+Filename: ./debs/no_download/protected.deb
+Size: 215104
+MD5sum: da6ef1a60e64beb93b5c27b00c710990
+SHA1: dfa78996d24b2267bf7be5fc5f6bd44f12c6649f
+SHA256: 272c0b197e6b02ea04c8650dfad80c117ec41c7c55cab2fbec5be1379e75b51d
+Section: 软件精简
+Description: 联通首页整页重构，粉红新版面只留话费、流量、语音和常用入口，清爽直达。
+ - 话费流量：点卡直达余量与账单详�
+ - 常用入口：搜索、服务大厅、充话费一键直达
+ - 在线客服：通通助手秒开，图标指纹自学认人
+ - 开屏广告：冷启动与切回前台一并屏蔽
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 联通优化-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.mobilebusiness.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2230,6 +2352,28 @@ Description: 精简tikTok底栏tab栏
 Author: donk
 Name: tikTok精简底栏-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.musically.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.musically
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.musically
+Replaces: com.custom.musically
+Filename: ./debs/no_download/protected.deb
+Size: 9688
+MD5sum: 12ad0229d7428ab394bf85c83db842f5
+SHA1: c91eebfbbabbf528b4497c3d295807942ccf107e
+SHA256: 42c41580a4717d0e8157ca6801f0221791d52bb6ec4f6691bdeee66f071202af
+Section: 软件精简
+Description: 精简tikTok底栏tab栏
+ - 长按底部触发弹窗，可自行选项
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: tikTok精简底栏-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.musically.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2287,29 +2431,6 @@ PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.pinduoduo.donk
 Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.pinduoduo.donk
-Replaces: com.custom.pinduoduo.donk
-Filename: ./debs/no_download/protected.deb
-Size: 54308
-MD5sum: 540bc4ab4f012edc694cffec505fc635
-SHA1: b1f225bc617ba115d1144ea01b8cd30539fc0ecc
-SHA256: 4657610c11ea692aaeb94a115d06deffebd3164573693fea6d9a58a8850eadfc
-Section: 软件精简
-Description: 支持视图隐藏自定义
- - 双指长按唤起设置面板，自由开关隐藏项
- - 默认去除首页及个人中心瀑布流推广广告
- - 无独立设置页面，安装完成立即生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 拼多多净化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.pinduoduo.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.pinduoduo.donk
-Version: 1.2
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.pinduoduo.donk
@@ -2331,25 +2452,26 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.qdreaderappstore
-Version: 1.0
+Package: com.custom.pinduoduo.donk
+Version: 1.2
 Architecture: iphoneos-arm64
 Maintainer: donk
-Conflicts: com.custom.qdreaderappstore
-Replaces: com.custom.qdreaderappstore
+Conflicts: com.custom.pinduoduo.donk
+Replaces: com.custom.pinduoduo.donk
 Filename: ./debs/no_download/protected.deb
-Size: 5348
-MD5sum: e1a283a3f91a823af861307cfde026ef
-SHA1: 0cc9ebac562b7177bdf7bbfd9705781c5eb0e54b
-SHA256: 1e4f920e0d1c2ccad53c44d06db9e56a113ee2af3e94be5cf27f45b9e669fe42
+Size: 54308
+MD5sum: 540bc4ab4f012edc694cffec505fc635
+SHA1: b1f225bc617ba115d1144ea01b8cd30539fc0ecc
+SHA256: 4657610c11ea692aaeb94a115d06deffebd3164573693fea6d9a58a8850eadfc
 Section: 软件精简
-Description: 去除底部“分享”和“发现”以及“种出好运”浮窗
- - 仅保留底部“书架”-“我”
- - 插件无设置项安装即可生效
+Description: 支持视图隐藏自定义
+ - 双指长按唤起设置面板，自由开关隐藏项
+ - 默认去除首页及个人中心瀑布流推广广告
+ - 无独立设置页面，安装完成立即生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 起点精简底栏-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.qdreaderappstore.json
+Name: 拼多多净化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.pinduoduo.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2372,6 +2494,28 @@ Description: 去除底部“分享”和“发现”以及“种出好运”浮�
 Author: donk
 Name: 起点精简底栏-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.qdreaderappstore.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.qdreaderappstore
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.qdreaderappstore
+Replaces: com.custom.qdreaderappstore
+Filename: ./debs/no_download/protected.deb
+Size: 5348
+MD5sum: e1a283a3f91a823af861307cfde026ef
+SHA1: 0cc9ebac562b7177bdf7bbfd9705781c5eb0e54b
+SHA256: 1e4f920e0d1c2ccad53c44d06db9e56a113ee2af3e94be5cf27f45b9e669fe42
+Section: 软件精简
+Description: 去除底部“分享”和“发现”以及“种出好运”浮窗
+ - 仅保留底部“书架”-“我”
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 起点精简底栏-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.qdreaderappstore.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2427,28 +2571,6 @@ PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.reader
 Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: Local User
-Conflicts: com.custom.reader
-Replaces: com.custom.reader
-Filename: ./debs/no_download/protected.deb
-Size: 39932
-MD5sum: 3064898f3f0a6f9a8a1631007089cbcb
-SHA1: 00096e9106bfe5eca764be5b7636792c3b638072
-SHA256: 2c8e4d6d0b8b38b1bd3646595046214eea0e36f90b51b167b560f69e5028e13e
-Section: 软件精简
-Description: 去除多看阅读无用底栏
- - 仅保留书架-我
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Local User
-Name: 多看阅读精简-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.reader.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.reader
-Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: Local User
 Conflicts: com.custom.reader
@@ -2469,29 +2591,27 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.sileostore.donk
-Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.sileostore.donk
-Replaces: com.custom.sileostore.donk
-Filename: ./debs/Sileo悬浮底栏-Rootless.deb
-Size: 88984
-MD5sum: d630ec2ecad082678e99c36c3dde8514
-SHA1: 44eb4c861bb69a20a422abf2e87afe6c19bbc8b3
-SHA256: 0e57d4ebdd3368fb811f7c404c6b40f244fa80ed34bf4302335d106acfedd8b5
-Section: 越狱增强
-Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。
- - 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘
- - 卡片风格：精选、新闻、软件源、软件包四页卡片化
- - 槽位定制：长按拖动排序，角标镜像与默认进入页
- - 弹窗屏蔽：拦软件源刷新报错弹窗，返回不闪烁
- - 架构指示：包列表标注 arm64e 与 arm64 色条
+Package: com.custom.reader
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Local User
+Conflicts: com.custom.reader
+Replaces: com.custom.reader
+Filename: ./debs/no_download/protected.deb
+Size: 39932
+MD5sum: 3064898f3f0a6f9a8a1631007089cbcb
+SHA1: 00096e9106bfe5eca764be5b7636792c3b638072
+SHA256: 2c8e4d6d0b8b38b1bd3646595046214eea0e36f90b51b167b560f69e5028e13e
+Section: 软件精简
+Description: 去除多看阅读无用底栏
+ - 仅保留书架-我
  - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: Sileo悬浮底栏-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.sileostore.donk.json
+Author: Local User
+Name: 多看阅读精简-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.reader.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.sileostore.donk
 Version: 1.2
@@ -2516,6 +2636,30 @@ Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官�
 Author: donk
 Name: Sileo悬浮底栏-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.sileostore.donk.json
+
+Package: com.custom.sileostore.donk
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.sileostore.donk
+Replaces: com.custom.sileostore.donk
+Filename: ./debs/Sileo悬浮底栏-Rootless.deb
+Size: 88984
+MD5sum: d630ec2ecad082678e99c36c3dde8514
+SHA1: 44eb4c861bb69a20a422abf2e87afe6c19bbc8b3
+SHA256: 0e57d4ebdd3368fb811f7c404c6b40f244fa80ed34bf4302335d106acfedd8b5
+Section: 越狱增强
+Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。
+ - 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘
+ - 卡片风格：精选、新闻、软件源、软件包四页卡片化
+ - 槽位定制：长按拖动排序，角标镜像与默认进入页
+ - 弹窗屏蔽：拦软件源刷新报错弹窗，返回不闪烁
+ - 架构指示：包列表标注 arm64e 与 arm64 色条
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: Sileo悬浮底栏-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.sileostore.donk.json
 
 Package: com.custom.taobao4iphone
 Version: 1.2
@@ -2657,28 +2801,6 @@ PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.tlsmartbike.donk
 Version: 1.3
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.tlsmartbike.donk
-Replaces: com.custom.tlsmartbike.donk
-Filename: ./debs/no_download/protected.deb
-Size: 57580
-MD5sum: 8b44258039b54f16416823271da59e3e
-SHA1: 787683351ccb0d4334b4a5a970232a47ed55115d
-SHA256: 378fafbe57715b2f4e2f4f01736b6128ac0b28fd8be6a2f276fa79fc78669238
-Section: 软件精简
-Description: 移除台铃智能底栏
- - 并增加双指长按进入设置项
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 台铃智能精简-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.tlsmartbike.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.tlsmartbike.donk
-Version: 1.3
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.tlsmartbike.donk
@@ -2699,25 +2821,25 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
-Package: com.custom.weibo
-Version: 1.0
-Architecture: iphoneos-arm64e
+Package: com.custom.tlsmartbike.donk
+Version: 1.3
+Architecture: iphoneos-arm64
 Maintainer: donk
-Conflicts: com.custom.weibo
-Replaces: com.custom.weibo
+Conflicts: com.custom.tlsmartbike.donk
+Replaces: com.custom.tlsmartbike.donk
 Filename: ./debs/no_download/protected.deb
-Size: 14564
-MD5sum: e3f3d2be1f9f662e46eec9147443e357
-SHA1: 994062e8efb054bc7e5dfca38c13bba12f113e2d
-SHA256: e2117472c91d973f244bf28b2b78c51a9cbf2c2b96d5cbb9cd8d97b498b49bd2
+Size: 57580
+MD5sum: 8b44258039b54f16416823271da59e3e
+SHA1: 787683351ccb0d4334b4a5a970232a47ed55115d
+SHA256: 378fafbe57715b2f4e2f4f01736b6128ac0b28fd8be6a2f276fa79fc78669238
 Section: 软件精简
-Description: 双指长按任意位置弹出设置项
- - 隐藏底部微博-视频-发现-消息-我
- - 及去除各种广告
+Description: 移除台铃智能底栏
+ - 并增加双指长按进入设置项
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 微博精简底栏-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.weibo.json
+Name: 台铃智能精简-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.tlsmartbike.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2740,6 +2862,28 @@ Description: 双指长按任意位置弹出设置项
 Author: donk
 Name: 微博精简底栏-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.weibo.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.weibo
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.weibo
+Replaces: com.custom.weibo
+Filename: ./debs/no_download/protected.deb
+Size: 14564
+MD5sum: e3f3d2be1f9f662e46eec9147443e357
+SHA1: 994062e8efb054bc7e5dfca38c13bba12f113e2d
+SHA256: e2117472c91d973f244bf28b2b78c51a9cbf2c2b96d5cbb9cd8d97b498b49bd2
+Section: 软件精简
+Description: 双指长按任意位置弹出设置项
+ - 隐藏底部微博-视频-发现-消息-我
+ - 及去除各种广告
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 微博精简底栏-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.weibo.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2791,29 +2935,6 @@ PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.zhuanzhuan
 Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: Local User
-Conflicts: com.custom.zhuanzhuan
-Replaces: com.custom.zhuanzhuan
-Filename: ./debs/no_download/protected.deb
-Size: 33488
-MD5sum: def0c00a77c1687088cb4769cfe625c8
-SHA1: 9dd9774bf06054ed64da1c619c6ea3ce2d854a91
-SHA256: 62be657a13d78d5b429771f1b80c6fca9f83af04195f93c5afcc1caa05bc12ff
-Section: 软件增强
-Description: 转转搜索筛选助手：悬浮球面板，按机型/电池/系统版本/成色筛选，带复制链接
- - 目前仅支持筛选iPhone15及以下机型
- - 如安装无效请选择用巨魔注入器注入使用
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Local User
-Name: 转转找鸡-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.zhuanzhuan.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.zhuanzhuan
-Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: Local User
 Conflicts: com.custom.zhuanzhuan
@@ -2832,6 +2953,29 @@ Description: 转转搜索筛选助手：悬浮球面板，按机型/电池/系�
 Author: Local User
 Name: 转转找鸡-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.zhuanzhuan.json
+Tag: cydia::commercial
+PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.zhuanzhuan
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Local User
+Conflicts: com.custom.zhuanzhuan
+Replaces: com.custom.zhuanzhuan
+Filename: ./debs/no_download/protected.deb
+Size: 33488
+MD5sum: def0c00a77c1687088cb4769cfe625c8
+SHA1: 9dd9774bf06054ed64da1c619c6ea3ce2d854a91
+SHA256: 62be657a13d78d5b429771f1b80c6fca9f83af04195f93c5afcc1caa05bc12ff
+Section: 软件增强
+Description: 转转搜索筛选助手：悬浮球面板，按机型/电池/系统版本/成色筛选，带复制链接
+ - 目前仅支持筛选iPhone15及以下机型
+ - 如安装无效请选择用巨魔注入器注入使用
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Local User
+Name: 转转找鸡-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.zhuanzhuan.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -2921,28 +3065,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.dao.bottomcontrolx
 Version: 1.0.2.1
-Architecture: iphoneos-arm64e
-Maintainer: ichitaso
-Installed-Size: 444
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Conflicts: com.xcxiao.bottomcontrolx, com.ichitaso.bottomcontrolx, com.dao.bottomcontrolx
-Replaces: com.dao.bottomcontrolx
-Filename: ./debs/底部上滑手势-RootHide.deb
-Size: 46028
-MD5sum: 56f7308e60e7daf0ee225f3468729855
-SHA1: fa93a29df086f147d60b5b30091eb5702bb65766
-SHA256: e91118fa142eea76708ccee6329268efbbfc103d37be34d3feb94b6288163d81
-Section: 轻量插件
-Description: 经典的底部上滑手势
- - 底部左/中/右区域设置不一样的上滑操作
- - 根据 ichitaso 开源，简单添加中英文翻译。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: ichitaso/XCXiao
-Name: 底部上滑手势-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.dao.bottomcontrolx.json
-
-Package: com.dao.bottomcontrolx
-Version: 1.0.2.1
 Architecture: iphoneos-arm64
 Maintainer: ichitaso
 Installed-Size: 444
@@ -2962,6 +3084,28 @@ Description: 经典的底部上滑手势
 Author: ichitaso/XCXiao
 Name: 底部上滑手势-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.dao.bottomcontrolx.json
+
+Package: com.dao.bottomcontrolx
+Version: 1.0.2.1
+Architecture: iphoneos-arm64e
+Maintainer: ichitaso
+Installed-Size: 444
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Conflicts: com.xcxiao.bottomcontrolx, com.ichitaso.bottomcontrolx, com.dao.bottomcontrolx
+Replaces: com.dao.bottomcontrolx
+Filename: ./debs/底部上滑手势-RootHide.deb
+Size: 46028
+MD5sum: 56f7308e60e7daf0ee225f3468729855
+SHA1: fa93a29df086f147d60b5b30091eb5702bb65766
+SHA256: e91118fa142eea76708ccee6329268efbbfc103d37be34d3feb94b6288163d81
+Section: 轻量插件
+Description: 经典的底部上滑手势
+ - 底部左/中/右区域设置不一样的上滑操作
+ - 根据 ichitaso 开源，简单添加中英文翻译。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: ichitaso/XCXiao
+Name: 底部上滑手势-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.dao.bottomcontrolx.json
 
 Package: com.dao.keybar
 Version: 1.0.1
@@ -3015,31 +3159,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.dao.keybar
 Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: daodao
-Installed-Size: 428
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.dao.keybar
-Replaces: com.dao.keybar
-Filename: ./debs/KeyBar-RootHide_1.1.deb
-Size: 48992
-MD5sum: 1a7f8f1d9cdc84e9a346e76cc44acab0
-SHA1: aab515888527b9e8d3d1fe8bb58c33fb8a678905
-SHA256: d3e226f50831780be987933788a0f47e7ac4b75064d64777c5b41cb2bea73507
-Section: 键盘插件
-Description: 键盘下方新增快捷操作按钮
- - 支持全选、复制、剪切和粘贴
- - 按钮采用胶囊样式，带细腻的高光边缘线
- - 并自动适配深色与浅色模式
- - 按钮位置根据地球键/听写键的高度自动调整
- - 无需额外设置；长按任意按钮即可收起键盘。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: daodao
-Name: KeyBar-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.dao.keybar.json
-
-Package: com.dao.keybar
-Version: 1.1
 Architecture: iphoneos-arm64
 Maintainer: daodao
 Installed-Size: 432
@@ -3062,6 +3181,31 @@ Description: 键盘下方新增快捷操作按钮
 Author: daodao
 Name: KeyBar-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.dao.keybar.json
+
+Package: com.dao.keybar
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: daodao
+Installed-Size: 428
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.dao.keybar
+Replaces: com.dao.keybar
+Filename: ./debs/KeyBar-RootHide_1.1.deb
+Size: 48992
+MD5sum: 1a7f8f1d9cdc84e9a346e76cc44acab0
+SHA1: aab515888527b9e8d3d1fe8bb58c33fb8a678905
+SHA256: d3e226f50831780be987933788a0f47e7ac4b75064d64777c5b41cb2bea73507
+Section: 键盘插件
+Description: 键盘下方新增快捷操作按钮
+ - 支持全选、复制、剪切和粘贴
+ - 按钮采用胶囊样式，带细腻的高光边缘线
+ - 并自动适配深色与浅色模式
+ - 按钮位置根据地球键/听写键的高度自动调整
+ - 无需额外设置；长按任意按钮即可收起键盘。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: daodao
+Name: KeyBar-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.dao.keybar.json
 
 Package: com.dao.patcher
 Version: 2.1.5
@@ -3125,27 +3269,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.filzaswipeselect
 Version: 0.0.2
-Architecture: iphoneos-arm64
-Maintainer: korboy <korboybeats@gmail.com>
-Installed-Size: 184
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.filzaswipeselect
-Replaces: com.filzaswipeselect
-Filename: ./debs/Filza滑动多选-Rootless.deb
-Size: 8816
-MD5sum: 707915af8226cd0e9836bb9ad29858db
-SHA1: 2027b32cd1c121ab7f995a133d694478dbce37db
-SHA256: 79d16c7bad27ea712e80d888fc205dc18bf90160660518e404b8b47aa1e3d7f7
-Section: 越狱增强
-Description: 增加Filza的滑动多选功能
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: korboy <korboybeats@gmail.com>
-Name: Filza滑动多选-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.filzaswipeselect.json
-
-Package: com.filzaswipeselect
-Version: 0.0.2
 Architecture: iphoneos-arm64e
 Maintainer: korboy <korboybeats@gmail.com>
 Installed-Size: 184
@@ -3164,6 +3287,27 @@ Description: 增加Filza的滑动多选功能
 Author: korboy <korboybeats@gmail.com>
 Name: Filza滑动多选-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.filzaswipeselect.json
+
+Package: com.filzaswipeselect
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: korboy <korboybeats@gmail.com>
+Installed-Size: 184
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.filzaswipeselect
+Replaces: com.filzaswipeselect
+Filename: ./debs/Filza滑动多选-Rootless.deb
+Size: 8816
+MD5sum: 707915af8226cd0e9836bb9ad29858db
+SHA1: 2027b32cd1c121ab7f995a133d694478dbce37db
+SHA256: 79d16c7bad27ea712e80d888fc205dc18bf90160660518e404b8b47aa1e3d7f7
+Section: 越狱增强
+Description: 增加Filza的滑动多选功能
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: korboy <korboybeats@gmail.com>
+Name: Filza滑动多选-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.filzaswipeselect.json
 
 Package: com.hades.pullclearnc
 Version: 2.0
@@ -3210,27 +3354,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.huami.ChoicyConfigPin
 Version: 1.0-2
-Architecture: iphoneos-arm64e
-Maintainer: huami
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000), com.opa334.choicy (>> 1.5.1), com.opa334.altlist
-Conflicts: com.huami.ChoicyConfigPin, com.huami.ChoicyConfigPin
-Replaces: com.huami.ChoicyConfigPin, com.huami.ChoicyConfigPin
-Filename: ./debs/Choicy补丁-RootHide.deb
-Size: 6040
-MD5sum: 42984a3bbd3c139e90eb0a7056135ca9
-SHA1: 27e8b68baef92d47452807c53e33e1586c76629d
-SHA256: f490317fed395ac193af04ac28a161463dca984a039c0911f1ab6ac3c156912f
-Section: 越狱增强
-Description: 打开Choicy时将已调整的App/Process置顶到Section最顶部
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: huami
-Name: Choicy补丁-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.huami.ChoicyConfigPin.json
-
-Package: com.huami.ChoicyConfigPin
-Version: 1.0-2
 Architecture: iphoneos-arm64
 Maintainer: huami
 Installed-Size: 168
@@ -3249,6 +3372,27 @@ Description: 打开Choicy时将已调整的App/Process置顶到Section最顶部
 Author: huami
 Name: Choicy补丁-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.huami.ChoicyConfigPin.json
+
+Package: com.huami.ChoicyConfigPin
+Version: 1.0-2
+Architecture: iphoneos-arm64e
+Maintainer: huami
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.choicy (>> 1.5.1), com.opa334.altlist
+Conflicts: com.huami.ChoicyConfigPin, com.huami.ChoicyConfigPin
+Replaces: com.huami.ChoicyConfigPin, com.huami.ChoicyConfigPin
+Filename: ./debs/Choicy补丁-RootHide.deb
+Size: 6040
+MD5sum: 42984a3bbd3c139e90eb0a7056135ca9
+SHA1: 27e8b68baef92d47452807c53e33e1586c76629d
+SHA256: f490317fed395ac193af04ac28a161463dca984a039c0911f1ab6ac3c156912f
+Section: 越狱增强
+Description: 打开Choicy时将已调整的App/Process置顶到Section最顶部
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: huami
+Name: Choicy补丁-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.huami.ChoicyConfigPin.json
 
 Package: com.hx.wn
 Version: 1.0.5
@@ -3302,28 +3446,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.icraze.alarmsearch
 Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: iCraze
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.icraze.alarmsearch
-Replaces: com.icraze.alarmsearch
-Filename: ./debs/闹钟页面增加搜索框-Rootless.deb
-Size: 8356
-MD5sum: b9a6b4b12b7207f8b7a7c811a08b6682
-SHA1: 16d8e6712c35525369ea7c51ec40dec41fcc89d5
-SHA256: dee9c45171abac461d939744b11ec6aac0fb21b5d56fa9812b81d8a491e1a189
-Section: 轻量插件
-Description: 在时钟app闹钟界面顶部增加搜索框
- - 可根据闹钟标签内容搜索
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: iCraze
-Name: 闹钟页面增加搜索框-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.icraze.alarmsearch.json
-
-Package: com.icraze.alarmsearch
-Version: 1.0
 Architecture: iphoneos-arm64e
 Maintainer: iCraze
 Installed-Size: 168
@@ -3343,6 +3465,28 @@ Description: 在时钟app闹钟界面顶部增加搜索框
 Author: iCraze
 Name: 闹钟页面增加搜索框-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.icraze.alarmsearch.json
+
+Package: com.icraze.alarmsearch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.icraze.alarmsearch
+Replaces: com.icraze.alarmsearch
+Filename: ./debs/闹钟页面增加搜索框-Rootless.deb
+Size: 8356
+MD5sum: b9a6b4b12b7207f8b7a7c811a08b6682
+SHA1: 16d8e6712c35525369ea7c51ec40dec41fcc89d5
+SHA256: dee9c45171abac461d939744b11ec6aac0fb21b5d56fa9812b81d8a491e1a189
+Section: 轻量插件
+Description: 在时钟app闹钟界面顶部增加搜索框
+ - 可根据闹钟标签内容搜索
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: iCraze
+Name: 闹钟页面增加搜索框-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.icraze.alarmsearch.json
 
 Package: com.icraze.easynotifications
 Version: 3.0
@@ -3388,27 +3532,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.icraze.smallboards
 Version: 1.1
-Architecture: iphoneos-arm64
-Maintainer: iCraze
-Installed-Size: 152
-Depends: mobilesubstrate
-Conflicts: com.icraze.smallboard, com.icraze.smallboards
-Replaces: com.icraze.smallboards
-Filename: ./debs/SmallBoard 键盘下沉-Rootless.deb
-Size: 3808
-MD5sum: d9e2b22258001884ad346b5ac58f953b
-SHA1: d8d3ac1f879f9dbe86428451fdf01374491983f4
-SHA256: 73a6e3d3bbd14babf215bdbaf8baf6f9b1a0efdfabb3445ee9499b0bd3ab8720
-Section: 键盘插件
-Description: 缩小键盘与底部的间隙
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: iCraze
-Name: SmallBoard 键盘下沉-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.icraze.smallboards.json
-
-Package: com.icraze.smallboards
-Version: 1.1
 Architecture: iphoneos-arm64e
 Maintainer: iCraze
 Installed-Size: 152
@@ -3427,6 +3550,27 @@ Description: 缩小键盘与底部的间隙
 Author: iCraze
 Name: SmallBoard 键盘下沉-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.icraze.smallboards.json
+
+Package: com.icraze.smallboards
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 152
+Depends: mobilesubstrate
+Conflicts: com.icraze.smallboard, com.icraze.smallboards
+Replaces: com.icraze.smallboards
+Filename: ./debs/SmallBoard 键盘下沉-Rootless.deb
+Size: 3808
+MD5sum: d9e2b22258001884ad346b5ac58f953b
+SHA1: d8d3ac1f879f9dbe86428451fdf01374491983f4
+SHA256: 73a6e3d3bbd14babf215bdbaf8baf6f9b1a0efdfabb3445ee9499b0bd3ab8720
+Section: 键盘插件
+Description: 缩小键盘与底部的间隙
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: iCraze
+Name: SmallBoard 键盘下沉-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.icraze.smallboards.json
 
 Package: com.iosdump.appdata
 Version: 2.7.5
@@ -3478,26 +3622,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.iosdump.trollcmtweak
 Version: 1.1.8
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 476
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.iosdump.trollcmtweak, com.iosdump.trollcmtweak
-Replaces: com.iosdump.trollcmtweak, com.iosdump.trollcmtweak
-Filename: ./debs/TrollCM触摸轨迹-RootHide.deb
-Size: 56808
-MD5sum: d5c72e47666022d7fb46a8a5b418b63b
-SHA1: d97a49aa2c28c2b3fc4e2f1a922523b113cd49ca
-SHA256: 56f7eae5de81a57da4c7d2449b1e0e810f3b40952e31223a7fc786b3287f08f9
-Section: 美化插件
-Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: iosdump
-Name: TrollCM触摸轨迹-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.iosdump.trollcmtweak.json
-
-Package: com.iosdump.trollcmtweak
-Version: 1.1.8
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 476
@@ -3516,26 +3640,25 @@ Author: iosdump
 Name: TrollCM触摸轨迹-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.iosdump.trollcmtweak.json
 
-Package: com.iosdump.zone
-Version: 2.1.0
-Architecture: iphoneos-arm64
+Package: com.iosdump.trollcmtweak
+Version: 1.1.8
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 1164
-Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
-Conflicts: com.iosdump.zone
-Replaces: com.iosdump.zone
-Filename: ./debs/Zone 交互壁纸-Rootless.deb
-Size: 210984
-MD5sum: 6aa8378957a81e5e393c3e0f627e4b0c
-SHA1: 76f819ff27835659daaf38161515b43571166ea5
-SHA256: c0d796eb7b728728293dbe8d6f8e2fa20875f9c8afb2135c39fc6852a98e63fe
+Installed-Size: 476
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.iosdump.trollcmtweak, com.iosdump.trollcmtweak
+Replaces: com.iosdump.trollcmtweak, com.iosdump.trollcmtweak
+Filename: ./debs/TrollCM触摸轨迹-RootHide.deb
+Size: 56808
+MD5sum: d5c72e47666022d7fb46a8a5b418b63b
+SHA1: d97a49aa2c28c2b3fc4e2f1a922523b113cd49ca
+SHA256: 56f7eae5de81a57da4c7d2449b1e0e810f3b40952e31223a7fc786b3287f08f9
 Section: 美化插件
-Description: Zone 支持旧系统使用 .tendies 格式的交互壁纸/视频
- - 支持 iOS 14 - iOS 17
+Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: iosdump
-Name: Zone 交互壁纸-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.iosdump.zone.json
+Name: TrollCM触摸轨迹-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.iosdump.trollcmtweak.json
 
 Package: com.iosdump.zone
 Version: 2.1.0
@@ -3558,30 +3681,26 @@ Author: iosdump
 Name: Zone 交互壁纸-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.iosdump.zone.json
 
-Package: com.iosrxwy.vvebofix
-Version: 1.0.1
-Architecture: iphoneos-arm64e
-Maintainer: iosrxwy
-Installed-Size: 220
-Depends: mobilesubstrate
-Conflicts: com.iosrxwy.vvebofix
-Replaces: com.iosrxwy.vvebofix
-Filename: ./debs/VVebo时间线修复-RootHide.deb
-Size: 49828
-MD5sum: 71affdee1053bf3c083806f129b2bcca
-SHA1: a326576313b08b2576769685974d648c403a012e
-SHA256: b98ddf0585001c3f7935944933e249df722146fecb22cf751291fed68ef3dd33
-Section: 软件增强
-Description: 修复 VVebo 主页时间线，恢复专业版
- - 把反馈入口改到作者频道。实况图可以点开播放
- - 长按可以保存和分享。切换账号不再打开频道
- - 三指双击打开设置，长按底栏编辑按钮打开或关闭设置
- - 时间线、实况图、会员和 120Hz 默认开启
- - 插件无设置项安装即可生效
+Package: com.iosdump.zone
+Version: 2.1.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 1164
+Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
+Conflicts: com.iosdump.zone
+Replaces: com.iosdump.zone
+Filename: ./debs/Zone 交互壁纸-Rootless.deb
+Size: 210984
+MD5sum: 6aa8378957a81e5e393c3e0f627e4b0c
+SHA1: 76f819ff27835659daaf38161515b43571166ea5
+SHA256: c0d796eb7b728728293dbe8d6f8e2fa20875f9c8afb2135c39fc6852a98e63fe
+Section: 美化插件
+Description: Zone 支持旧系统使用 .tendies 格式的交互壁纸/视频
+ - 支持 iOS 14 - iOS 17
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: iosrxwy
-Name: VVebo时间线修复-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.iosrxwy.vvebofix.json
+Author: iosdump
+Name: Zone 交互壁纸-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.iosdump.zone.json
 
 Package: com.iosrxwy.vvebofix
 Version: 1.0.1
@@ -3608,79 +3727,30 @@ Author: iosrxwy
 Name: VVebo时间线修复-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.iosrxwy.vvebofix.json
 
-Package: com.jaysuen.evocenter
-Version: 3.1.0-beta.1
-Architecture: iphoneos-arm64
-Maintainer: chatgpt5.6sol, chatgpt6.1sol, JaySuen
-Installed-Size: 25660
-Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader
-Conflicts: com.jaysuen.ccflex16, com.jaysuen.evocenter
-Replaces: com.jaysuen.ccflex16, com.jaysuen.evocenter
-Filename: ./debs/Evo Center控制中心-Rootless.deb
-Size: 1177148
-MD5sum: c3dc6ab6ce2a28bd3e126b7955ef7e34
-SHA1: 1985c202c559625f5dfb54af41423f7d9e223b20
-SHA256: 066e30a984c7ce213959f3b2cdab875a53fed5d0f82e89398da5f505fa067033
-Section: 控制中心
-Description: 重新定义你的控制中心：自由调整模块布局，让常用控制更顺手。
- - Evo Center 为音乐、连接、音量、亮度等模块提供灵活布局，支持独立专注模式与快捷指令，以及圆角、背景透明度和图标着色自定义。
- - 支持 iOS 16.0 - 16.6、iOS 17.0 - 17.4。
- - 署名：chatgpt5.6（sol） · JaySuen。
- - 反馈Bug和建议：在酷安 App 搜索JAYSuen私信，或搜索Evo Center找到最新帖子评论。
- - 向 ccborder16、horizontalsliders、bettercc 致敬，感谢其设计与实现带来的启发。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: chatgpt5.6sol, chatgpt6.1sol, JaySuen
-Name: Evo Center控制中心-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.jaysuen.evocenter.json
-
-Package: com.jaysuen.evocenter
-Version: 3.1.0-beta.1
+Package: com.iosrxwy.vvebofix
+Version: 1.0.1
 Architecture: iphoneos-arm64e
-Maintainer: chatgpt5.6sol, chatgpt6.1sol, JaySuen
-Installed-Size: 26156
-Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader
-Conflicts: com.jaysuen.ccflex16, com.jaysuen.evocenter
-Replaces: com.jaysuen.ccflex16, com.jaysuen.evocenter
-Filename: ./debs/Evo Center控制中心-RootHide.deb
-Size: 1205724
-MD5sum: 397ed175f72955d7f8cabef28c0c3b1b
-SHA1: d8e16662d9a49674d2f110b146a573a3dc0a79df
-SHA256: 0fcd2418ac20925c5446e4490c52a42430f4b19c99fbf810d6f92b26f7e1f2eb
-Section: 控制中心
-Description: 重新定义你的控制中心：自由调整模块布局，让常用控制更顺手。
- - Evo Center 为音乐、连接、音量、亮度等模块提供灵活布局，支持独立专注模式与快捷指令，以及圆角、背景透明度和图标着色自定义。
- - 支持 iOS 16.0 - 16.6、iOS 17.0 - 17.4。
- - 署名：chatgpt5.6（sol） · JaySuen。
- - 反馈Bug和建议：在酷安 App 搜索JAYSuen私信，或搜索Evo Center找到最新帖子评论。
- - 向 ccborder16、horizontalsliders、bettercc 致敬，感谢其设计与实现带来的启发。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: chatgpt5.6sol, chatgpt6.1sol, JaySuen
-Name: Evo Center控制中心-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.jaysuen.evocenter.json
-
-Package: com.jh.accode
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: Crassna
-Installed-Size: 204
-Depends: firmware (>= 16.1) | org.swift.libswift (>= 5.0)
-Conflicts: com.jh.accode, com.jh.accode
-Replaces: com.jh.accode, com.jh.accode
-Filename: ./debs/Stheno激活插件-RootHide.deb
-Size: 19664
-MD5sum: 0235ed936d68beb4d45da06d42df91b0
-SHA1: 1492b8fad0f27d8d9f9a1e93deff932478da5e5d
-SHA256: 31d329edcbe5861ceaf5ac2c336e884f0ff95d8ab8c43bace1ce2ddaa8c54b71
-Section: 分屏插件
-Description: 安装stheno激活插件+Stheno旧版+NewTerm终端
- - 终端执行：stheno 你的UDID，复制输出的16位激活码
- - 右底侧滑调出面板，点钥匙图标🔑，填入激活码完成旧版激活
- - 激活成功后，安装Stheno新版即可使用
+Maintainer: iosrxwy
+Installed-Size: 220
+Depends: mobilesubstrate
+Conflicts: com.iosrxwy.vvebofix
+Replaces: com.iosrxwy.vvebofix
+Filename: ./debs/VVebo时间线修复-RootHide.deb
+Size: 49828
+MD5sum: 71affdee1053bf3c083806f129b2bcca
+SHA1: a326576313b08b2576769685974d648c403a012e
+SHA256: b98ddf0585001c3f7935944933e249df722146fecb22cf751291fed68ef3dd33
+Section: 软件增强
+Description: 修复 VVebo 主页时间线，恢复专业版
+ - 把反馈入口改到作者频道。实况图可以点开播放
+ - 长按可以保存和分享。切换账号不再打开频道
+ - 三指双击打开设置，长按底栏编辑按钮打开或关闭设置
+ - 时间线、实况图、会员和 120Hz 默认开启
  - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Crassna
-Name: Stheno激活插件-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.jh.accode.json
+Author: iosrxwy
+Name: VVebo时间线修复-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.iosrxwy.vvebofix.json
 
 Package: com.jh.accode
 Version: 1.0
@@ -3705,6 +3775,30 @@ Description: 安装stheno激活插件+Stheno旧版+NewTerm终端
 Author: Crassna
 Name: Stheno激活插件-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.jh.accode.json
+
+Package: com.jh.accode
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Crassna
+Installed-Size: 204
+Depends: firmware (>= 16.1) | org.swift.libswift (>= 5.0)
+Conflicts: com.jh.accode, com.jh.accode
+Replaces: com.jh.accode, com.jh.accode
+Filename: ./debs/Stheno激活插件-RootHide.deb
+Size: 19664
+MD5sum: 0235ed936d68beb4d45da06d42df91b0
+SHA1: 1492b8fad0f27d8d9f9a1e93deff932478da5e5d
+SHA256: 31d329edcbe5861ceaf5ac2c336e884f0ff95d8ab8c43bace1ce2ddaa8c54b71
+Section: 分屏插件
+Description: 安装stheno激活插件+Stheno旧版+NewTerm终端
+ - 终端执行：stheno 你的UDID，复制输出的16位激活码
+ - 右底侧滑调出面板，点钥匙图标🔑，填入激活码完成旧版激活
+ - 激活成功后，安装Stheno新版即可使用
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Crassna
+Name: Stheno激活插件-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.jh.accode.json
 
 Package: com.kingpuffdaddi.control-center.ccvpn.surge
 Version: 1.0.6
@@ -3787,6 +3881,23 @@ Sileodepiction: https://lclrc.github.io/repo/depictions/native/com.lclrc.control
 
 Package: com.lclrc.hammerit
 Version: 1.7.1
+Architecture: iphoneos-arm64
+Maintainer: lclrc(SquidForce)
+Installed-Size: 3808
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Filename: ./debs/com.lclrc.hammerit_1.7.1_iphoneos-arm64.deb
+Size: 977832
+MD5sum: 69c65dd3ea9226e37f59c06c6bf33e97
+SHA1: f5a68dcd6d7eb3d2f3723eb11307f1863888fc8f
+SHA256: ec76cff1a644c327e970d86c3efa02dbd9c4aa7583d206aaff89579ab23ec317
+Section: 乌贼插件
+Description: Control your text or translate as you wish.
+Author: lclrc(SquidForce)
+Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
+Name: Hammer It
+
+Package: com.lclrc.hammerit
+Version: 1.7.1
 Architecture: iphoneos-arm64e
 Maintainer: lclrc(SquidForce)
 Installed-Size: 3808
@@ -3797,23 +3908,6 @@ Size: 2753732
 MD5sum: 525da57322873146c2f2b1943d0b21f9
 SHA1: f32b996e5d44c07b78b00f0e0030dd037505c9b3
 SHA256: 3a08c81d1d9e6eb2c633c9623fc958304fea26e07fa8bd08c325a0a52a4e66ef
-Section: 乌贼插件
-Description: Control your text or translate as you wish.
-Author: lclrc(SquidForce)
-Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
-Name: Hammer It
-
-Package: com.lclrc.hammerit
-Version: 1.7.1
-Architecture: iphoneos-arm64
-Maintainer: lclrc(SquidForce)
-Installed-Size: 3808
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
-Filename: ./debs/com.lclrc.hammerit_1.7.1_iphoneos-arm64.deb
-Size: 977832
-MD5sum: 69c65dd3ea9226e37f59c06c6bf33e97
-SHA1: f5a68dcd6d7eb3d2f3723eb11307f1863888fc8f
-SHA256: ec76cff1a644c327e970d86c3efa02dbd9c4aa7583d206aaff89579ab23ec317
 Section: 乌贼插件
 Description: Control your text or translate as you wish.
 Author: lclrc(SquidForce)
@@ -3864,27 +3958,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.li.icbcmshook
 Version: 0.66.0-1+debug
-Architecture: iphoneos-arm64
-Maintainer: Li
-Installed-Size: 660
-Conflicts: com.li.icbcmshook
-Replaces: com.li.icbcmshook
-Filename: ./debs/工商银行屏蔽-Rootless.deb
-Size: 99324
-MD5sum: 7a35fc0f70f8e2e3be708729c28aa5c6
-SHA1: 72d2faae67a2d702c3480e63a56acf204f320b14
-SHA256: e680edebe890fc78261c48f7c0d772cc87f9fad100ce6f846cc6d442dd764081
-Section: 软件增强
-Description: 仅在工商银行11.1.0.版本测试
- - 如无效请卸载
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Li
-Name: 工商银行屏蔽-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.li.icbcmshook.json
-
-Package: com.li.icbcmshook
-Version: 0.66.0-1+debug
 Architecture: iphoneos-arm64e
 Maintainer: Li
 Installed-Size: 660
@@ -3903,6 +3976,27 @@ Description: 仅在工商银行11.1.0.版本测试
 Author: Li
 Name: 工商银行屏蔽-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.li.icbcmshook.json
+
+Package: com.li.icbcmshook
+Version: 0.66.0-1+debug
+Architecture: iphoneos-arm64
+Maintainer: Li
+Installed-Size: 660
+Conflicts: com.li.icbcmshook
+Replaces: com.li.icbcmshook
+Filename: ./debs/工商银行屏蔽-Rootless.deb
+Size: 99324
+MD5sum: 7a35fc0f70f8e2e3be708729c28aa5c6
+SHA1: 72d2faae67a2d702c3480e63a56acf204f320b14
+SHA256: e680edebe890fc78261c48f7c0d772cc87f9fad100ce6f846cc6d442dd764081
+Section: 软件增强
+Description: 仅在工商银行11.1.0.版本测试
+ - 如无效请卸载
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Li
+Name: 工商银行屏蔽-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.li.icbcmshook.json
 
 Package: com.liandiqi
 Version: 1.2
@@ -4000,29 +4094,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
-Architecture: iphoneos-arm64e
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Conflicts: com.local.alipay.identity-compat
-Replaces: com.local.alipay.identity-compat
-Filename: ./debs/支付宝刷脸验证-RootHide.deb
-Size: 31060
-MD5sum: 0d4eb3ab1e70610847a555b617d5e50b
-SHA1: ac6c5555cc14c0942cd5fac05e1d7a7a793e5d29
-SHA256: 5135b902b718500325e204b191d7cffcad80bab6612021117049adeda80a913c
-Section: 软件增强
-Description: 解决个别支付宝小程序服务刷脸验证问题
- - 屏蔽支付宝热更新
- - 如无效请卸载此插件
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Local Workspace
-Name: 支付宝刷脸验证-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.local.alipay.identity-compat.json
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
 Architecture: iphoneos-arm64
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -4044,27 +4115,28 @@ Author: Local Workspace
 Name: 支付宝刷脸验证-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.local.alipay.identity-compat.json
 
-Package: com.lym.sthenohei
-Version: 3.3.3-END
-Architecture: iphoneos-arm64
-Maintainer: Crassna
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0)
-Conflicts: com.lym.sthenohei, com.lym.sthenohei
-Replaces: com.lym.sthenohei, com.lym.sthenohei
-Filename: ./debs/Stheno旧版奥利奥-Rootless.deb
-Size: 409164
-MD5sum: b25a4a5abbdf287f10b46c8f5d5c6869
-SHA1: 8083b638132d36cdc47fdc25541a1237f3c85a63
-SHA256: 698592653d76254a97e565efdc0fca6137a00eb6f68a6c410976fa221e2667fd
-Section: 分屏插件
-Description: stheno奥利奥分屏插件，效果看截图，插件设置项从右侧最下面往左滑打开，自行研究，此插件只为自用备份存档
- - 分屏小窗状态下：小横条上滑关闭当前小窗，小横条快速下滑可切至大屏
- - 单击小横条可切至挂机模式。拖动小横条边缘移动位置，长按边缘上下滑动放大缩小，单击边缘置顶小窗。
- - 特点可支持游戏后台挂机：缩小为图标，单击图标显示小窗，长按图标关闭当前app
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
+Architecture: iphoneos-arm64e
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Conflicts: com.local.alipay.identity-compat
+Replaces: com.local.alipay.identity-compat
+Filename: ./debs/支付宝刷脸验证-RootHide.deb
+Size: 31060
+MD5sum: 0d4eb3ab1e70610847a555b617d5e50b
+SHA1: ac6c5555cc14c0942cd5fac05e1d7a7a793e5d29
+SHA256: 5135b902b718500325e204b191d7cffcad80bab6612021117049adeda80a913c
+Section: 软件增强
+Description: 解决个别支付宝小程序服务刷脸验证问题
+ - 屏蔽支付宝热更新
+ - 如无效请卸载此插件
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Crassna
-Name: Stheno旧版奥利奥-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.lym.sthenohei.json
+Author: Local Workspace
+Name: 支付宝刷脸验证-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.local.alipay.identity-compat.json
 
 Package: com.lym.sthenohei
 Version: 3.3.3-END
@@ -4088,27 +4160,27 @@ Author: Crassna
 Name: Stheno旧版奥利奥-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.lym.sthenohei.json
 
-Package: com.macxk.kwcrack
-Version: 0.1-1
-Architecture: iphoneos-arm64e
-Maintainer: MacXK
-Installed-Size: 168
-Depends: firmware (>= 7.0), mobilesubstrate
-Conflicts: com.macxk.kwcrack, com.macxk.kwcrack
-Replaces: com.macxk.kwcrack, com.macxk.kwcrack
-Filename: ./debs/酷我音乐VIP-RootHide.deb
-Size: 5112
-MD5sum: 1c977beb976dc43410f56d7cf2c89467
-SHA1: 7804c048e40e6ab6956a2ed89b69e1964b53eb7f
-SHA256: f3e08594c44762e42319ee35649a3115a883b44ef1a5f502515b6a296110dacf
-Section: 软件增强
-Description: 酷我音乐纯净版VIP解锁
- - 注意，只支持酷我纯净版
- - 插件无设置项安装即可生效
+Package: com.lym.sthenohei
+Version: 3.3.3-END
+Architecture: iphoneos-arm64
+Maintainer: Crassna
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0)
+Conflicts: com.lym.sthenohei, com.lym.sthenohei
+Replaces: com.lym.sthenohei, com.lym.sthenohei
+Filename: ./debs/Stheno旧版奥利奥-Rootless.deb
+Size: 409164
+MD5sum: b25a4a5abbdf287f10b46c8f5d5c6869
+SHA1: 8083b638132d36cdc47fdc25541a1237f3c85a63
+SHA256: 698592653d76254a97e565efdc0fca6137a00eb6f68a6c410976fa221e2667fd
+Section: 分屏插件
+Description: stheno奥利奥分屏插件，效果看截图，插件设置项从右侧最下面往左滑打开，自行研究，此插件只为自用备份存档
+ - 分屏小窗状态下：小横条上滑关闭当前小窗，小横条快速下滑可切至大屏
+ - 单击小横条可切至挂机模式。拖动小横条边缘移动位置，长按边缘上下滑动放大缩小，单击边缘置顶小窗。
+ - 特点可支持游戏后台挂机：缩小为图标，单击图标显示小窗，长按图标关闭当前app
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: MacXK
-Name: 酷我音乐VIP-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.macxk.kwcrack.json
+Author: Crassna
+Name: Stheno旧版奥利奥-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.lym.sthenohei.json
 
 Package: com.macxk.kwcrack
 Version: 0.1-1
@@ -4132,27 +4204,27 @@ Author: MacXK
 Name: 酷我音乐VIP-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.macxk.kwcrack.json
 
-Package: com.mg.dsx
-Version: 0.5.8
-Architecture: iphoneos-arm64
-Maintainer: M哥
-Installed-Size: 88
-Depends: firmware (>= 5.0), mobilesubstrate
-Conflicts: com.mg.dsx, com.mg.dsx
-Replaces: com.mg.dsx, com.mg.dsx
-Filename: ./debs/大师兄影视去弹窗-Rootless.deb
-Size: 6236
-MD5sum: 3156c7e03ad50e990bc065824e488969
-SHA1: 88f35d504f7c7ac1d5b0c8e68fc52c4f0334beed
-SHA256: 08319c383d8ac2f067aa75ca4dc82030754ce40659a058cd5a1ece79a3d9e393
+Package: com.macxk.kwcrack
+Version: 0.1-1
+Architecture: iphoneos-arm64e
+Maintainer: MacXK
+Installed-Size: 168
+Depends: firmware (>= 7.0), mobilesubstrate
+Conflicts: com.macxk.kwcrack, com.macxk.kwcrack
+Replaces: com.macxk.kwcrack, com.macxk.kwcrack
+Filename: ./debs/酷我音乐VIP-RootHide.deb
+Size: 5112
+MD5sum: 1c977beb976dc43410f56d7cf2c89467
+SHA1: 7804c048e40e6ab6956a2ed89b69e1964b53eb7f
+SHA256: f3e08594c44762e42319ee35649a3115a883b44ef1a5f502515b6a296110dacf
 Section: 软件增强
-Description: 去除大师兄影视每次启动时出现的弹窗
- - 如无效可自行添加软件标识符，来增加对其它版本生效
+Description: 酷我音乐纯净版VIP解锁
+ - 注意，只支持酷我纯净版
  - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: M哥
-Name: 大师兄影视去弹窗-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.mg.dsx.json
+Author: MacXK
+Name: 酷我音乐VIP-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.macxk.kwcrack.json
 
 Package: com.mg.dsx
 Version: 0.5.8
@@ -4175,6 +4247,28 @@ Description: 去除大师兄影视每次启动时出现的弹窗
 Author: M哥
 Name: 大师兄影视去弹窗-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.mg.dsx.json
+
+Package: com.mg.dsx
+Version: 0.5.8
+Architecture: iphoneos-arm64
+Maintainer: M哥
+Installed-Size: 88
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts: com.mg.dsx, com.mg.dsx
+Replaces: com.mg.dsx, com.mg.dsx
+Filename: ./debs/大师兄影视去弹窗-Rootless.deb
+Size: 6236
+MD5sum: 3156c7e03ad50e990bc065824e488969
+SHA1: 88f35d504f7c7ac1d5b0c8e68fc52c4f0334beed
+SHA256: 08319c383d8ac2f067aa75ca4dc82030754ce40659a058cd5a1ece79a3d9e393
+Section: 软件增强
+Description: 去除大师兄影视每次启动时出现的弹窗
+ - 如无效可自行添加软件标识符，来增加对其它版本生效
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: M哥
+Name: 大师兄影视去弹窗-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.mg.dsx.json
 
 Package: com.mlgm.actra
 Version: 1.2
@@ -4342,6 +4436,26 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.mrgcgamer.libgcuniversal
 Version: 1.7.0
+Architecture: iphoneos-arm64e
+Maintainer: MrGcGamer
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Conflicts: com.mrgcgamer.libgcuniversal
+Replaces: com.mrgcgamer.libgcuniversal
+Filename: ./debs/LibGcUniversal-RootHide.deb
+Size: 53444
+MD5sum: 957168f05e06d99b90b129e40e5fb4e1
+SHA1: bcaba30940a44e7bd2e6c31e2ff039f4d9de701c
+SHA256: d9aa14b55a6eafffc1af6c95a2b15f1e88f6c7d5bc99866e903ef7bd0e654f9e
+Section: 编程脚本
+Description: 开发通用库，部分插件需要此依赖，转换支持roothide。
+ - 上传自用备份
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: MrGcGamer
+Name: LibGcUniversal-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.mrgcgamer.libgcuniversal.json
+
+Package: com.mrgcgamer.libgcuniversal
+Version: 1.7.0
 Architecture: iphoneos-arm64
 Maintainer: MrGcGamer
 Installed-Size: 380
@@ -4360,26 +4474,6 @@ Description: 开发通用库，部分插件需要此依赖，转换支持roothid
 Author: MrGcGamer
 Name: LibGcUniversal-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.mrgcgamer.libgcuniversal.json
-
-Package: com.mrgcgamer.libgcuniversal
-Version: 1.7.0
-Architecture: iphoneos-arm64e
-Maintainer: MrGcGamer
-Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
-Conflicts: com.mrgcgamer.libgcuniversal
-Replaces: com.mrgcgamer.libgcuniversal
-Filename: ./debs/LibGcUniversal-RootHide.deb
-Size: 53444
-MD5sum: 957168f05e06d99b90b129e40e5fb4e1
-SHA1: bcaba30940a44e7bd2e6c31e2ff039f4d9de701c
-SHA256: d9aa14b55a6eafffc1af6c95a2b15f1e88f6c7d5bc99866e903ef7bd0e654f9e
-Section: 编程脚本
-Description: 开发通用库，部分插件需要此依赖，转换支持roothide。
- - 上传自用备份
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: MrGcGamer
-Name: LibGcUniversal-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.mrgcgamer.libgcuniversal.json
 
 Package: com.muirey03.cr4shed
 Version: 5.0.0
@@ -4427,28 +4521,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.nan.debd
 Version: 0.4.2
-Architecture: iphoneos-arm64
-Maintainer: zhaonan
-Depends: coreutils, sed, gawk, curl, zstd, xz-utils, bzip2, gzip, text-cmds, ncurses-bin, file, jq, defaults
-Conflicts: com.nan.debd, com.nan.debd
-Replaces: com.nan.debd, com.nan.debd
-Filename: ./debs/debd插件下载-Rootless.deb
-Size: 5040
-MD5sum: 2d09328ccdd6170ca03b4a03cde8b5cc
-SHA1: ca7f54eb98e35cd00ed638fbc1c40e48061a6745
-SHA256: 2e90853c059212865fa620ab3bcedb3e70a286a32b7e3dfefef2c7dbbebc35bd
-Section: 编程脚本
-Description: 轻量deb下载工具,不支持付费才能下的插件
- - 默认下载目录/var/mobile/Downloads/deb
- - 搭配快捷指令下载deb插件快人一步!
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: zhaonan
-Name: debd插件下载-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.nan.debd.json
-
-Package: com.nan.debd
-Version: 0.4.2
 Architecture: iphoneos-arm64e
 Maintainer: zhaonan
 Depends: coreutils, sed, gawk, curl, zstd, xz-utils, bzip2, gzip, text-cmds, ncurses-bin, file, jq, defaults
@@ -4469,27 +4541,27 @@ Author: zhaonan
 Name: debd插件下载-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.nan.debd.json
 
-Package: com.netskao.ccsim
-Version: 1.1-9
+Package: com.nan.debd
+Version: 0.4.2
 Architecture: iphoneos-arm64
-Maintainer: Netskao
-Installed-Size: 188
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
-Conflicts: com.netskao.ccsim
-Replaces: com.netskao.ccsim
-Filename: ./debs/CCSIM双卡控制-Rootless.deb
-Size: 23624
-MD5sum: 8afef9ca7027233e0aefe5749b43e432
-SHA1: 402f2feb4eb85c6f5077af9fd5be7fc02d14def6
-SHA256: 474312daa4e0d43fdef8d861546e1c3a71501b09f425182260381d8d0edcb67f
-Section: 控制中心
-Description: 控制中心快速启用或禁用其中一张SIM卡。
- - 安装后可去设置-控制中心添加对应模块
- - 然后可以通过控制中心快速启用或禁用其中一张SIM卡
+Maintainer: zhaonan
+Depends: coreutils, sed, gawk, curl, zstd, xz-utils, bzip2, gzip, text-cmds, ncurses-bin, file, jq, defaults
+Conflicts: com.nan.debd, com.nan.debd
+Replaces: com.nan.debd, com.nan.debd
+Filename: ./debs/debd插件下载-Rootless.deb
+Size: 5040
+MD5sum: 2d09328ccdd6170ca03b4a03cde8b5cc
+SHA1: ca7f54eb98e35cd00ed638fbc1c40e48061a6745
+SHA256: 2e90853c059212865fa620ab3bcedb3e70a286a32b7e3dfefef2c7dbbebc35bd
+Section: 编程脚本
+Description: 轻量deb下载工具,不支持付费才能下的插件
+ - 默认下载目录/var/mobile/Downloads/deb
+ - 搭配快捷指令下载deb插件快人一步!
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Netskao
-Name: CCSIM双卡控制-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.netskao.ccsim.json
+Author: zhaonan
+Name: debd插件下载-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.nan.debd.json
 
 Package: com.netskao.ccsim
 Version: 1.1-9
@@ -4513,6 +4585,28 @@ Author: Netskao
 Name: CCSIM双卡控制-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.netskao.ccsim.json
 
+Package: com.netskao.ccsim
+Version: 1.1-9
+Architecture: iphoneos-arm64
+Maintainer: Netskao
+Installed-Size: 188
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Conflicts: com.netskao.ccsim
+Replaces: com.netskao.ccsim
+Filename: ./debs/CCSIM双卡控制-Rootless.deb
+Size: 23624
+MD5sum: 8afef9ca7027233e0aefe5749b43e432
+SHA1: 402f2feb4eb85c6f5077af9fd5be7fc02d14def6
+SHA256: 474312daa4e0d43fdef8d861546e1c3a71501b09f425182260381d8d0edcb67f
+Section: 控制中心
+Description: 控制中心快速启用或禁用其中一张SIM卡。
+ - 安装后可去设置-控制中心添加对应模块
+ - 然后可以通过控制中心快速启用或禁用其中一张SIM卡
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Netskao
+Name: CCSIM双卡控制-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.netskao.ccsim.json
+
 Package: com.netskao.filzacrack
 Version: 1.1-9
 Architecture: iphoneos-arm64e
@@ -4533,6 +4627,27 @@ Description: Filza解锁全部功能，请在官方源安装Filza。Netskao新�
 Author: Netskao
 Name: Filza Crack解锁-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.netskao.filzacrack.json
+
+Package: com.netskao.filzacrack
+Version: 1.1-9
+Architecture: iphoneos-arm64
+Maintainer: Nets
+Installed-Size: 120
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.netskao.filzacrack
+Replaces: com.netskao.filzacrack
+Filename: ./debs/Filza Crack解锁-Rootless.deb
+Size: 28944
+MD5sum: 2098fe361313422861248a28edcb95bb
+SHA1: cda49aa69774c8f155a9df7fb06ff553ee350892
+SHA256: 580bef4e442278b9988008558032cfbced3b2c8419a567e424dc73816da48302
+Section: 越狱增强
+Description: Filza解锁全部功能，请在官方源安装Filza。Netskao新更的版本，上架备份；转换支持roothide。
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Netskao
+Name: Filza Crack解锁-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.netskao.filzacrack.json
 
 Package: com.netskao.filzacrack
 Version: 1.1-9
@@ -4576,27 +4691,6 @@ Description: Filza解锁全部功能，请在官方源安装Filza。
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: Netskao
 Name: Filza功能解锁-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.netskao.filzacrack.json
-
-Package: com.netskao.filzacrack
-Version: 1.1-9
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 120
-Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: com.netskao.filzacrack
-Replaces: com.netskao.filzacrack
-Filename: ./debs/Filza Crack解锁-Rootless.deb
-Size: 28944
-MD5sum: 2098fe361313422861248a28edcb95bb
-SHA1: cda49aa69774c8f155a9df7fb06ff553ee350892
-SHA256: 580bef4e442278b9988008558032cfbced3b2c8419a567e424dc73816da48302
-Section: 越狱增强
-Description: Filza解锁全部功能，请在官方源安装Filza。Netskao新更的版本，上架备份；转换支持roothide。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Netskao
-Name: Filza Crack解锁-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.netskao.filzacrack.json
 
 Package: com.netskao.wctimelinereplacefinds
@@ -4807,27 +4901,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.sdisablebottombarlrswipe
 Version: 1.1-2
-Architecture: iphoneos-arm64e
-Maintainer: Nets
-Installed-Size: 168
-Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: com.wkk.disablebottombarlrswipe
-Replaces: com.wkk.disablebottombarlrswipe
-Filename: ./debs/禁用底部切换应用-RootHide_1.1-2.deb
-Size: 6936
-MD5sum: c3905a98d3375736f7a4325250bc98bb
-SHA1: c22f26ef2b4813f5e121642f87cba1c970ed0d05
-SHA256: ca590423c4fac6b447b0c38ecdf6ad8b1c9f44c40107d6797b8fd9ff9ff7a02f
-Section: 轻量插件
-Description: 禁用底部横条左/右滑动切换应用
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Netskao
-Name: 禁用底部切换应用-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.sdisablebottombarlrswipe.json
-
-Package: com.sdisablebottombarlrswipe
-Version: 1.1-2
 Architecture: iphoneos-arm64
 Maintainer: Nets
 Installed-Size: 168
@@ -4847,26 +4920,26 @@ Author: Netskao
 Name: 禁用底部切换应用-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.sdisablebottombarlrswipe.json
 
-Package: com.shepgoba.settingswidgetss
-Version: 1.2.3
-Architecture: iphoneos-arm64
-Maintainer: shepgoba
-Installed-Size: 512
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.shepgoba.settingswidgets, com.shepgoba.settingswidgetss
-Replaces: com.shepgoba.settingswidgetss
-Filename: ./debs/SettingsWidgets 设置小部件-Rootless.deb
-Size: 73412
-MD5sum: 8a7a7a86c8ea2894b9d70b82cac21e35
-SHA1: 9e7b8907a636b5a3b5e65346dd995a76d27c00dc
-SHA256: f01e92c7737617ff56524189d2516ed881f0249897c4243a7cb97dbd140bdc25
-Section: 美化插件
-Description: 将好看的小部件带到设置首页！
- - Bring good looking widgets to the front page of settings!
+Package: com.sdisablebottombarlrswipe
+Version: 1.1-2
+Architecture: iphoneos-arm64e
+Maintainer: Nets
+Installed-Size: 168
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.wkk.disablebottombarlrswipe
+Replaces: com.wkk.disablebottombarlrswipe
+Filename: ./debs/禁用底部切换应用-RootHide_1.1-2.deb
+Size: 6936
+MD5sum: c3905a98d3375736f7a4325250bc98bb
+SHA1: c22f26ef2b4813f5e121642f87cba1c970ed0d05
+SHA256: ca590423c4fac6b447b0c38ecdf6ad8b1c9f44c40107d6797b8fd9ff9ff7a02f
+Section: 轻量插件
+Description: 禁用底部横条左/右滑动切换应用
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: shepgoba
-Name: SettingsWidgets 设置小部件-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.shepgoba.settingswidgetss.json
+Author: Netskao
+Name: 禁用底部切换应用-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.sdisablebottombarlrswipe.json
 
 Package: com.shepgoba.settingswidgetss
 Version: 1.2.3
@@ -4889,27 +4962,26 @@ Author: shepgoba
 Name: SettingsWidgets 设置小部件-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.shepgoba.settingswidgetss.json
 
-Package: com.shiftcmdk.bookmarkicons
-Version: 1.0-1+debug
+Package: com.shepgoba.settingswidgetss
+Version: 1.2.3
 Architecture: iphoneos-arm64
-Maintainer: shiftcmdk
-Installed-Size: 232
-Depends: mobilesubstrate
-Conflicts: com.shiftcmdk.bookmarkicons
-Replaces: com.shiftcmdk.bookmarkicons
-Filename: ./debs/Safari自定义书签图标-Rootless.deb
-Size: 17108
-MD5sum: 1de2bc8c01bf11d8fef301fb35db7706
-SHA1: 3277c603aa5bd5d03c053891d5c1dfa8499baed5
-SHA256: 83bbf87b3db84a3f67688faa3c6e2fde2416ba35059d7f26fdee9863c80d59fd
-Section: 系统增强
-Description: 为 Safari 浏览器书签设置自定义图标
- - Set custom icons for Safari bookmarks
- - 插件无设置项安装即可生效
+Maintainer: shepgoba
+Installed-Size: 512
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.shepgoba.settingswidgets, com.shepgoba.settingswidgetss
+Replaces: com.shepgoba.settingswidgetss
+Filename: ./debs/SettingsWidgets 设置小部件-Rootless.deb
+Size: 73412
+MD5sum: 8a7a7a86c8ea2894b9d70b82cac21e35
+SHA1: 9e7b8907a636b5a3b5e65346dd995a76d27c00dc
+SHA256: f01e92c7737617ff56524189d2516ed881f0249897c4243a7cb97dbd140bdc25
+Section: 美化插件
+Description: 将好看的小部件带到设置首页！
+ - Bring good looking widgets to the front page of settings!
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: shiftcmdk
-Name: Safari自定义书签图标-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.shiftcmdk.bookmarkicons.json
+Author: shepgoba
+Name: SettingsWidgets 设置小部件-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.shepgoba.settingswidgetss.json
 
 Package: com.shiftcmdk.bookmarkicons
 Version: 1.0-1+debug
@@ -4932,6 +5004,28 @@ Description: 为 Safari 浏览器书签设置自定义图标
 Author: shiftcmdk
 Name: Safari自定义书签图标-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.shiftcmdk.bookmarkicons.json
+
+Package: com.shiftcmdk.bookmarkicons
+Version: 1.0-1+debug
+Architecture: iphoneos-arm64
+Maintainer: shiftcmdk
+Installed-Size: 232
+Depends: mobilesubstrate
+Conflicts: com.shiftcmdk.bookmarkicons
+Replaces: com.shiftcmdk.bookmarkicons
+Filename: ./debs/Safari自定义书签图标-Rootless.deb
+Size: 17108
+MD5sum: 1de2bc8c01bf11d8fef301fb35db7706
+SHA1: 3277c603aa5bd5d03c053891d5c1dfa8499baed5
+SHA256: 83bbf87b3db84a3f67688faa3c6e2fde2416ba35059d7f26fdee9863c80d59fd
+Section: 系统增强
+Description: 为 Safari 浏览器书签设置自定义图标
+ - Set custom icons for Safari bookmarks
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: shiftcmdk
+Name: Safari自定义书签图标-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.shiftcmdk.bookmarkicons.json
 
 Package: com.sini921.fakesignalbar
 Version: 0.1-7
@@ -5017,29 +5111,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.skypain.ccresprings
 Version: 2.0.0-1
-Architecture: iphoneos-arm64
-Maintainer: Mr.Zhang
-Installed-Size: 192
-Depends: com.opa334.ccsupport
-Conflicts: com.skypain.ccrespring, com.skypain.ccresprings, com.skypain.ccresprings
-Replaces: com.skypain.ccresprings, com.skypain.ccresprings
-Filename: ./debs/CCRespring注销模块-Rootless.deb
-Size: 20476
-MD5sum: 2cc83f3c7e4da613760d1648ddca1379
-SHA1: 6e9831ea92ce1379a8de6fb98c6c986c0af9b61a
-SHA256: 5d2f8210c57d268a870f7288410bfe51258bf3b30ae8bd0e28a327561b76e00d
-Section: 控制中心
-Description: 控制中心注销模块
- - 单击注销
- - 长按打开选项、重启、关机、安全模式等其它功能
- - 安装后可去设置-控制中心添加对应模块
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Mr.Zhang
-Name: CCRespring注销模块-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.skypain.ccresprings.json
-
-Package: com.skypain.ccresprings
-Version: 2.0.0-1
 Architecture: iphoneos-arm64e
 Maintainer: Mr.Zhang
 Installed-Size: 192
@@ -5060,6 +5131,29 @@ Description: 控制中心注销模块
 Author: Mr.Zhang
 Name: CCRespring注销模块-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.skypain.ccresprings.json
+
+Package: com.skypain.ccresprings
+Version: 2.0.0-1
+Architecture: iphoneos-arm64
+Maintainer: Mr.Zhang
+Installed-Size: 192
+Depends: com.opa334.ccsupport
+Conflicts: com.skypain.ccrespring, com.skypain.ccresprings, com.skypain.ccresprings
+Replaces: com.skypain.ccresprings, com.skypain.ccresprings
+Filename: ./debs/CCRespring注销模块-Rootless.deb
+Size: 20476
+MD5sum: 2cc83f3c7e4da613760d1648ddca1379
+SHA1: 6e9831ea92ce1379a8de6fb98c6c986c0af9b61a
+SHA256: 5d2f8210c57d268a870f7288410bfe51258bf3b30ae8bd0e28a327561b76e00d
+Section: 控制中心
+Description: 控制中心注销模块
+ - 单击注销
+ - 长按打开选项、重启、关机、安全模式等其它功能
+ - 安装后可去设置-控制中心添加对应模块
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Mr.Zhang
+Name: CCRespring注销模块-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.skypain.ccresprings.json
 
 Package: com.skypain.ccscreenshot
 Version: 1.0.0-1
@@ -5105,27 +5199,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.skypain.ccsettrings
 Version: 1.1.0-1
-Architecture: iphoneos-arm64e
-Maintainer: Mr.Zhang <mr_zhang_00@163.com>
-Installed-Size: 184
-Depends: com.opa334.ccsupport
-Conflicts: com.skypain.ccsettrings
-Replaces: com.skypain.ccsettrings
-Filename: ./debs/CCSettrings设置入口-RootHide.deb
-Size: 33300
-MD5sum: 922bf8b00334389c3d43c05d9aaca4b6
-SHA1: fa5e63bec7ae0c741fe3b66b7ccf5e284f8462b9
-SHA256: 3a3c8c4c0ffd3572e7d6f08c4df00c514536de20e38a26969ae6a745aed9f36d
-Section: 控制中心
-Description: 控制中心设置快捷入口模块
- - 安装后可去设置-控制中心添加对应模块
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Mr.Zhang <mr_zhang_00@163.com>
-Name: CCSettrings设置入口-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.skypain.ccsettrings.json
-
-Package: com.skypain.ccsettrings
-Version: 1.1.0-1
 Architecture: iphoneos-arm64
 Maintainer: Mr.Zhang <mr_zhang_00@163.com>
 Installed-Size: 184
@@ -5144,6 +5217,27 @@ Description: 控制中心设置快捷入口模块
 Author: Mr.Zhang <mr_zhang_00@163.com>
 Name: CCSettrings设置入口-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.skypain.ccsettrings.json
+
+Package: com.skypain.ccsettrings
+Version: 1.1.0-1
+Architecture: iphoneos-arm64e
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Installed-Size: 184
+Depends: com.opa334.ccsupport
+Conflicts: com.skypain.ccsettrings
+Replaces: com.skypain.ccsettrings
+Filename: ./debs/CCSettrings设置入口-RootHide.deb
+Size: 33300
+MD5sum: 922bf8b00334389c3d43c05d9aaca4b6
+SHA1: fa5e63bec7ae0c741fe3b66b7ccf5e284f8462b9
+SHA256: 3a3c8c4c0ffd3572e7d6f08c4df00c514536de20e38a26969ae6a745aed9f36d
+Section: 控制中心
+Description: 控制中心设置快捷入口模块
+ - 安装后可去设置-控制中心添加对应模块
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Name: CCSettrings设置入口-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.skypain.ccsettrings.json
 
 Package: com.snail.easynotify.rootless
 Version: 1.0.0
@@ -5237,26 +5331,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.spoofnotify
 Version: 8.9.3
-Architecture: iphoneos-arm64
-Maintainer: Junhong
-Installed-Size: 1588
-Depends: firmware (>=15.0), preferenceloader
-Conflicts: im.mjh.fakeperm
-Replaces: im.mjh.fakeperm
-Filename: ./debs/虚拟权限伪装-Rootless_8.9.3.deb
-Size: 281548
-MD5sum: 4f81b6c64476b62b0d395e321193ba02
-SHA1: 95a3885c1cb427e3d05bdf7ece8a6999bc6a6573
-SHA256: 08326f0b4538cfc86d7115f9b903e45ecb3075f7081aa6a7cb2f8ae1fd519ce6
-Section: 软件增强
-Description: 针对任意App单独配置虚拟权限，防止隐私被过度索要。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Junhong
-Name: 虚拟权限伪装-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.spoofnotify.json
-
-Package: com.spoofnotify
-Version: 8.9.3
 Architecture: iphoneos-arm64e
 Maintainer: Junhong
 Installed-Size: 1588
@@ -5274,6 +5348,26 @@ Description: 针对任意App单独配置虚拟权限，防止隐私被过度索�
 Author: Junhong
 Name: 虚拟权限伪装-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.spoofnotify.json
+
+Package: com.spoofnotify
+Version: 8.9.3
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 1588
+Depends: firmware (>=15.0), preferenceloader
+Conflicts: im.mjh.fakeperm
+Replaces: im.mjh.fakeperm
+Filename: ./debs/虚拟权限伪装-Rootless_8.9.3.deb
+Size: 281548
+MD5sum: 4f81b6c64476b62b0d395e321193ba02
+SHA1: 95a3885c1cb427e3d05bdf7ece8a6999bc6a6573
+SHA256: 08326f0b4538cfc86d7115f9b903e45ecb3075f7081aa6a7cb2f8ae1fd519ce6
+Section: 软件增强
+Description: 针对任意App单独配置虚拟权限，防止隐私被过度索要。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Junhong
+Name: 虚拟权限伪装-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.spoofnotify.json
 
 Package: com.squidforce.doubletapflipcamera
 Version: 1.1
@@ -5321,27 +5415,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.squidforce.moreactionsforappicon
 Version: 1.1.0
-Architecture: iphoneos-arm64e
-Maintainer: SquidForce
-Installed-Size: 172
-Depends: mobilesubstrate
-Conflicts: com.squidforce.moreactionsforappicon
-Replaces: com.squidforce.moreactionsforappicon
-Filename: ./debs/应用3DTouch菜单-RootHide.deb
-Size: 9528
-MD5sum: 1a04bb1b8c5f7a18eb2d1edd6a966455
-SHA1: 4f17792838b139d3fc08182e646a88a804bb2915
-SHA256: 355a26976086098e11dc1b29914b9f8b5161bbb747d22d8ce3422e05968afab4
-Section: 乌贼插件
-Description: 添加“应用标识符”，“应用设置”和“在AppStore中查看”动作，并去掉多余动作。More actions for AppIcon's 3D Touch menu, and less duplicated actions.
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: SquidForce
-Name: 应用3DTouch菜单-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.squidforce.moreactionsforappicon.json
-
-Package: com.squidforce.moreactionsforappicon
-Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: SquidForce
 Installed-Size: 172
@@ -5360,6 +5433,27 @@ Description: 添加“应用标识符”，“应用设置”和“在AppStore�
 Author: SquidForce
 Name: 应用3DTouch菜单-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.squidforce.moreactionsforappicon.json
+
+Package: com.squidforce.moreactionsforappicon
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: SquidForce
+Installed-Size: 172
+Depends: mobilesubstrate
+Conflicts: com.squidforce.moreactionsforappicon
+Replaces: com.squidforce.moreactionsforappicon
+Filename: ./debs/应用3DTouch菜单-RootHide.deb
+Size: 9528
+MD5sum: 1a04bb1b8c5f7a18eb2d1edd6a966455
+SHA1: 4f17792838b139d3fc08182e646a88a804bb2915
+SHA256: 355a26976086098e11dc1b29914b9f8b5161bbb747d22d8ce3422e05968afab4
+Section: 乌贼插件
+Description: 添加“应用标识符”，“应用设置”和“在AppStore中查看”动作，并去掉多余动作。More actions for AppIcon's 3D Touch menu, and less duplicated actions.
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: SquidForce
+Name: 应用3DTouch菜单-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.squidforce.moreactionsforappicon.json
 
 Package: com.susudear.screencore
 Version: 1.1.8
@@ -5401,25 +5495,6 @@ Name: ScreenCore分屏-RootHide
 
 Package: com.susudear.screencore
 Version: 2.0.2
-Architecture: iphoneos-arm64e
-Maintainer: SuSu
-Installed-Size: 2964
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
-Filename: ./debs/ScreenCore分屏-RootHide_2.0.2_iphoneos-arm64e.deb
-Size: 463512
-MD5sum: ce3823a462c20316a5ac88784b0fab76
-SHA1: 7d21284080da31dd07e459a4669641cf054fd0b4
-SHA256: 6ef13c3fc41a436b7570300e6612ec3f8eca995ed3ebc93071bf56ace053cff9
-Section: 分屏插件
-Description: 一款免费的分屏插件
- - 体验使用效果还不错
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: SuSu
-Icon: https://repo.susubaby.cn/icons/ScreenCore.png
-Name: ScreenCore分屏-RootHide
-
-Package: com.susudear.screencore
-Version: 2.0.2
 Architecture: iphoneos-arm64
 Maintainer: SuSu
 Installed-Size: 2964
@@ -5438,16 +5513,16 @@ Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 Name: ScreenCore分屏-Rootless
 
 Package: com.susudear.screencore
-Version: 2.0.3
+Version: 2.0.2
 Architecture: iphoneos-arm64e
 Maintainer: SuSu
 Installed-Size: 2964
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
-Filename: ./debs/ScreenCore分屏-RootHide_2.0.3_iphoneos-arm64e.deb
-Size: 465916
-MD5sum: 5c60c9fb7d9db725c04758a354f0e7dc
-SHA1: 02f98265345f036233458bf9820fb293b53f4f56
-SHA256: 55c37478e0864f3bd93a86d4335dd441928b1c3cf720bea83d9dc210a2b8a491
+Filename: ./debs/ScreenCore分屏-RootHide_2.0.2_iphoneos-arm64e.deb
+Size: 463512
+MD5sum: ce3823a462c20316a5ac88784b0fab76
+SHA1: 7d21284080da31dd07e459a4669641cf054fd0b4
+SHA256: 6ef13c3fc41a436b7570300e6612ec3f8eca995ed3ebc93071bf56ace053cff9
 Section: 分屏插件
 Description: 一款免费的分屏插件
  - 体验使用效果还不错
@@ -5474,6 +5549,25 @@ Description: 一款免费的分屏插件
 Author: SuSu
 Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 Name: ScreenCore分屏-Rootless
+
+Package: com.susudear.screencore
+Version: 2.0.3
+Architecture: iphoneos-arm64e
+Maintainer: SuSu
+Installed-Size: 2964
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: ./debs/ScreenCore分屏-RootHide_2.0.3_iphoneos-arm64e.deb
+Size: 465916
+MD5sum: 5c60c9fb7d9db725c04758a354f0e7dc
+SHA1: 02f98265345f036233458bf9820fb293b53f4f56
+SHA256: 55c37478e0864f3bd93a86d4335dd441928b1c3cf720bea83d9dc210a2b8a491
+Section: 分屏插件
+Description: 一款免费的分屏插件
+ - 体验使用效果还不错
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: SuSu
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
+Name: ScreenCore分屏-RootHide
 
 Package: com.susudear.screencore
 Version: 2.0.5
@@ -5515,29 +5609,6 @@ Name: ScreenCore分屏-Rootless
 
 Package: com.tencent.themebox
 Version: 3.0.7
-Architecture: iphoneos-arm64
-Maintainer: admin@25mao.com
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.tencent.themebox
-Replaces: com.tencent.themebox
-Filename: ./debs/微信主题盒子-Rootless.deb
-Size: 9698928
-MD5sum: 9d280fad4f0d93b1841132b516fd9027
-SHA1: aa79dde4a45ec631d51f7657b8937a7614e21141
-SHA256: 11d50f2505a52a874e32758a3772a7367e1512308270f52b49add77459580c65
-Section: 微信插件
-Description: 微信主题插件
- - 支持悬浮底栏,资料页头像居中
- - 私聊隐藏头像等支持全量DIY
- - 优先加载diy内容,此版本啥都能diУ
- - 路径:ThemeBox/diy/对应主题/素材
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Mao
-Name: 微信主题盒子-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.tencent.themebox.json
-
-Package: com.tencent.themebox
-Version: 3.0.7
 Architecture: iphoneos-arm64e
 Maintainer: admin@25mao.com
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -5559,24 +5630,28 @@ Author: Mao
 Name: 微信主题盒子-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.tencent.themebox.json
 
-Package: com.textforsnapper3
-Version: 1.0.1
+Package: com.tencent.themebox
+Version: 3.0.7
 Architecture: iphoneos-arm64
-Maintainer: lym
-Conflicts: com.textforsnapper3
-Replaces: com.lclrc.hammerit, com.jontelang.snapper3,com.sini.textforsnapper3,lym1.com.sini.textforsnapper3,lym.com.sini.xxforsnapper3, com.textforsnapper3
-Filename: ./debs/Snapper 3文字图标-Rootless.deb
-Size: 25208
-MD5sum: d76c4b1f500d23b598955e56ac573b92
-SHA1: 445f2bc70d29b61bce25af0defca1b5dee434a93
-SHA256: 73b86bbc98d6b7f67ac627e5f5221233f8043ae88ae5712a22a3276fbd238c12
-Section: 越狱增强
-Description: Snapper 3自用文字美化图标
- - 插件无设置项安装即可生效
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.tencent.themebox
+Replaces: com.tencent.themebox
+Filename: ./debs/微信主题盒子-Rootless.deb
+Size: 9698928
+MD5sum: 9d280fad4f0d93b1841132b516fd9027
+SHA1: aa79dde4a45ec631d51f7657b8937a7614e21141
+SHA256: 11d50f2505a52a874e32758a3772a7367e1512308270f52b49add77459580c65
+Section: 微信插件
+Description: 微信主题插件
+ - 支持悬浮底栏,资料页头像居中
+ - 私聊隐藏头像等支持全量DIY
+ - 优先加载diy内容,此版本啥都能diУ
+ - 路径:ThemeBox/diy/对应主题/素材
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: lym
-Name: Snapper 3文字图标-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.textforsnapper3.json
+Author: Mao
+Name: 微信主题盒子-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.tencent.themebox.json
 
 Package: com.textforsnapper3
 Version: 1.0.1
@@ -5596,6 +5671,25 @@ Description: Snapper 3自用文字美化图标
 Author: lym
 Name: Snapper 3文字图标-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.textforsnapper3.json
+
+Package: com.textforsnapper3
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: lym
+Conflicts: com.textforsnapper3
+Replaces: com.lclrc.hammerit, com.jontelang.snapper3,com.sini.textforsnapper3,lym1.com.sini.textforsnapper3,lym.com.sini.xxforsnapper3, com.textforsnapper3
+Filename: ./debs/Snapper 3文字图标-Rootless.deb
+Size: 25208
+MD5sum: d76c4b1f500d23b598955e56ac573b92
+SHA1: 445f2bc70d29b61bce25af0defca1b5dee434a93
+SHA256: 73b86bbc98d6b7f67ac627e5f5221233f8043ae88ae5712a22a3276fbd238c12
+Section: 越狱增强
+Description: Snapper 3自用文字美化图标
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: lym
+Name: Snapper 3文字图标-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.textforsnapper3.json
 
 Package: com.tigisoftware.filza64bit
 Version: 4.0.1-4
@@ -5682,25 +5776,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.tsangbaby.pulloverx
 Version: 2.1.1
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro, com.tsangbaby.pulloverx
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro, com.tsangbaby.pulloverx
-Filename: ./debs/PullOver X优化版-Rootless.deb
-Size: 623452
-MD5sum: 0f9ec37b2ed57c59c635eba6a05f338b
-SHA1: 50c6da213caa3217e44513850839e2f788f8d061
-SHA256: 4a129ff8dc2e484baeefdc71c525b283a39e431804accfb01e7c335b0f4d3607
-Section: 分屏插件
-Description: 悬浮多任务窗口工具，基于 Pullover Pro进行修改。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Tsangbaby
-Name: PullOver X优化版-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.tsangbaby.pulloverx.json
-
-Package: com.tsangbaby.pulloverx
-Version: 2.1.1
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
@@ -5717,6 +5792,25 @@ Description: 悬浮多任务窗口工具，基于 Pullover Pro进行修改。
 Author: Tsangbaby
 Name: PullOver X优化版-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.tsangbaby.pulloverx.json
+
+Package: com.tsangbaby.pulloverx
+Version: 2.1.1
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro, com.tsangbaby.pulloverx
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro, com.tsangbaby.pulloverx
+Filename: ./debs/PullOver X优化版-Rootless.deb
+Size: 623452
+MD5sum: 0f9ec37b2ed57c59c635eba6a05f338b
+SHA1: 50c6da213caa3217e44513850839e2f788f8d061
+SHA256: 4a129ff8dc2e484baeefdc71c525b283a39e431804accfb01e7c335b0f4d3607
+Section: 分屏插件
+Description: 悬浮多任务窗口工具，基于 Pullover Pro进行修改。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Tsangbaby
+Name: PullOver X优化版-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.tsangbaby.pulloverx.json
 
 Package: com.tweaksettings
 Version: 1.1-1
@@ -5767,23 +5861,23 @@ Name: 插件归类桌面版-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.tweaksettings.json
 
 Package: com.weifengluntan
-Version: 1.2
+Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.wpforumclient.donk
 Replaces: com.custom.wpforumclient.donk
 Filename: ./debs/no_download/protected.deb
-Size: 25528
-MD5sum: 3d4ef7ac0fa6632c001fd94092e0c9b8
-SHA1: b14747bd1c14e6b983d4704e4e95883425623872
-SHA256: 4e9b7fc1d5ec5e48acec81739637f44a333b3a4387db9866bc1b686825d08633
+Size: 85696
+MD5sum: e8027ff2c6babe7545c35554d5689449
+SHA1: 06688b74701651ad342f463c1b3c42b290ed9168
+SHA256: 20680237aff4bbac9b0841cea70743c25efeefe1299841a7a4aa7bffa6a75421
 Section: 软件精简
-Description: 威锋体验增强插件
- - 专为威锋客户端打造，主打纯净与高效：
- - 纯净去广：去除开屏广告，秒进APP。
- - 悬浮底栏：高颜值毛玻璃底栏，自带快捷搜索。
- - 极速直达：冷启动自动直达社区“版块”。
- - 双指设置：任意页面双指长按唤出面板，自由开关底栏按键。
+Description: 威锋悬浮底栏与净化：原底栏换磨砂悬浮栏，冷启动不闪、直达板块默认新发表，兼去广告。
+ - 悬浮底栏：搜索、首页、社区、我的＋发帖钮，面板可开关各槽
+ - 冷启动直达：自动进社区并打开指定板块（默认 iPhone 18，面板可改名）
+ - 板块排序：进板块自动切新发表，标题蓝点同步跟随
+ - 去广告：拦截开屏与信息流广告
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 威锋底栏精简-RootHide
@@ -5792,23 +5886,23 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.weifengluntan
-Version: 1.2
+Version: 2.0
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.wpforumclient.donk
 Replaces: com.custom.wpforumclient.donk
 Filename: ./debs/no_download/protected.deb
-Size: 25568
-MD5sum: e2ea0cd686b1f71f331f955ee7efd1a2
-SHA1: c8a2a7cb89540522d54ea9676710b61a12f5a8e8
-SHA256: 33a6aeea25fd2d56f7c028baaf122bd0e89ef900d4be53eeb70ef8587523966e
+Size: 85768
+MD5sum: a9fe6114e99cb623fd5ba2c011f67b69
+SHA1: 6ffe84af5d01cd163b678af0ebf084a99f9596b7
+SHA256: 661c9d6a0965e4d564d7f1c98b5e4898913dad3baecb4aed1f407e4913dc24bc
 Section: 软件精简
-Description: 威锋体验增强插件
- - 专为威锋客户端打造，主打纯净与高效：
- - 纯净去广：去除开屏广告，秒进APP。
- - 悬浮底栏：高颜值毛玻璃底栏，自带快捷搜索。
- - 极速直达：冷启动自动直达社区“版块”。
- - 双指设置：任意页面双指长按唤出面板，自由开关底栏按键。
+Description: 威锋悬浮底栏与净化：原底栏换磨砂悬浮栏，冷启动不闪、直达板块默认新发表，兼去广告。
+ - 悬浮底栏：搜索、首页、社区、我的＋发帖钮，面板可开关各槽
+ - 冷启动直达：自动进社区并打开指定板块（默认 iPhone 18，面板可改名）
+ - 板块排序：进板块自动切新发表，标题蓝点同步跟随
+ - 去广告：拦截开屏与信息流广告
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 威锋底栏精简-Rootless
@@ -6032,33 +6126,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.wkk.installedpackages
 Version: 1.0-1
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Installed-Size: 912
-Depends: firmware (>= 15.0)
-Conflicts: com.wkk.installedpackages
-Replaces: com.wkk.installedpackages
-Filename: ./debs/Sileo插件管理器-Rootless.deb
-Size: 432152
-MD5sum: e05544df992cfa31f55b4d834a00ae3b
-SHA1: 916f54f1cd48fff1b40b1e426999c4af672f7236
-SHA256: c4e69f8cdb189b485e1f94b1a203ee6193289ba1dff8bbe0ea1550a1328753d2
-Section: 越狱增强
-Description: 快速卸载越狱插件
- - Seo打开缓慢替代工具。安装后桌面生成独立图
- - 标
- - 进入插件列表，点击插件包名即可一键卸
- - 载，无需等待Sileo加载。
- - 支持RootHide/Rootless(iOS16),自动读取
- - dpkg已安装包，点击弹窗确认卸载，卸载完成自
- - 动刷新列表。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: wkk
-Name: Sileo插件管理器-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.wkk.installedpackages.json
-
-Package: com.wkk.installedpackages
-Version: 1.0-1
 Architecture: iphoneos-arm64e
 Maintainer: wkk
 Installed-Size: 912
@@ -6084,28 +6151,32 @@ Author: wkk
 Name: Sileo插件管理器-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.wkk.installedpackages.json
 
-Package: com.wkk.keyboardx
-Version: 1.1-6
-Architecture: iphoneos-arm64e
+Package: com.wkk.installedpackages
+Version: 1.0-1
+Architecture: iphoneos-arm64
 Maintainer: wkk
-Installed-Size: 616
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.wkk.keyboardx
-Replaces: com.wkk.keyboardx
-Filename: ./debs/KeyboardX键盘调整-RootHide.deb
-Size: 83292
-MD5sum: be1358192a76376430961bfe494ddeec
-SHA1: 619982e2dabeaa8146feda74d4d0f6c9f982836f
-SHA256: 42b5f0a47b65974ca6de60fca9d7156427605e43b6936e635331cb56bf770d05
-Section: 键盘插件
-Description: 键盘美化插件
- - 支持自带键盘-微信输入法调整
- - 搜狗,百度,讯飞,豆包输入法候选词颜色渐变
- - 插件无设置项安装即可生效
+Installed-Size: 912
+Depends: firmware (>= 15.0)
+Conflicts: com.wkk.installedpackages
+Replaces: com.wkk.installedpackages
+Filename: ./debs/Sileo插件管理器-Rootless.deb
+Size: 432152
+MD5sum: e05544df992cfa31f55b4d834a00ae3b
+SHA1: 916f54f1cd48fff1b40b1e426999c4af672f7236
+SHA256: c4e69f8cdb189b485e1f94b1a203ee6193289ba1dff8bbe0ea1550a1328753d2
+Section: 越狱增强
+Description: 快速卸载越狱插件
+ - Seo打开缓慢替代工具。安装后桌面生成独立图
+ - 标
+ - 进入插件列表，点击插件包名即可一键卸
+ - 载，无需等待Sileo加载。
+ - 支持RootHide/Rootless(iOS16),自动读取
+ - dpkg已安装包，点击弹窗确认卸载，卸载完成自
+ - 动刷新列表。
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: wkk
-Name: KeyboardX键盘调整-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.wkk.keyboardx.json
+Name: Sileo插件管理器-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.wkk.installedpackages.json
 
 Package: com.wkk.keyboardx
 Version: 1.1-6
@@ -6129,6 +6200,29 @@ Description: 键盘美化插件
 Author: wkk
 Name: KeyboardX键盘调整-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.wkk.keyboardx.json
+
+Package: com.wkk.keyboardx
+Version: 1.1-6
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 616
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.wkk.keyboardx
+Replaces: com.wkk.keyboardx
+Filename: ./debs/KeyboardX键盘调整-RootHide.deb
+Size: 83292
+MD5sum: be1358192a76376430961bfe494ddeec
+SHA1: 619982e2dabeaa8146feda74d4d0f6c9f982836f
+SHA256: 42b5f0a47b65974ca6de60fca9d7156427605e43b6936e635331cb56bf770d05
+Section: 键盘插件
+Description: 键盘美化插件
+ - 支持自带键盘-微信输入法调整
+ - 搜狗,百度,讯飞,豆包输入法候选词颜色渐变
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: wkk
+Name: KeyboardX键盘调整-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.wkk.keyboardx.json
 
 Package: com.wkk.onestepx
 Version: 1.1-0
@@ -6328,27 +6422,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.ymxybp888.lockbutto
 Version: 0.1-2
-Architecture: iphoneos-arm64
-Maintainer: xybp888
-Depends: firmware (>= 5.0), mobilesubstrate
-Conflicts: com.xybp888.lockbutton, com.ymxybp888.lockbutto
-Replaces: com.xybp888.lockbutton, com.ymxybp888.lockbutto
-Filename: ./debs/一键锁屏-Rootless.deb
-Size: 30852
-MD5sum: 4acd048033ba4439567f029b3d0afbfc
-SHA1: 208ca75a786fb3bc3ed0cb5cb0ccd98a5bd3081a
-SHA256: 24e6afcb90372011d73ed4fcf65d3175399afc74862dd5f7e309897bc7261d44
-Section: 轻量插件
-Description: 主屏幕一键锁屏
- - 一键锁屏安装后在桌面显示一个图标,点击图标就能快速锁屏
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: xybp888
-Name: 一键锁屏-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.ymxybp888.lockbutto.json
-
-Package: com.ymxybp888.lockbutto
-Version: 0.1-2
 Architecture: iphoneos-arm64e
 Maintainer: xybp888
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -6368,27 +6441,26 @@ Author: xybp888
 Name: 一键锁屏-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.ymxybp888.lockbutto.json
 
-Package: com.yzdmm.keyboardstatus
-Version: 1.3.2
+Package: com.ymxybp888.lockbutto
+Version: 0.1-2
 Architecture: iphoneos-arm64
-Maintainer: yzdmm
-Installed-Size: 544
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.yzdmm.keyboardstatus
-Replaces: com.yzdmm.keyboardstatus
-Filename: ./debs/键盘底部增强-Rootless_1.3.2.deb
-Size: 70688
-MD5sum: 68fc25ab15d129f4b249e99b13b7e1eb
-SHA1: e7d5db5f0fc44d1d8b9aaa0929058b1c5aa11ba0
-SHA256: 57bc18000f790cc31a24326f0d5909cf3eb5fb7f66df8408f51367e87c2a58fc
-Section: 键盘插件
-Description: 系统键盘底栏加功能按钮
- - 全选/剪切/粘贴/光标移动/剪贴板历史/快捷短语/收起键盘
- - 可选状态条。rootless 适配，逐功能可关，安全不崩。
+Maintainer: xybp888
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts: com.xybp888.lockbutton, com.ymxybp888.lockbutto
+Replaces: com.xybp888.lockbutton, com.ymxybp888.lockbutto
+Filename: ./debs/一键锁屏-Rootless.deb
+Size: 30852
+MD5sum: 4acd048033ba4439567f029b3d0afbfc
+SHA1: 208ca75a786fb3bc3ed0cb5cb0ccd98a5bd3081a
+SHA256: 24e6afcb90372011d73ed4fcf65d3175399afc74862dd5f7e309897bc7261d44
+Section: 轻量插件
+Description: 主屏幕一键锁屏
+ - 一键锁屏安装后在桌面显示一个图标,点击图标就能快速锁屏
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: yzdmm
-Name: 键盘底部增强-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.yzdmm.keyboardstatus.json
+Author: xybp888
+Name: 一键锁屏-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.ymxybp888.lockbutto.json
 
 Package: com.yzdmm.keyboardstatus
 Version: 1.3.2
@@ -6411,6 +6483,28 @@ Description: 系统键盘底栏加功能按钮
 Author: yzdmm
 Name: 键盘底部增强-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.yzdmm.keyboardstatus.json
+
+Package: com.yzdmm.keyboardstatus
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Maintainer: yzdmm
+Installed-Size: 544
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.yzdmm.keyboardstatus
+Replaces: com.yzdmm.keyboardstatus
+Filename: ./debs/键盘底部增强-Rootless_1.3.2.deb
+Size: 70688
+MD5sum: 68fc25ab15d129f4b249e99b13b7e1eb
+SHA1: e7d5db5f0fc44d1d8b9aaa0929058b1c5aa11ba0
+SHA256: 57bc18000f790cc31a24326f0d5909cf3eb5fb7f66df8408f51367e87c2a58fc
+Section: 键盘插件
+Description: 系统键盘底栏加功能按钮
+ - 全选/剪切/粘贴/光标移动/剪贴板历史/快捷短语/收起键盘
+ - 可选状态条。rootless 适配，逐功能可关，安全不崩。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: yzdmm
+Name: 键盘底部增强-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.yzdmm.keyboardstatus.json
 
 Package: com.yzdmm.keyboardstatus
 Version: 1.3.7
@@ -6458,27 +6552,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: com.zhuomian
 Version: 1.0-1
-Architecture: iphoneos-arm64e
-Maintainer: wkk
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.7000), firmware (>= 14.0)
-Conflicts: com.wkk.fuckicon, com.zhuomian
-Replaces: com.wkk.fuckicon, com.zhuomian
-Filename: ./debs/隐藏app标签名称-RootHide.deb
-Size: 4336
-MD5sum: fa5d5677d991a43f0eac7384068a408d
-SHA1: 5204fa8a4b984b09b9afcecd7203bafc97d16663
-SHA256: 03bd2fa357b5657bb654a0805df2e7244ec1cdd1bb93c8189c47b82b23ae0895
-Section: 轻量插件
-Description: 隐藏桌面App以及小组件名称
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: wkk
-Name: 隐藏app标签名称-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.zhuomian.json
-
-Package: com.zhuomian
-Version: 1.0-1
 Architecture: iphoneos-arm64
 Maintainer: wkk
 Installed-Size: 168
@@ -6498,27 +6571,26 @@ Author: wkk
 Name: 隐藏app标签名称-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.zhuomian.json
 
-Package: de.finngaida.daynightswitch
-Version: 1.2
+Package: com.zhuomian
+Version: 1.0-1
 Architecture: iphoneos-arm64e
-Maintainer: Finn Gaida
-Installed-Size: 584
-Depends: firmware (>= 14.0), mobilesubstrate
-Conflicts: de.finngaida.daynightswitch
-Replaces: de.finngaida.daynightswitch
-Filename: ./debs/DayNightSwitch 日月开关-RootHide.deb
-Size: 67532
-MD5sum: 18badcba5b4a9908345db258739b96c3
-SHA1: 428adb10070f79ee6ea88589d46b9c59166a988f
-SHA256: 2832c0e2899e4789f728324f98f701e85def1ee3d2c7948860d7d2b22070c178
-Section: 美化插件
-Description: 为您的设置开关添加一些日月风格
- - 由「乌龙工作室」专业修复
- - Add some style to your switches
+Maintainer: wkk
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.7000), firmware (>= 14.0)
+Conflicts: com.wkk.fuckicon, com.zhuomian
+Replaces: com.wkk.fuckicon, com.zhuomian
+Filename: ./debs/隐藏app标签名称-RootHide.deb
+Size: 4336
+MD5sum: fa5d5677d991a43f0eac7384068a408d
+SHA1: 5204fa8a4b984b09b9afcecd7203bafc97d16663
+SHA256: 03bd2fa357b5657bb654a0805df2e7244ec1cdd1bb93c8189c47b82b23ae0895
+Section: 轻量插件
+Description: 隐藏桌面App以及小组件名称
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Finn Gaida
-Name: DayNightSwitch 日月开关-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/de.finngaida.daynightswitch.json
+Author: wkk
+Name: 隐藏app标签名称-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.zhuomian.json
 
 Package: de.finngaida.daynightswitch
 Version: 1.2
@@ -6541,6 +6613,28 @@ Description: 为您的设置开关添加一些日月风格
 Author: Finn Gaida
 Name: DayNightSwitch 日月开关-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/de.finngaida.daynightswitch.json
+
+Package: de.finngaida.daynightswitch
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: Finn Gaida
+Installed-Size: 584
+Depends: firmware (>= 14.0), mobilesubstrate
+Conflicts: de.finngaida.daynightswitch
+Replaces: de.finngaida.daynightswitch
+Filename: ./debs/DayNightSwitch 日月开关-RootHide.deb
+Size: 67532
+MD5sum: 18badcba5b4a9908345db258739b96c3
+SHA1: 428adb10070f79ee6ea88589d46b9c59166a988f
+SHA256: 2832c0e2899e4789f728324f98f701e85def1ee3d2c7948860d7d2b22070c178
+Section: 美化插件
+Description: 为您的设置开关添加一些日月风格
+ - 由「乌龙工作室」专业修复
+ - Add some style to your switches
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Finn Gaida
+Name: DayNightSwitch 日月开关-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/de.finngaida.daynightswitch.json
 
 Package: iosign.hidesim2
 Version: 0.1-1
@@ -6590,29 +6684,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: jp.r-plus.anykeytrackpad
 Version: 1.1.1
-Architecture: iphoneos-arm64e
-Maintainer: r_plus
-Installed-Size: 176
-Depends: mobilesubstrate, firmware (>= 12.0)
-Conflicts: jp.r-plus.anykeytrackpad
-Replaces: jp.r-plus.anykeytrackpad
-Filename: ./debs/键盘光标增强-RootHide.deb
-Size: 8228
-MD5sum: c366613c07a7eaad8e868061a74a8d69
-SHA1: 9b498cf8bf94b59e0256c1ad615c478bd15ad207
-SHA256: 09a6d96526ffc5e3277f7169e07a1747ea8fcde205a6cd81eeb93955ee8094a2
-Section: 键盘插件
-Description: 长按键盘任意键位置进入触控板模式。
- - 自iOS12以来，iOS系统键盘具有通过长按空格键进入触控板模式的功能
- - 此调整扩展了触控板模式下的可输入键。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: r_plus
-Name: 键盘光标增强-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/jp.r-plus.anykeytrackpad.json
-
-Package: jp.r-plus.anykeytrackpad
-Version: 1.1.1
 Architecture: iphoneos-arm64
 Maintainer: r_plus
 Installed-Size: 176
@@ -6634,27 +6705,28 @@ Author: r_plus
 Name: 键盘光标增强-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/jp.r-plus.anykeytrackpad.json
 
-Package: lym.atria
-Version: 1.4.1
-Architecture: iphoneos-arm64
-Maintainer: ren7995 <lau7995ren@gmail.com>
-Installed-Size: 886
-Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.1)
-Conflicts: com.irepo.boxy4, me.kritanta.homepluspro, me.lau.atria, lym.atria, lym.atria
-Replaces: me.lau.atria, lym.atria, lym.atria
-Filename: ./debs/Atria作者版-Rootless.deb
-Size: 239936
-MD5sum: 4e3316b0958598153d8c7a457df37ca5
-SHA1: 874be01ad047d21d6e5602111f88aa924468f21e
-SHA256: affd3cea875455db1b25dc1ebf97cce0869d09e91e52cd9a077d6d89c058ce2a
-Section: 美化插件
-Description: 桌面布局美化插件
- - 仅针对性适用于iOS 13-16的合适的主屏幕布局编辑器
- - 此版本禁用资源库后，依然可以保留移除app选项
+Package: jp.r-plus.anykeytrackpad
+Version: 1.1.1
+Architecture: iphoneos-arm64e
+Maintainer: r_plus
+Installed-Size: 176
+Depends: mobilesubstrate, firmware (>= 12.0)
+Conflicts: jp.r-plus.anykeytrackpad
+Replaces: jp.r-plus.anykeytrackpad
+Filename: ./debs/键盘光标增强-RootHide.deb
+Size: 8228
+MD5sum: c366613c07a7eaad8e868061a74a8d69
+SHA1: 9b498cf8bf94b59e0256c1ad615c478bd15ad207
+SHA256: 09a6d96526ffc5e3277f7169e07a1747ea8fcde205a6cd81eeb93955ee8094a2
+Section: 键盘插件
+Description: 长按键盘任意键位置进入触控板模式。
+ - 自iOS12以来，iOS系统键盘具有通过长按空格键进入触控板模式的功能
+ - 此调整扩展了触控板模式下的可输入键。
+ - 插件无设置项安装即可生效
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: ren7995 <lau7995ren@gmail.com>
-Name: Atria作者版-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.atria.json
+Author: r_plus
+Name: 键盘光标增强-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/jp.r-plus.anykeytrackpad.json
 
 Package: lym.atria
 Version: 1.4.1
@@ -6678,28 +6750,27 @@ Author: ren7995 <lau7995ren@gmail.com>
 Name: Atria作者版-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/lym.atria.json
 
-Package: lym.aweme.x
-Version: 2.6.2
+Package: lym.atria
+Version: 1.4.1
 Architecture: iphoneos-arm64
-Maintainer: 𝙓
-Installed-Size: 11908
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.xx.dyhook, aweme.x, lym.aweme.x
-Replaces: com.xx.dyhook, aweme.x, lym.aweme.x
-Filename: ./debs/抖音图层-Rootless.deb
-Size: 3613796
-MD5sum: 99943fa10488e962ee2eb0605c1286ed
-SHA1: 24561e08fcf85e2296c2739c8d6577e50e30199f
-SHA256: 68ddc2918f29c227ad52222ff69931be80c6a0befef8cf67d5427be497d3066e
-Section: 软件增强
-Description: 去广告、无水印下载视频
- - 隐藏各种按钮文字等
- - 插件启用:双指双击屏幕打开插件设置界面
- - 插件启用:APP设置界面右上角打开插件界面或双指长按设置界面
+Maintainer: ren7995 <lau7995ren@gmail.com>
+Installed-Size: 886
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.1)
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro, me.lau.atria, lym.atria, lym.atria
+Replaces: me.lau.atria, lym.atria, lym.atria
+Filename: ./debs/Atria作者版-Rootless.deb
+Size: 239936
+MD5sum: 4e3316b0958598153d8c7a457df37ca5
+SHA1: 874be01ad047d21d6e5602111f88aa924468f21e
+SHA256: affd3cea875455db1b25dc1ebf97cce0869d09e91e52cd9a077d6d89c058ce2a
+Section: 美化插件
+Description: 桌面布局美化插件
+ - 仅针对性适用于iOS 13-16的合适的主屏幕布局编辑器
+ - 此版本禁用资源库后，依然可以保留移除app选项
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 𝙓
-Name: 抖音图层-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.aweme.x.json
+Author: ren7995 <lau7995ren@gmail.com>
+Name: Atria作者版-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.atria.json
 
 Package: lym.aweme.x
 Version: 2.6.2
@@ -6724,26 +6795,28 @@ Author: 𝙓
 Name: 抖音图层-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/lym.aweme.x.json
 
-Package: lym.byg.iosios.net.autoscroll
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: 搬运工
-Depends: mobilesubstrate
-Conflicts: byg.iosios.net.autoscroll, lym.byg.iosios.net.autoscroll
-Replaces: byg.iosios.net.autoscroll, lym.byg.iosios.net.autoscroll
-Filename: ./debs/AutoScroll 自动滑动-RootHide.deb
-Size: 6692
-MD5sum: 1c24ccd52ff5178020b6127348e0c17c
-SHA1: 6fc47c82465d28bbbfb18abb31e7603b248fcc9b
-SHA256: fd347e3096e496ed0745fb21cae6710215fea09e9dba794f4474b253d3ce171f
-Section: 系统增强
-Description: 自动滑动屏幕
- - 跟随你的手指滑动幅度,页面始终自动滑动,再次触摸屏幕停止滑动
- - 插件无设置项安装即可生效
+Package: lym.aweme.x
+Version: 2.6.2
+Architecture: iphoneos-arm64
+Maintainer: 𝙓
+Installed-Size: 11908
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.xx.dyhook, aweme.x, lym.aweme.x
+Replaces: com.xx.dyhook, aweme.x, lym.aweme.x
+Filename: ./debs/抖音图层-Rootless.deb
+Size: 3613796
+MD5sum: 99943fa10488e962ee2eb0605c1286ed
+SHA1: 24561e08fcf85e2296c2739c8d6577e50e30199f
+SHA256: 68ddc2918f29c227ad52222ff69931be80c6a0befef8cf67d5427be497d3066e
+Section: 软件增强
+Description: 去广告、无水印下载视频
+ - 隐藏各种按钮文字等
+ - 插件启用:双指双击屏幕打开插件设置界面
+ - 插件启用:APP设置界面右上角打开插件界面或双指长按设置界面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: pxcex
-Name: AutoScroll 自动滑动-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/lym.byg.iosios.net.autoscroll.json
+Author: 𝙓
+Name: 抖音图层-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.aweme.x.json
 
 Package: lym.byg.iosios.net.autoscroll
 Version: 1.0.0
@@ -6765,6 +6838,27 @@ Description: 自动滑动屏幕
 Author: pxcex
 Name: AutoScroll 自动滑动-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.byg.iosios.net.autoscroll.json
+
+Package: lym.byg.iosios.net.autoscroll
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Depends: mobilesubstrate
+Conflicts: byg.iosios.net.autoscroll, lym.byg.iosios.net.autoscroll
+Replaces: byg.iosios.net.autoscroll, lym.byg.iosios.net.autoscroll
+Filename: ./debs/AutoScroll 自动滑动-RootHide.deb
+Size: 6692
+MD5sum: 1c24ccd52ff5178020b6127348e0c17c
+SHA1: 6fc47c82465d28bbbfb18abb31e7603b248fcc9b
+SHA256: fd347e3096e496ed0745fb21cae6710215fea09e9dba794f4474b253d3ce171f
+Section: 系统增强
+Description: 自动滑动屏幕
+ - 跟随你的手指滑动幅度,页面始终自动滑动,再次触摸屏幕停止滑动
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: pxcex
+Name: AutoScroll 自动滑动-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/lym.byg.iosios.net.autoscroll.json
 
 Package: lym.com.apple.wechat.noads
 Version: 1.2.0
@@ -6864,28 +6958,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: lym.com.iosdump.shellx
 Version: 11.3
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 11452
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim, com.iosdump.shellx
-Replaces: com.iosdump.shellx
-Filename: ./debs/SHELLX截图套壳-RootHide.deb
-Size: 2611228
-MD5sum: 6e98559015be3c766a1000664a617733
-SHA1: 5dcca6a4dc707c875176a0c8245f2ba479e707ec
-SHA256: 86e901664453d73a5946e6dad8d6b0caa1bc6bca3b6f229c0aaa3c0a6668110f
-Section: 越狱增强
-Description: 支持录屏/区域截图套壳
- - 水印以及区域截图、长截图等，兼容iOS14-17所有越狱
- - 使用套壳功能的建议打开套壳设置里的提高套壳兼容性开关，体验更好以及智能识别横屏套壳
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: iosdump
-Name: SHELLX截图套壳-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/lym.com.iosdump.shellx.json
-
-Package: lym.com.iosdump.shellx
-Version: 11.3
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 11532
@@ -6905,6 +6977,28 @@ Description: 支持录屏/区域截图套壳
 Author: iosdump
 Name: SHELLX截图套壳-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.com.iosdump.shellx.json
+
+Package: lym.com.iosdump.shellx
+Version: 11.3
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 11452
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim, com.iosdump.shellx
+Replaces: com.iosdump.shellx
+Filename: ./debs/SHELLX截图套壳-RootHide.deb
+Size: 2611228
+MD5sum: 6e98559015be3c766a1000664a617733
+SHA1: 5dcca6a4dc707c875176a0c8245f2ba479e707ec
+SHA256: 86e901664453d73a5946e6dad8d6b0caa1bc6bca3b6f229c0aaa3c0a6668110f
+Section: 越狱增强
+Description: 支持录屏/区域截图套壳
+ - 水印以及区域截图、长截图等，兼容iOS14-17所有越狱
+ - 使用套壳功能的建议打开套壳设置里的提高套壳兼容性开关，体验更好以及智能识别横屏套壳
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: iosdump
+Name: SHELLX截图套壳-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/lym.com.iosdump.shellx.json
 
 Package: lym.com.lns.pogr
 Version: 0.5.5~prerelease3
@@ -6950,27 +7044,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: lym.com.storeswitcher.appstore
 Version: 1.0.6
-Architecture: iphoneos-arm64
-Maintainer: 0xkuj
-Depends: firmware (>= 11)
-Conflicts: com.yourepo.0xkuj.storeswitcher2rootless, com.storeswitcher.appstore
-Replaces: com.storeswitcher.appstore
-Filename: ./debs/StoreSwitcher 账号切换-Rootless.deb
-Size: 23216
-MD5sum: 6be35e91c267d8225ad75807076ce30b
-SHA1: 3943c66f06d77015ddad550a3b8c8b85927ed9a6
-SHA256: 7063de62d7e7815f4a3340e38aacb18d9f3545ea3bd2e94ecedd9e17ea0442ba
-Section: 系统增强
-Description: 桌面长按 App Store 进行切换账号
- - * Long press the App Store on the desktop to switch accounts
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: subdiox & iosdump
-Name: StoreSwitcher 账号切换-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.com.storeswitcher.appstore.json
-
-Package: lym.com.storeswitcher.appstore
-Version: 1.0.6
 Architecture: iphoneos-arm64e
 Maintainer: 0xkuj
 Depends: firmware (>= 11)
@@ -6989,6 +7062,27 @@ Description: 桌面长按 App Store 进行切换账号
 Author: subdiox & iosdump
 Name: StoreSwitcher 账号切换-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/lym.com.storeswitcher.appstore.json
+
+Package: lym.com.storeswitcher.appstore
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Maintainer: 0xkuj
+Depends: firmware (>= 11)
+Conflicts: com.yourepo.0xkuj.storeswitcher2rootless, com.storeswitcher.appstore
+Replaces: com.storeswitcher.appstore
+Filename: ./debs/StoreSwitcher 账号切换-Rootless.deb
+Size: 23216
+MD5sum: 6be35e91c267d8225ad75807076ce30b
+SHA1: 3943c66f06d77015ddad550a3b8c8b85927ed9a6
+SHA256: 7063de62d7e7815f4a3340e38aacb18d9f3545ea3bd2e94ecedd9e17ea0442ba
+Section: 系统增强
+Description: 桌面长按 App Store 进行切换账号
+ - * Long press the App Store on the desktop to switch accounts
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: subdiox & iosdump
+Name: StoreSwitcher 账号切换-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.com.storeswitcher.appstore.json
 
 Package: lym.com.yourname.12306noad
 Version: 1.0.0-11+debug
@@ -7034,29 +7128,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: lym.keyboardhook
 Version: 2.1-3+debug
-Architecture: iphoneos-arm64
-Maintainer: t.me/gyddpu
-Installed-Size: 524
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.Axs.keyboardhook, lym.keyboardhook, lym.keyboardhook
-Replaces: com.Axs.keyboardhook, lym.keyboardhook, lym.keyboardhook
-Filename: ./debs/KeyboardHook键盘美化-Rootless.deb
-Size: 43668
-MD5sum: edde403505c07bd27c1c8b06f5749fa8
-SHA1: d5c0cd914bf394021fd9aaf8198a3d7c6dc55872
-SHA256: 7416f1ca6493a2ba546a37093a8066ddeb84858405c2b8d51fad1049079e25e3
-Section: 键盘插件
-Description: 系统输入法布局美化
- - 系统输入法和微信输入法的一些自定义
- - 让键盘更个性化!
- - 调整背景色和圆角等相关功能
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: t.me/gyddpu
-Name: KeyboardHook键盘美化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.keyboardhook.json
-
-Package: lym.keyboardhook
-Version: 2.1-3+debug
 Architecture: iphoneos-arm64e
 Maintainer: t.me/gyddpu
 Installed-Size: 524
@@ -7077,6 +7148,29 @@ Description: 系统输入法布局美化
 Author: t.me/gyddpu
 Name: KeyboardHook键盘美化-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/lym.keyboardhook.json
+
+Package: lym.keyboardhook
+Version: 2.1-3+debug
+Architecture: iphoneos-arm64
+Maintainer: t.me/gyddpu
+Installed-Size: 524
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.Axs.keyboardhook, lym.keyboardhook, lym.keyboardhook
+Replaces: com.Axs.keyboardhook, lym.keyboardhook, lym.keyboardhook
+Filename: ./debs/KeyboardHook键盘美化-Rootless.deb
+Size: 43668
+MD5sum: edde403505c07bd27c1c8b06f5749fa8
+SHA1: d5c0cd914bf394021fd9aaf8198a3d7c6dc55872
+SHA256: 7416f1ca6493a2ba546a37093a8066ddeb84858405c2b8d51fad1049079e25e3
+Section: 键盘插件
+Description: 系统输入法布局美化
+ - 系统输入法和微信输入法的一些自定义
+ - 让键盘更个性化!
+ - 调整背景色和圆角等相关功能
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: t.me/gyddpu
+Name: KeyboardHook键盘美化-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/lym.keyboardhook.json
 
 Package: lym.net.camera
 Version: 0.1-2
@@ -7124,27 +7218,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: me.luki.canna
 Version: 1.0-1
-Architecture: iphoneos-arm64e
-Maintainer: Luki
-Installed-Size: 288
-Depends: mobilesubstrate
-Conflicts: me.luki.canna
-Replaces: me.luki.canna
-Filename: ./debs/Canna锁屏充电音效-RootHide.deb
-Size: 52828
-MD5sum: 2395aacb1d324d8b41e282a159d146da
-SHA1: be131d9f7d59159c14a8f0ac843f8dc3617cffae
-SHA256: ff6093fe490e73dacb3d309a63ece641e8aba38a69d578258802d5e6de15fda6
-Section: 轻量插件
-Description: 自定义锁屏和充电提示音
- - var/jb/Library/Tweak Support/Canna路径下可替换自己喜欢的声音文件
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Luki
-Name: Canna锁屏充电音效-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/me.luki.canna.json
-
-Package: me.luki.canna
-Version: 1.0-1
 Architecture: iphoneos-arm64
 Maintainer: Luki
 Installed-Size: 288
@@ -7164,28 +7237,26 @@ Author: Luki
 Name: Canna锁屏充电音效-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/me.luki.canna.json
 
-Package: netskao.actionbarreborns
-Version: 1.1-2
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 796
-Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: netskao.actionbarreborns
-Replaces: netskao.actionbarreborns
-Filename: ./debs/ActionBarReborn扩展-Rootless.deb
-Size: 161976
-MD5sum: 4c3aa74779ab617d6b3119a1df5c20b7
-SHA1: 0bd44453c95027e6fa44e4d6e5ee91b34a3b5d2a
-SHA256: 93a8daaba464e50973df7d4cb2739584115d293e1ac7262bd4fb4653cba046b5
-Section: 键盘插件
-Description: 键盘底部显示[撤销] [选择] [粘贴]按钮。
- - Undo, redo, select all, copy, cut andpaste actions on bottom of keyboard
- - ActionBar Free Reborn Edition
- - 插件无设置项安装即可生效
+Package: me.luki.canna
+Version: 1.0-1
+Architecture: iphoneos-arm64e
+Maintainer: Luki
+Installed-Size: 288
+Depends: mobilesubstrate
+Conflicts: me.luki.canna
+Replaces: me.luki.canna
+Filename: ./debs/Canna锁屏充电音效-RootHide.deb
+Size: 52828
+MD5sum: 2395aacb1d324d8b41e282a159d146da
+SHA1: be131d9f7d59159c14a8f0ac843f8dc3617cffae
+SHA256: ff6093fe490e73dacb3d309a63ece641e8aba38a69d578258802d5e6de15fda6
+Section: 轻量插件
+Description: 自定义锁屏和充电提示音
+ - var/jb/Library/Tweak Support/Canna路径下可替换自己喜欢的声音文件
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Netskao
-Name: ActionBarReborn扩展-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/netskao.actionbarreborns.json
+Author: Luki
+Name: Canna锁屏充电音效-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/me.luki.canna.json
 
 Package: netskao.actionbarreborns
 Version: 1.1-2
@@ -7209,6 +7280,29 @@ Description: 键盘底部显示[撤销] [选择] [粘贴]按钮。
 Author: Netskao
 Name: ActionBarReborn扩展-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/netskao.actionbarreborns.json
+
+Package: netskao.actionbarreborns
+Version: 1.1-2
+Architecture: iphoneos-arm64
+Maintainer: Nets
+Installed-Size: 796
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: netskao.actionbarreborns
+Replaces: netskao.actionbarreborns
+Filename: ./debs/ActionBarReborn扩展-Rootless.deb
+Size: 161976
+MD5sum: 4c3aa74779ab617d6b3119a1df5c20b7
+SHA1: 0bd44453c95027e6fa44e4d6e5ee91b34a3b5d2a
+SHA256: 93a8daaba464e50973df7d4cb2739584115d293e1ac7262bd4fb4653cba046b5
+Section: 键盘插件
+Description: 键盘底部显示[撤销] [选择] [粘贴]按钮。
+ - Undo, redo, select all, copy, cut andpaste actions on bottom of keyboard
+ - ActionBar Free Reborn Edition
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Netskao
+Name: ActionBarReborn扩展-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/netskao.actionbarreborns.json
 
 Package: netskao.cccellularrate-rootless
 Version: 1.1-1
@@ -7258,29 +7352,6 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 
 Package: xhs.x
 Version: 2.1.3
-Architecture: iphoneos-arm64
-Maintainer: 𝙓
-Installed-Size: 9980
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.xx.xhshook, xhs.x
-Replaces: com.xx.xhshook, xhs.x
-Filename: ./debs/小红书图层-Rootless.deb
-Size: 3923444
-MD5sum: 8fe4be9196ef1a1437bb0610b0420f5a
-SHA1: fa8f832fee7859f69b01c246510f6727d3bb5e06
-SHA256: 156678eecaa8c0559a94deb5ccf0c81598cfea7a860932d7454fcc6b51eec0a4
-Section: 软件增强
-Description: 默认移除一些广告
- - 无水印保存图片、视频、live图、评论区图片,长按复制文案
- - 放大图片双指长按可保存高分辨率图片
- - APP设置界面右上角打开插件界面或双指长按设置界面
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 𝙓
-Name: 小红书图层-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/xhs.x.json
-
-Package: xhs.x
-Version: 2.1.3
 Architecture: iphoneos-arm64e
 Maintainer: 𝙓
 Installed-Size: 9980
@@ -7302,27 +7373,28 @@ Author: 𝙓
 Name: 小红书图层-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/xhs.x.json
 
-Package: ym.atria
-Version: 1.4.1-11
-Architecture: iphoneos-arm64e
-Maintainer: ren7995
-Installed-Size: 1008
-Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
-Conflicts: com.irepo.boxy4, me.kritanta.homepluspro,acreson.rootless.cj.atria, me.lau.atria, ym.atria
-Replaces: me.lau.atria, ym.atria
-Filename: ./debs/Atria修改版-RootHide.deb
-Size: 211428
-MD5sum: a98f7802ed92a9896ff9c7cfd74576f2
-SHA1: 2a7ea617a923d375a82e615cb3574caefb7d4e8e
-SHA256: ee47593a88f7317ff568bbe25ae3d8a0ed5cb93d91267b4c84ac24b10d62abfc
-Section: 美化插件
-Description: 桌面布局美化插件
- - 适用于iOS 13-16的合适的主屏幕布局编辑器
- - 编译的中文版,去掉了 Alderis Color Picker依赖,编译支持roothide。
+Package: xhs.x
+Version: 2.1.3
+Architecture: iphoneos-arm64
+Maintainer: 𝙓
+Installed-Size: 9980
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.xx.xhshook, xhs.x
+Replaces: com.xx.xhshook, xhs.x
+Filename: ./debs/小红书图层-Rootless.deb
+Size: 3923444
+MD5sum: 8fe4be9196ef1a1437bb0610b0420f5a
+SHA1: fa8f832fee7859f69b01c246510f6727d3bb5e06
+SHA256: 156678eecaa8c0559a94deb5ccf0c81598cfea7a860932d7454fcc6b51eec0a4
+Section: 软件增强
+Description: 默认移除一些广告
+ - 无水印保存图片、视频、live图、评论区图片,长按复制文案
+ - 放大图片双指长按可保存高分辨率图片
+ - APP设置界面右上角打开插件界面或双指长按设置界面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: ren7995
-Name: Atria修改版-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/ym.atria.json
+Author: 𝙓
+Name: 小红书图层-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/xhs.x.json
 
 Package: ym.atria
 Version: 1.4.1-11
@@ -7345,4 +7417,26 @@ Description: 桌面布局美化插件
 Author: ren7995
 Name: Atria修改版-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/ym.atria.json
+
+Package: ym.atria
+Version: 1.4.1-11
+Architecture: iphoneos-arm64e
+Maintainer: ren7995
+Installed-Size: 1008
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro,acreson.rootless.cj.atria, me.lau.atria, ym.atria
+Replaces: me.lau.atria, ym.atria
+Filename: ./debs/Atria修改版-RootHide.deb
+Size: 211428
+MD5sum: a98f7802ed92a9896ff9c7cfd74576f2
+SHA1: 2a7ea617a923d375a82e615cb3574caefb7d4e8e
+SHA256: ee47593a88f7317ff568bbe25ae3d8a0ed5cb93d91267b4c84ac24b10d62abfc
+Section: 美化插件
+Description: 桌面布局美化插件
+ - 适用于iOS 13-16的合适的主屏幕布局编辑器
+ - 编译的中文版,去掉了 Alderis Color Picker依赖,编译支持roothide。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: ren7995
+Name: Atria修改版-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/ym.atria.json
 
