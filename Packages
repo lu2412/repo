@@ -3801,48 +3801,6 @@ Author: lenglengyu
 Name: 自动允许网络-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.lenglengyu.ghallownetwork.json
 
-Package: com.li.icbcmshook
-Version: 0.66.0-1+debug
-Architecture: iphoneos-arm64e
-Maintainer: Li
-Installed-Size: 660
-Conflicts: com.li.icbcmshook
-Replaces: com.li.icbcmshook
-Filename: ./debs/工商银行屏蔽-RootHide.deb
-Size: 100192
-MD5sum: 77a8f78c2323f9c99e7faed4ae8444a5
-SHA1: 89a08bf5ee90729a6d11d30e76ca3582ca3ddee2
-SHA256: fc6e10844b993ff4274f7b321c251492299a7ad08ca5811c56abef0a61c9ab45
-Section: 软件增强
-Description: 仅在工商银行11.1.0.版本测试
- - 如无效请卸载
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Li
-Name: 工商银行屏蔽-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.li.icbcmshook.json
-
-Package: com.li.icbcmshook
-Version: 0.66.0-1+debug
-Architecture: iphoneos-arm64
-Maintainer: Li
-Installed-Size: 660
-Conflicts: com.li.icbcmshook
-Replaces: com.li.icbcmshook
-Filename: ./debs/工商银行屏蔽-Rootless.deb
-Size: 99324
-MD5sum: 7a35fc0f70f8e2e3be708729c28aa5c6
-SHA1: 72d2faae67a2d702c3480e63a56acf204f320b14
-SHA256: e680edebe890fc78261c48f7c0d772cc87f9fad100ce6f846cc6d442dd764081
-Section: 软件增强
-Description: 仅在工商银行11.1.0.版本测试
- - 如无效请卸载
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Li
-Name: 工商银行屏蔽-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.li.icbcmshook.json
-
 Package: com.liandiqi
 Version: 1.2
 Architecture: iphoneos-arm64e
@@ -6424,6 +6382,46 @@ Description: 中国农业银行App屏蔽越狱检测，阻止越狱风险提示�
 Author: Junhong
 Name: 农业银行屏蔽-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/im.mjh.abcjailbreakbypass.roothide.json
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Installed-Size: 184
+Conflicts: im.mjh.icbcjailbreakbypass
+Replaces: im.mjh.icbcjailbreakbypass
+Filename: ./debs/工商银行屏蔽.deb
+Size: 23636
+MD5sum: 1874c8da8a66b2589b7b9301d7e41513
+SHA1: eea23ffdd479d0a6f353fe8903951e57e50c3660
+SHA256: e4b0a06b42145d14d3c27310bcdb1f0778ac958a9bbe0f5a27d0ed71a72a5815
+Section: 软件增强
+Description: 中国工商银行App屏蔽越狱检测，阻止「安全提示」弹窗及退出进程
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Junhong
+Name: 工商银行屏蔽
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/im.mjh.icbcjailbreakbypass.json
+
+Package: im.mjh.icbcjailbreakbypass.roothide
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 200
+Conflicts: im.mjh.icbcjailbreakbypass.roothide
+Replaces: im.mjh.icbcjailbreakbypass.roothide
+Filename: ./debs/工商银行屏蔽-RootHide.deb
+Size: 28616
+MD5sum: 235843e3b89ed30b3619c726e7ddc438
+SHA1: dc2f2b48079bcf5dd04713763c88981c0ff5627d
+SHA256: 933235e222d7e2063f4f09ff9365f1820f9fd7ad534c7e69da0f76ca671b6f76
+Section: 软件增强
+Description: 中国工商银行App屏蔽越狱检测，阻止「安全提示」弹窗及退出进程
+ - 插件无设置项安装即可生效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Junhong
+Name: 工商银行屏蔽-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/im.mjh.icbcjailbreakbypass.roothide.json
 
 Package: iosign.hidesim2
 Version: 0.1-1
