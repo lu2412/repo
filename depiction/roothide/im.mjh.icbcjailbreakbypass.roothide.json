@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- 仅在工商银行11.1.0.版本测试\n- 如无效请卸载\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- 中国工商银行App屏蔽越狱检测，阻止「安全提示」弹窗及退出进程\n- 插件无设置项安装即可生效\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -27,12 +27,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件作者",
-          "text": "Li"
+          "text": "Junhong"
         },
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "0.66.0-1+debug"
+          "text": "1.0.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年09月18日"
+          "text": "2026年11月30日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 0.66.0-1+debug\n- 初始版本"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.0.0\n- 初始版本"}
       ]
     }
   ]
