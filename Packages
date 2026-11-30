@@ -6383,6 +6383,44 @@ Author: Junhong
 Name: 农业银行屏蔽-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/im.mjh.abcjailbreakbypass.roothide.json
 
+Package: im.mjh.ccbjailbreakshield
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 480
+Conflicts: im.mjh.ccbjailbreakshield
+Replaces: im.mjh.ccbjailbreakshield
+Filename: ./debs/建行越狱屏蔽-Rootless_1.0.0.deb
+Size: 191392
+MD5sum: 5eeee7628c68d1564ac01dc49ead787a
+SHA1: 6e4844e27f22f6913aae3f1b3d92bd852f4506f6
+SHA256: 3f1b66d230d72cf9b1c39af79b22e502b8f8167e6431828c3838d72cf9858677
+Section: 软件增强
+Description: 基于最新版9.8.22版本APP开发，建设银行屏蔽越狱检测不支持巨魔注入。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Junhong
+Name: 建行越狱屏蔽-Rootless
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/im.mjh.ccbjailbreakshield.json
+
+Package: im.mjh.ccbjailbreakshield.roothide
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 464
+Conflicts: im.mjh.ccbjailbreakshield.roothide
+Replaces: im.mjh.ccbjailbreakshield.roothide
+Filename: ./debs/建行越狱屏蔽-RootHide_1.0.0.deb
+Size: 191368
+MD5sum: 2b4eabc6d7c5e92a6a8c956f1167d146
+SHA1: 5e6f1942a6bd2ae0652ab2b922556bb09f3950ef
+SHA256: 79f25b4cd68bcfa26487776a94625757ee1f2c47864f8dd5af50195177177547
+Section: 软件增强
+Description: 基于最新版9.8.22版本APP开发，建设银行屏蔽越狱检测不支持巨魔注入。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Junhong
+Name: 建行越狱屏蔽-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/im.mjh.ccbjailbreakshield.roothide.json
+
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
 Architecture: iphoneos-arm
