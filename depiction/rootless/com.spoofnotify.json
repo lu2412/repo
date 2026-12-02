@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "插件版本",
-          "text": "8.9.3"
+          "text": "9.0.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026年10月27日"
+          "text": "2026年12月02日"
         }
       ]
     },
@@ -50,7 +50,7 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 8.9.3\n- 优化iOS15设备的管理App启动兼容性。\n- 插件反馈改为打开专属反馈页面。"}
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 9.0.3\n- 优化iOS15设备的管理App启动兼容性。\n- 插件反馈改为打开专属反馈页面。"}
       ]
     }
   ]
