@@ -5173,44 +5173,44 @@ Name: 通知权限伪装-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.spoofnotify.json
 
 Package: com.spoofnotify
-Version: 8.9.3
-Architecture: iphoneos-arm64e
-Maintainer: Junhong
-Installed-Size: 1588
-Depends: firmware (>=15.0), preferenceloader
-Conflicts: im.mjh.fakeperm.roothide
-Replaces: im.mjh.fakeperm.roothide
-Filename: ./debs/虚拟权限伪装-RootHide_8.9.3.deb
-Size: 281772
-MD5sum: 3882b47968c8738b3f1e465c034f3420
-SHA1: 0bf8de1457ba58896dff085243924d9b23d6d9ed
-SHA256: 47be3a970e173c27a4f9a6f96d5bd7b91f2b81c3fa56141205a68bdc628fd256
-Section: 软件增强
-Description: 针对任意App单独配置虚拟权限，防止隐私被过度索要。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: Junhong
-Name: 虚拟权限伪装-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.spoofnotify.json
-
-Package: com.spoofnotify
-Version: 8.9.3
+Version: 9.0.3
 Architecture: iphoneos-arm64
 Maintainer: Junhong
-Installed-Size: 1588
-Depends: firmware (>=15.0), preferenceloader
+Installed-Size: 7596
+Depends: firmware (>= 15.0), preferenceloader
 Conflicts: im.mjh.fakeperm
 Replaces: im.mjh.fakeperm
-Filename: ./debs/虚拟权限伪装-Rootless_8.9.3.deb
-Size: 281548
-MD5sum: 4f81b6c64476b62b0d395e321193ba02
-SHA1: 95a3885c1cb427e3d05bdf7ece8a6999bc6a6573
-SHA256: 08326f0b4538cfc86d7115f9b903e45ecb3075f7081aa6a7cb2f8ae1fd519ce6
+Filename: ./debs/虚拟权限伪装-Rootless_9.0.3.deb
+Size: 3418636
+MD5sum: 3c188e5c1bc6bd96e2dffebac7eebbd4
+SHA1: 005022dbd8a68e68d32b2875738c5505ebfdf024
+SHA256: 5c557925c64cf2794bc4b38a8bfc051269f0a5cf453876b4d683cd18de1f9bed
 Section: 软件增强
 Description: 针对任意App单独配置虚拟权限，防止隐私被过度索要。
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: Junhong
 Name: 虚拟权限伪装-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.spoofnotify.json
+
+Package: com.spoofnotify
+Version: 9.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 7580
+Depends: firmware (>= 15.0), preferenceloader
+Conflicts: im.mjh.fakeperm.roothide
+Replaces: im.mjh.fakeperm.roothide
+Filename: ./debs/虚拟权限伪装-RootHide_9.0.3.deb
+Size: 3412800
+MD5sum: 1ddfe4fc0d1d943fe6aef6bc54690b6b
+SHA1: e1125dd452b90a8283e60ae11071df4cf8234efc
+SHA256: 6101ced6b30953f34045a79dc8dcdcbbbb2da2f46511b0896fcba4416e5ff115
+Section: 软件增强
+Description: 针对任意App单独配置虚拟权限，防止隐私被过度索要。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Junhong
+Name: 虚拟权限伪装-RootHide
+Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.spoofnotify.json
 
 Package: com.squidforce.doubletapflipcamera
 Version: 1.1
