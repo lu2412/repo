@@ -20,32 +20,6 @@
         },
         {
           "class": "DepictionHeaderView",
-          "title": "详细信息",
-          "useBoldText": true,
-          "useBottomMargin": false
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "插件作者",
-          "text": "Netskao"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "插件版本",
-          "text": "1.1-9"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "支持系统",
-          "text": "iOS 15 - iOS 16.5"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "最后更新",
-          "text": "2026年09月25日"
-        },
-        {
-          "class": "DepictionHeaderView",
           "title": "版本详细说明",
           "fontSize": 18,
           "useBoldText": true,
@@ -96,7 +70,7 @@
                 },
                 {
                   "class": "DepictionLabelView",
-                  "text": "-",
+                  "text": "2026-12-04",
                   "fontWeight": "bold",
                   "fontSize": 14,
                   "usePadding": false,
