@@ -1,0 +1,40 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://lu2412.github.io/repo/icon/hengfu.png",
+  "tintColor": "#87A2FF",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionButtonView",
+          "text": "捐赠给开发者",
+          "action": "https://qr.alipay.com/fkx19423rvx2js7rku0hk9f",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 插件介绍\n- 微信读书悬浮底栏，液态玻璃胶囊配搜索圆钮。\n- 底栏：四槽排序显隐、角标同步、滚动收起。\n- 直达阅读：记住上次书，冷启动直进阅读器，失败回退书架。\n- 外观：高度、整体与图标大小、玻璃浓度、磨砂白五滑杆。\n- 增强：默认进入页、震动等级、显示或隐藏原底栏。\n- 面板呼出：双指长按页面\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本详细说明",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {"class":"DepictionStackView","orientation":"landscape","views":[{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"插件版本","textColor":"#8E8E93","fontSize":13,"usePadding":false,"useMargins":true,"margins":"{16,0,4,0}"},{"class":"DepictionLabelView","text":"1.0","fontWeight":"semibold","fontSize":17,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]},{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"插件更新时间","textColor":"#8E8E93","fontSize":13,"usePadding":false,"useMargins":true,"margins":"{16,0,4,0}"},{"class":"DepictionLabelView","text":"2026-12-04 18:28:11","fontWeight":"semibold","fontSize":17,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]}]},
+        {"class":"DepictionStackView","orientation":"landscape","views":[{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"插件大小","textColor":"#8E8E93","fontSize":13,"usePadding":false,"useMargins":true,"margins":"{16,0,4,0}"},{"class":"DepictionLabelView","text":"0.09 MB","fontWeight":"semibold","fontSize":17,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]},{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"插件系统兼容","textColor":"#8E8E93","fontSize":13,"usePadding":false,"useMargins":true,"margins":"{16,0,4,0}"},{"class":"DepictionLabelView","text":"15.4.1 ~ 16.5","fontWeight":"semibold","fontSize":17,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]}]},
+        {"class":"DepictionStackView","orientation":"landscape","views":[{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"下载次数","textColor":"#8E8E93","fontSize":13,"usePadding":false,"useMargins":true,"margins":"{16,0,4,0}"},{"class":"DepictionLabelView","text":"__DL_COUNT__","fontWeight":"semibold","fontSize":17,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]},{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"上个用户下载时间","textColor":"#8E8E93","fontSize":13,"usePadding":false,"useMargins":true,"margins":"{16,0,4,0}"},{"class":"DepictionLabelView","text":"__DL_TIME__","fontWeight":"semibold","fontSize":17,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]}]}
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 1.0\n- 初始发布"}
+      ]
+    }
+  ]
+}
