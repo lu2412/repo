@@ -41,7 +41,8 @@
           "class": "DepictionHeaderView",
           "title": "版本详细说明",
           "useBoldText": true,
-          "useBottomMargin": false
+          "useBottomMargin": false,
+          "fontSize": 18
         },
         {
           "class": "DepictionStackView",
@@ -63,7 +64,7 @@
                   "class": "DepictionLabelView",
                   "text": "7.10.1",
                   "fontWeight": "bold",
-                  "fontSize": 20,
+                  "fontSize": 14,
                   "usePadding": false,
                   "useMargins": true,
                   "margins": "{0,0,8,0}"
@@ -86,7 +87,7 @@
                   "class": "DepictionLabelView",
                   "text": "2026-12-04 20:10:54",
                   "fontWeight": "bold",
-                  "fontSize": 20,
+                  "fontSize": 14,
                   "usePadding": false,
                   "useMargins": true,
                   "margins": "{0,0,8,0}"
@@ -119,7 +120,7 @@
                   "class": "DepictionLabelView",
                   "text": "0.93 MB",
                   "fontWeight": "bold",
-                  "fontSize": 20,
+                  "fontSize": 14,
                   "usePadding": false,
                   "useMargins": true,
                   "margins": "{0,0,8,0}"
@@ -142,7 +143,7 @@
                   "class": "DepictionLabelView",
                   "text": "15.4.1 ~ 16.5",
                   "fontWeight": "bold",
-                  "fontSize": 20,
+                  "fontSize": 14,
                   "usePadding": false,
                   "useMargins": true,
                   "margins": "{0,0,8,0}"
@@ -175,7 +176,7 @@
                   "class": "DepictionLabelView",
                   "text": "__DL_COUNT__",
                   "fontWeight": "bold",
-                  "fontSize": 20,
+                  "fontSize": 14,
                   "usePadding": false,
                   "useMargins": true,
                   "margins": "{0,0,8,0}"
@@ -198,7 +199,7 @@
                   "class": "DepictionLabelView",
                   "text": "__DL_TIME__",
                   "fontWeight": "bold",
-                  "fontSize": 20,
+                  "fontSize": 14,
                   "usePadding": false,
                   "useMargins": true,
                   "margins": "{0,0,8,0}"
