@@ -1757,48 +1757,48 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.fleamarket.donk
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.fleamarket.donk
-Replaces: com.custom.fleamarket.donk
-Filename: ./debs/no_download/protected.deb
-Size: 37832
-MD5sum: 5e296430c614489de0a36b77028e0d70
-SHA1: 62c44b41f915250131f3ddf16017a7cc9e99185a
-SHA256: 3005bf9c26f762749dd86a1424d34c498894ffbe234b451456aed30420d9c2cb
-Section: 软件精简
-Description: 闲鱼默认去开屏秒进主页面
- - 实时开/关底栏按钮
- - 闲鱼任意页面双指长按弹窗调整界面
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 闲鱼净化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.fleamarket.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.fleamarket.donk
-Version: 1.0
+Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.fleamarket.donk
 Replaces: com.custom.fleamarket.donk
-Filename: ./debs/no_download/protected.deb
-Size: 37808
-MD5sum: b27e573e98c39f9b2509dee29ac156e9
-SHA1: fc9b61510774383528825c07df9cc9843eb6abd6
-SHA256: 1c479b31ccac7aa55e4c4930a71618d826ac933869616659db9af7b69f0772ac
-Section: 软件精简
-Description: 闲鱼默认去开屏秒进主页面
- - 实时开/关底栏按钮
- - 闲鱼任意页面双指长按弹窗调整界面
+Filename: ./debs/闲鱼净化-RootHide_2.0.deb
+Size: 107564
+MD5sum: f561965e50fa0b0f6c3e18e13c2a30b4
+SHA1: 3d40bad64e6e0f78d3581fb05b6639dcfd6acc2f
+SHA256: 387014224edd20d7691a10ac0cb1a29ed069c39dbbfca2d8b2e72a466071b677
+Section: 软件增强
+Description: 闲鱼悬浮底栏与页面净化，切换走官方接口。
+ - 底栏：胶囊悬浮栏，液态玻璃药丸可拖动，滚动收起。
+ - 净化：首页只留首页栏目，去签到与会员横幅，我的页截断至交易。
+ - 外观：六滑杆调节高度、大小、玻璃与磨砂。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: 闲鱼净化-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.fleamarket.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.fleamarket.donk.json
+
+Package: com.custom.fleamarket.donk
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.fleamarket.donk
+Replaces: com.custom.fleamarket.donk
+Filename: ./debs/闲鱼净化-Rootless_2.0.deb
+Size: 107796
+MD5sum: 3af9519d253a421f127ff0b1e5fdc4c7
+SHA1: e2f72b9469ca4cfe629c7b4148464460ed7437f5
+SHA256: 16d407d34e5dfe1d6d18b94286343481e767b06d738a7ffe91f38a225a18ce11
+Section: 软件增强
+Description: 闲鱼悬浮底栏与页面净化，切换走官方接口。
+ - 底栏：胶囊悬浮栏，液态玻璃药丸可拖动，滚动收起。
+ - 净化：首页只留首页栏目，去签到与会员横幅，我的页截断至交易。
+ - 外观：六滑杆调节高度、大小、玻璃与磨砂。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 闲鱼净化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.fleamarket.donk.json
 
 Package: com.custom.ios.donk
 Version: 1.2
