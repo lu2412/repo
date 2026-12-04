@@ -8,23 +8,237 @@
       "class": "DepictionStackView",
       "tabname": "描述",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 插件介绍\n- 手势与事件自动化工具\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"}, {
-      "class": "DepictionScreenshotsView",
-      "itemCornerRadius": 15,
-      "itemSize": "{300,533}",
-      "screenshots": [{"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/Actra.png"}, {"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/Actra1.png"}]
-    },
-        {"class": "DepictionSeparatorView"},
-        {"class": "DepictionHeaderView", "title": "插件信息", "useBoldText": true, "useBottomMargin": true},
-        {"class": "DepictionMarkdownView", "markdown": "<table style=\"width:100%;border-collapse:collapse;color:#000;\"><tr><td style=\"width:50%;padding:8px;color:#000;\"><b>插件版本</b><br>1.4.1</td><td style=\"padding:8px;color:#000;\"><b>插件作者</b><br>mlgm</td></tr><tr><td style=\"padding:8px;color:#000;\"><b>支持系统</b><br>iOS 15 - iOS 16.5</td><td style=\"padding:8px;color:#000;\"><b>最后更新</b><br>2026年11月29日</td></tr><tr><td style=\"padding:8px;color:#000;\"><b>下载次数</b><br>统计服务接入后显示</td><td style=\"padding:8px;color:#000;\"><b>架构</b><br>iphoneos-arm64</td></tr></table>"},
-        {"class": "DepictionSeparatorView"},
-        {"class": "DepictionButtonView", "text": "捐赠给开发者", "action": "https://qr.alipay.com/fkx19423rvx2js7rku0hk9f", "openExternal": true}
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 插件介绍\n- 手势与事件自动化工具\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{300,533}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://lu2412.github.io/repo/icon/Actra.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://lu2412.github.io/repo/icon/Actra1.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "<table style=\"width:100%;border-collapse:collapse;color:#000;\"><tr><td style=\"width:50%;padding:8px;color:#000;\"><b>插件版本</b><br>1.4.1</td><td style=\"padding:8px;color:#000;\"><b>插件作者</b><br>mlgm</td></tr><tr><td style=\"padding:8px;color:#000;\"><b>支持系统</b><br>iOS 15 - iOS 16.5</td><td style=\"padding:8px;color:#000;\"><b>最后更新</b><br>2026年11月29日</td></tr><tr><td style=\"padding:8px;color:#000;\"><b>下载次数</b><br>统计服务接入后显示</td><td style=\"padding:8px;color:#000;\"><b>架构</b><br>iphoneos-arm64</td></tr></table>"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "捐赠给开发者",
+          "action": "https://qr.alipay.com/fkx19423rvx2js7rku0hk9f",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本详细说明",
+          "fontSize": 18,
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件版本",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "1.4.1",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件更新时间",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "-",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 28
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件大小",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "822 KB",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件系统兼容",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "15.4.1 ~ 16.5",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 28
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "下载次数",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "__DL_COUNT__",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "上个用户下载时间",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "__DL_TIME__",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 20
+        }
       ]
     },
     {
       "class": "DepictionStackView",
       "tabname": "更新日志",
-      "views": [{"class": "DepictionMarkdownView", "markdown": "### 版本 1.4.1\n- 初始发布"}]
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 版本 1.4.1\n- 初始发布"
+        }
+      ]
     }
   ]
 }

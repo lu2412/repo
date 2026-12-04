@@ -17,12 +17,22 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "### 插件介绍\n- 降级应用\n- 修改应用名称\n- 清除/重置应用数据\n- 重置应用权限\n- 快速跳转Filza应用路径\n- 新增可选新文件管理器Fila用来面板跳转\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
-        }, {
-      "class": "DepictionScreenshotsView",
-      "itemCornerRadius": 15,
-      "itemSize": "{300,533}",
-      "screenshots": [{"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/da.png"}, {"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/da1.png"}]
-    },
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{300,533}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://lu2412.github.io/repo/icon/da.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://lu2412.github.io/repo/icon/da1.png"
+            }
+          ]
+        },
         {
           "class": "DepictionHeaderView",
           "title": "详细信息",
@@ -48,6 +58,185 @@
           "class": "DepictionTableTextView",
           "title": "最后更新",
           "text": "2026年09月24日"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本详细说明",
+          "fontSize": 18,
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件版本",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "2.7.5",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件更新时间",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "-",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 28
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件大小",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "1.64 MB",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件系统兼容",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "15.4.1 ~ 16.5",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 28
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "下载次数",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "__DL_COUNT__",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "上个用户下载时间",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "__DL_TIME__",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 20
         }
       ]
     },
@@ -55,7 +244,10 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 2.7.5\n- 新增可选新文件管理器Fila用来面板跳转，默认Filza设置页自行切换\n- 新增可查看已屏蔽应用自动更新名单\n- 新增更多功能禁音应用通知"}
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 版本 2.7.5\n- 新增可选新文件管理器Fila用来面板跳转，默认Filza设置页自行切换\n- 新增可查看已屏蔽应用自动更新名单\n- 新增更多功能禁音应用通知"
+        }
       ]
     }
   ]

@@ -17,12 +17,26 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "### 插件介绍\n- 微信主题插件\n- 支持悬浮底栏,资料页头像居中\n- 私聊隐藏头像等支持全量DIY\n- 优先加载diy内容,此版本啥都能diУ\n- 路径:ThemeBox/diy/对应主题/素材\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
-        }, {
-      "class": "DepictionScreenshotsView",
-      "itemCornerRadius": 15,
-      "itemSize": "{300,533}",
-      "screenshots": [{"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/hezi.png"}, {"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/hezi1.png"}, {"accessibilityText": "Screenshot", "url": "https://lu2412.github.io/repo/icon/hezi2.png"}]
-    },
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 15,
+          "itemSize": "{300,533}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://lu2412.github.io/repo/icon/hezi.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://lu2412.github.io/repo/icon/hezi1.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://lu2412.github.io/repo/icon/hezi2.png"
+            }
+          ]
+        },
         {
           "class": "DepictionHeaderView",
           "title": "详细信息",
@@ -48,6 +62,185 @@
           "class": "DepictionTableTextView",
           "title": "最后更新",
           "text": "2026年09月29日"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本详细说明",
+          "fontSize": 18,
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件版本",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "3.0.7",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件更新时间",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "-",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 28
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件大小",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "9.25 MB",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "插件系统兼容",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "15.4.1 ~ 16.5",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 28
+        },
+        {
+          "class": "DepictionStackView",
+          "orientation": "landscape",
+          "views": [
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "下载次数",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "__DL_COUNT__",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "views": [
+                {
+                  "class": "DepictionLabelView",
+                  "text": "上个用户下载时间",
+                  "textColor": "#8E8E93",
+                  "fontSize": 15,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{8,0,4,0}"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "__DL_TIME__",
+                  "fontWeight": "bold",
+                  "fontSize": 14,
+                  "usePadding": false,
+                  "useMargins": true,
+                  "margins": "{0,0,8,0}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 20
         }
       ]
     },
@@ -55,7 +248,17 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {"class": "DepictionMarkdownView", "markdown": "### 版本 3.0.7\n- 修复8.0.79J顶栏素材不加载问题\n- 适配18系列设备\n- 顶栏素材加载支持设置聊天页面"}, {"class": "DepictionSeparatorView"}, {"class": "DepictionMarkdownView", "markdown": "### 版本 3.0.6\n- 修复部分设备不加载输入框素材问题\n- 修复合并消息后搜索聊天记录定位不准\n- 下载中心及跟换主题增加作者分类\n- 小组件功能可增加快速设置和折叠按钮"}
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 版本 3.0.7\n- 修复8.0.79J顶栏素材不加载问题\n- 适配18系列设备\n- 顶栏素材加载支持设置聊天页面"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 版本 3.0.6\n- 修复部分设备不加载输入框素材问题\n- 修复合并消息后搜索聊天记录定位不准\n- 下载中心及跟换主题增加作者分类\n- 小组件功能可增加快速设置和折叠按钮"
+        }
       ]
     }
   ]
