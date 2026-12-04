@@ -2778,6 +2778,52 @@ Author: donk
 Name: WX读书优化-RootHide
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.weread.donk.json
 
+Package: com.custom.weread.donk
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.weread.donk
+Replaces: com.custom.weread.donk
+Filename: ./debs/WX读书优化-Rootless_1.2.deb
+Size: 98976
+MD5sum: 97d6e3d04aaa29cd0d3d64bec13c6924
+SHA1: 023136d170ac36735c2aa7d63fc00297d8230184
+SHA256: 0cef1206abf7f2a172a43977952d7479dc3310f20192cfe96901a7bbf45357ae
+Section: 软件增强
+Description: 微信读书悬浮底栏，液态玻璃胶囊配搜索圆钮。
+ - 底栏：四槽排序显隐、角标同步、滚动收起。
+ - 直达阅读：记住上次书，冷启动直进阅读器，失败回退书架。
+ - 外观：高度、整体与图标大小、玻璃浓度、磨砂白五滑杆。
+ - 增强：默认进入页、震动等级、显示或隐藏原底栏。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: WX读书优化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.weread.donk.json
+
+Package: com.custom.weread.donk
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.weread.donk
+Replaces: com.custom.weread.donk
+Filename: ./debs/WX读书优化-RootHide_1.2.deb
+Size: 98888
+MD5sum: c6f76e9eb0c3762701b8c7f4972ddda2
+SHA1: 372e0803a939fbeb573463e282f75e95ae778234
+SHA256: d803a0418b12529c476f55643516007fddc79bdb2dda83b2e8635df8e38a8976
+Section: 软件增强
+Description: 微信读书悬浮底栏，液态玻璃胶囊配搜索圆钮。
+ - 底栏：四槽排序显隐、角标同步、滚动收起。
+ - 直达阅读：记住上次书，冷启动直进阅读器，失败回退书架。
+ - 外观：高度、整体与图标大小、玻璃浓度、磨砂白五滑杆。
+ - 增强：默认进入页、震动等级、显示或隐藏原底栏。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: WX读书优化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.weread.donk.json
+
 Package: com.custom.wpsoffice
 Version: 1.0
 Architecture: iphoneos-arm64
