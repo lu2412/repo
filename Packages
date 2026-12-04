@@ -2459,16 +2459,16 @@ Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.sileostore.donk
-Version: 1.2
+Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.sileostore.donk
 Replaces: com.custom.sileostore.donk
 Filename: ./debs/Sileo悬浮底栏-RootHide.deb
-Size: 88960
-MD5sum: dcff11e3508359fcb1a29d1dacf5c470
-SHA1: 701da6ea025382de56234e02ff56cd241676cf54
-SHA256: 82ef5bde194946112be035120dece03b1042d99ba94bd6d0620457e22abb86d4
+Size: 106616
+MD5sum: 0b130c2dd8e18fe676303eabb8499cc1
+SHA1: cd5982879e41ca98920e89b05295b8ff6a47d838
+SHA256: 372cb22e8f1b1c9a4c84b249f664127f4f65ff292f11d644474fe5d755be6033
 Section: 越狱增强
 Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。
  - 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘
@@ -2483,16 +2483,16 @@ Name: Sileo悬浮底栏-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.sileostore.donk.json
 
 Package: com.custom.sileostore.donk
-Version: 1.2
+Version: 2.0
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.sileostore.donk
 Replaces: com.custom.sileostore.donk
 Filename: ./debs/Sileo悬浮底栏-Rootless.deb
-Size: 88984
-MD5sum: d630ec2ecad082678e99c36c3dde8514
-SHA1: 44eb4c861bb69a20a422abf2e87afe6c19bbc8b3
-SHA256: 0e57d4ebdd3368fb811f7c404c6b40f244fa80ed34bf4302335d106acfedd8b5
+Size: 106620
+MD5sum: 93f83c5183ba0db7169bcf0a353befd7
+SHA1: a582b8bef48848236304fe7cb99011a2cfabaf18
+SHA256: d7053e3890b96ac6f10b5ead179d123dd217e299775dee4b03684d618b3da959
 Section: 越狱增强
 Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。
  - 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘
@@ -2731,6 +2731,52 @@ Name: 微博精简底栏-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.weibo.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.weread.donk
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.weread.donk
+Replaces: com.custom.weread.donk
+Filename: ./debs/WX读书优化-Rootless_1.0.deb
+Size: 98416
+MD5sum: 73e0c9a7a7f5a78acc865254235fcc1d
+SHA1: c7776787d1d55118d8b2da6f93d6f728083815f7
+SHA256: 5d154b7b69701daa8ffe8a28cfdc15806fb60be4a90eac3daa2657b5bbaf5ca8
+Section: 软件增强
+Description: 微信读书悬浮底栏，液态玻璃胶囊配搜索圆钮。
+ - 底栏：四槽排序显隐、角标同步、滚动收起。
+ - 直达阅读：记住上次书，冷启动直进阅读器，失败回退书架。
+ - 外观：高度、整体与图标大小、玻璃浓度、磨砂白五滑杆。
+ - 增强：默认进入页、震动等级、显示或隐藏原底栏。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: WX读书优化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.weread.donk.json
+
+Package: com.custom.weread.donk
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.weread.donk
+Replaces: com.custom.weread.donk
+Filename: ./debs/WX读书优化-RootHide_1.0.deb
+Size: 98536
+MD5sum: b9c2434a75cb24f8aff50dd5b4cba4ff
+SHA1: 277b2f966a6fba871fcfcacc2b58c7eed44b1cae
+SHA256: e7aba9534c3bdf2ad0b11b732e1150520165feb034ef06fcb2456aff20abac52
+Section: 软件增强
+Description: 微信读书悬浮底栏，液态玻璃胶囊配搜索圆钮。
+ - 底栏：四槽排序显隐、角标同步、滚动收起。
+ - 直达阅读：记住上次书，冷启动直进阅读器，失败回退书架。
+ - 外观：高度、整体与图标大小、玻璃浓度、磨砂白五滑杆。
+ - 增强：默认进入页、震动等级、显示或隐藏原底栏。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: WX读书优化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.weread.donk.json
 
 Package: com.custom.wpsoffice
 Version: 1.0
