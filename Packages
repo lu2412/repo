@@ -6019,6 +6019,48 @@ Author: wkk
 Name: 键盘小猫-Rootless
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.wkk.keyboardcatx.json
 
+Package: com.wkk.keyboardcatx
+Version: 1.0-4
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.wkk.keyboardcatx
+Replaces: com.wkk.keyboardcatx
+Filename: ./debs/键盘小猫-Rootless_1.0-4.deb
+Size: 180280
+MD5sum: ffd21dae9906500b37104c2cad8e2384
+SHA1: 9fbb60817e343674c68d3ce79fec67bffd56fcd2
+SHA256: 6e606720c62e2a259a64c9ffc44d5987a091cd8e22c52acf5b8db77732925e9a
+Section: 键盘插件
+Description: 为键盘点击增加小猫特效
+ - 有设置项，可自行选择特效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: wkk
+Name: 键盘小猫-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.wkk.keyboardcatx.json
+
+Package: com.wkk.keyboardcatx
+Version: 1.0-4
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.wkk.keyboardcatx
+Replaces: com.wkk.keyboardcatx
+Filename: ./debs/键盘小猫-RootHide_1.0-4.deb
+Size: 177988
+MD5sum: 2eaaa2e27bb0e40244ceb918b679c818
+SHA1: 0347162ab3f8967c0f3119c037d803ebe7a715a9
+SHA256: a1179a3114caae08f98393b23c7310c3133e35a768f0fa289533d57f227703eb
+Section: 键盘插件
+Description: 为键盘点击增加小猫特效
+ - 有设置项，可自行选择特效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: wkk
+Name: 键盘小猫-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.wkk.keyboardcatx.json
+
 Package: com.wkk.keyboardx
 Version: 1.1-6
 Architecture: iphoneos-arm64
