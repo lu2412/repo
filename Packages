@@ -1610,97 +1610,49 @@ PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.dingtalk.donk
 Version: 2.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.dingtalk.donk
 Replaces: com.custom.dingtalk.donk
 Filename: ./debs/no_download/protected.deb
-Size: 125920
-MD5sum: d167b7cf0e5d2c9c6ce3b7290fbd7108
-SHA1: da134a17a8886e929443ca0701c4be6b90cbc386
-SHA256: 32a67ff783a4fd92b4982c76401699efec67b1153fc078046593f9538ae7d2e8
+Size: 137700
+MD5sum: 02453f8aff076d7d34dd01e21533002d
+SHA1: 8ee728f1d35715a15a12bbe09ba2ba406740cd24
+SHA256: 00c7b6ec57d2f95a23501a963fce5be5c6c9c1d7bebff5d17ef6b7fd0493133f
 Section: 软件增强
-Description: 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群头像快捷入口。
- - 悬浮底栏：磨砂胶囊，可排序、设默认页，角标同步
- - 卡片界面：消息、聊天、工作台统一圆角卡片
- - 头像入口：点头像进群文件，长按搜聊天记录
- - 防撤回：撤回留提示并存档，重启不丢
- - 个性设置：震动、隐藏底栏、恢复上次页面
- - 插件无设置项安装即可生效
+Description: 钉钉悬浮液态底栏，风格1/风格2可切换。
+ - 底栏：透镜拖动、滚动收起、搜索圆钮。
+ - 顶栏：液态玻璃，26+官方、26以下仿玻璃。
+ - 增强：防撤回提示、头像进群文件、卡片化。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 钉钉默认消息列-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.dingtalk.donk.json
+Name: 钉钉优化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.dingtalk.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
 Package: com.custom.dingtalk.donk
 Version: 2.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.dingtalk.donk
 Replaces: com.custom.dingtalk.donk
 Filename: ./debs/no_download/protected.deb
-Size: 126060
-MD5sum: 58de0bba39bc0023eeb5511757da0724
-SHA1: 22d5a370b9a9f4096cfdd6e745a521a0c8e4d1a3
-SHA256: 931e4b0548978c25b06276c1bab831064a88aeca8f7448dbef83e0a27f13743a
+Size: 137300
+MD5sum: 01bca0a682bf005a0c99344476e9e348
+SHA1: 57f6113be70a93aa3698a0ba54a93f6327247e7b
+SHA256: f52e7946f238f517e507e8d87cb3b44bcdffd6995dae4bfc9a043917c7d79d64
 Section: 软件增强
-Description: 钉钉美化增强：悬浮底栏、卡片界面、防撤回、群头像快捷入口。
- - 悬浮底栏：磨砂胶囊，可排序、设默认页，角标同步
- - 卡片界面：消息、聊天、工作台统一圆角卡片
- - 头像入口：点头像进群文件，长按搜聊天记录
- - 防撤回：撤回留提示并存档，重启不丢
- - 个性设置：震动、隐藏底栏、恢复上次页面
- - 插件无设置项安装即可生效
+Description: 钉钉悬浮液态底栏，风格1/风格2可切换。
+ - 底栏：透镜拖动、滚动收起、搜索圆钮。
+ - 顶栏：液态玻璃，26+官方、26以下仿玻璃。
+ - 增强：防撤回提示、头像进群文件、卡片化。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 钉钉默认消息列-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.dingtalk.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.discover.donk
-Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.discover.donk
-Replaces: com.custom.discover.donk
-Filename: ./debs/no_download/protected.deb
-Size: 55412
-MD5sum: 6b01540dcbb257e3b27b23332294a15f
-SHA1: ae8e2eb9770a40ad54f1c186f52238fa6545890b
-SHA256: 55b6d6c1fdca9936858e87a7fa9e2faab0e209528acb8072d7cf7df69d74fc9c
-Section: 软件精简
-Description: 核心功能：底栏毛玻璃全悬浮、全Tab真全屏穿透、智能过滤广告与直播、角标完美同步。
- - 便捷交互：支持震动反馈、Q弹果冻动画、自由隐藏显示项。
- - 无缝唤醒：无独立App页面，安装即生效；支持双指长按底栏或长按左上角菜单唤出设置面板。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 小红薯精简-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.discover.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.discover.donk
-Version: 1.2
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.discover.donk
-Replaces: com.custom.discover.donk
-Filename: ./debs/no_download/protected.deb
-Size: 55512
-MD5sum: 5f021c2b07d368659e671dfcf43059b4
-SHA1: 6ece9af86df4caea7a5976793b501bf67a794fe7
-SHA256: d7aa37b66b90ae978aa540f46a0364c69c18b05c16807570593f6cc193d92fee
-Section: 软件精简
-Description: 核心功能：底栏毛玻璃全悬浮、全Tab真全屏穿透、智能过滤广告与直播、角标完美同步。
- - 便捷交互：支持震动反馈、Q弹果冻动画、自由隐藏显示项。
- - 无缝唤醒：无独立App页面，安装即生效；支持双指长按底栏或长按左上角菜单唤出设置面板。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 小红薯精简-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.discover.donk.json
+Name: 钉钉优化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.dingtalk.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
@@ -1710,25 +1662,22 @@ Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.discover.donk
 Replaces: com.custom.discover.donk
-Filename: ./debs/no_download/protected.deb
-Size: 129972
-MD5sum: 6949ffd7502722d2d764af433b33d3d4
-SHA1: 24057a2935a046fcddf377495a05f6c90148e933
-SHA256: 7ca22f9fb77d483d9299bfcf0f814fb2e63f0e92f3129bf2e4684d0ce8c0efcd
-Section: 软件精简
-Description:
- - 悬浮底栏：液态胶囊＋拖动药丸＋滚动收起
- - 手风琴面板：四分类原位展开，六滑杆调外观
- - 无水印保存：笔记评论图片视频去水印保存
- - 频道顶栏：频道改名排序＋顶部玻璃
- - 纯净模式：过滤首页广告与直播
- - 面板呼出：双指长按底栏，或长按左上角菜单
+Filename: ./debs/小红薯净化-RootHide_2.0.deb
+Size: 139920
+MD5sum: b4bea3ca225a48587c82298b7bc44e54
+SHA1: ae919d5f91d0efb8b789de0418ab0825f6701e05
+SHA256: c301b550c58210f929f98aa0225df19263597ee320a22fcd2dbe2b78c6bf0d09
+Section: 软件增强
+Description: 小红书悬浮液态底栏，搜索在左、胶囊居中靠拢。
+ - 底栏：拖动排序、滚动收起、透镜拖动放大。
+ - 顶栏：液态玻璃，消息页搜索加号同效。
+ - 外观：模糊与不透明度实时调节全部液态。
+ - 增强：纯净模式、无水印保存、禁用点点。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 小红薯精简-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.discover.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
+Name: 小红薯净化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.discover.donk.json
 
 Package: com.custom.discover.donk
 Version: 2.0
@@ -1736,25 +1685,22 @@ Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.discover.donk
 Replaces: com.custom.discover.donk
-Filename: ./debs/no_download/protected.deb
-Size: 129908
-MD5sum: ad3c684d1f9347b0d8c807f377582b54
-SHA1: 8a0ab3aef22bfa30b5b28b8c828add4698ae9b8c
-SHA256: 063b1191fdfbb75e330107028261c2d3562de05b5f41d259db31306e8605fadd
-Section: 软件精简
-Description:
- - 悬浮底栏：液态胶囊＋拖动药丸＋滚动收起
- - 手风琴面板：四分类原位展开，六滑杆调外观
- - 无水印保存：笔记评论图片视频去水印保存
- - 频道顶栏：频道改名排序＋顶部玻璃
- - 纯净模式：过滤首页广告与直播
- - 面板呼出：双指长按底栏，或长按左上角菜单
+Filename: ./debs/小红薯净化-Rootless_2.0.deb
+Size: 139556
+MD5sum: 29935a61eb51066a63664ad91b955356
+SHA1: e312eb655c1f99c923d6341ade8231d2a478dcb5
+SHA256: 4b6eb5be82805a79ee9e501d116f0e2774847090ead315af34f75920fdaf1ca7
+Section: 软件增强
+Description: 小红书悬浮液态底栏，搜索在左、胶囊居中靠拢。
+ - 底栏：拖动排序、滚动收起、透镜拖动放大。
+ - 顶栏：液态玻璃，消息页搜索加号同效。
+ - 外观：模糊与不透明度实时调节全部液态。
+ - 增强：纯净模式、无水印保存、禁用点点。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 小红薯精简-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.discover.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
+Name: 小红薯净化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.discover.donk.json
 
 Package: com.custom.fleamarket.donk
 Version: 2.0
@@ -6019,6 +5965,60 @@ Author: wkk
 Name: 禁止卸载-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.wkk.iconx.json
 
+Package: com.wkk.keyboardcatx
+Version: 1.0-1
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 468
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.wkk.keyboardcatx
+Replaces: com.wkk.keyboardcatx
+Filename: ./debs/键盘小猫-RootHide_1.0-1.deb
+Size: 51340
+MD5sum: 5b810eab3e5d815ff9d67a180bb3e225
+SHA1: a3cd03c70435daf9edda87e5f0073888aed07977
+SHA256: f7f56bfa9e72d9a21d225338eafbfe6f4c6bef61ed71856afc0d9397722b0fc5
+Section: 键盘插件
+Description: 为键盘增加打字特效
+ - 经典伸爪
+ - 小猫跳键
+ - 键帽探头
+ - 猫拳盖�
+ - 双爪合拍
+ - 尾巴扫键
+ - 猫耳弹泡等特效，插件有设置项自行设置选择特效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: wkk
+Name: 键盘小猫-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.wkk.keyboardcatx.json
+
+Package: com.wkk.keyboardcatx
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 468
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.wkk.keyboardcatx
+Replaces: com.wkk.keyboardcatx
+Filename: ./debs/键盘小猫-Rootless_1.0-1.deb
+Size: 52212
+MD5sum: 3860e2d6041a9f6d67aec314c8c85bd8
+SHA1: 5e4952b218a899c94385d4d9125ee249d67e45bb
+SHA256: a04a2c1aeff51544c9786554b87f49c468dcbdba26679919d6d9d4c54693965b
+Section: 键盘插件
+Description: 为键盘增加打字特效
+ - 经典伸爪
+ - 小猫跳键
+ - 键帽探头
+ - 猫拳盖�
+ - 双爪合拍
+ - 尾巴扫键
+ - 猫耳弹泡等特效，插件有设置项自行设置选择特效
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: wkk
+Name: 键盘小猫-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.wkk.keyboardcatx.json
+
 Package: com.wkk.keyboardx
 Version: 1.1-6
 Architecture: iphoneos-arm64
@@ -7300,52 +7300,6 @@ Description: M哥在原Sileo基础上增强一些功能
 Author: wwg151 <wwg151@users.noreply.github.com>
 Name: Sileo增强-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/org.coolstar.sileo.json
-
-Package: xhs.x
-Version: 2.1.3
-Architecture: iphoneos-arm64e
-Maintainer: 𝙓
-Installed-Size: 9980
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.xx.xhshook, xhs.x
-Replaces: com.xx.xhshook, xhs.x
-Filename: ./debs/小红书图层-RootHide.deb
-Size: 3922616
-MD5sum: b72054c8c7d52c27551bf157f0dd8781
-SHA1: 850573773561993849f53d64dcf4869ccc69563e
-SHA256: 36256e569f2280940f0f30dff3e31e1bfa5505a478154715a5871ae3d9db5afc
-Section: 软件增强
-Description: 默认移除一些广告
- - 无水印保存图片、视频、live图、评论区图片,长按复制文案
- - 放大图片双指长按可保存高分辨率图片
- - APP设置界面右上角打开插件界面或双指长按设置界面
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 𝙓
-Name: 小红书图层-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/xhs.x.json
-
-Package: xhs.x
-Version: 2.1.3
-Architecture: iphoneos-arm64
-Maintainer: 𝙓
-Installed-Size: 9980
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.xx.xhshook, xhs.x
-Replaces: com.xx.xhshook, xhs.x
-Filename: ./debs/小红书图层-Rootless.deb
-Size: 3923444
-MD5sum: 8fe4be9196ef1a1437bb0610b0420f5a
-SHA1: fa8f832fee7859f69b01c246510f6727d3bb5e06
-SHA256: 156678eecaa8c0559a94deb5ccf0c81598cfea7a860932d7454fcc6b51eec0a4
-Section: 软件增强
-Description: 默认移除一些广告
- - 无水印保存图片、视频、live图、评论区图片,长按复制文案
- - 放大图片双指长按可保存高分辨率图片
- - APP设置界面右上角打开插件界面或双指长按设置界面
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: 𝙓
-Name: 小红书图层-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/xhs.x.json
 
 Package: ym.atria
 Version: 1.4.1-11
