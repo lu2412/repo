@@ -2302,6 +2302,50 @@ Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
 
+Package: com.custom.tieba.donk
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.tieba.donk
+Replaces: com.custom.tieba.donk
+Filename: ./debs/贴吧净化-Rootless_2.0.deb
+Size: 109924
+MD5sum: 2a478259906c9434d09f7450e268e028
+SHA1: cb8fbe19bf26dd2bbb6f5afcec7514fc70793038
+SHA256: 588a30c0baba2034fb7d40578f2f471e6d3fcf2e52e7b2da382c280fbe326603
+Section: 软件精简
+Description: 贴吧悬浮底栏净化插件，液态玻璃胶囊、搜索圆钮、拖动排序、滚动收起。
+ - 底栏与外观：四槽显隐、原底栏显隐、六至七条外观滑杆顶底联动。
+ - 交互反馈：震动、触发面板震动、拖动震动与等级。
+ - 增强设置：去广告、去直播、H5净化、帖子排序逐项开关。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 贴吧净化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.tieba.donk.json
+
+Package: com.custom.tieba.donk
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.tieba.donk
+Replaces: com.custom.tieba.donk
+Filename: ./debs/贴吧净化-RootHide_2.0.deb
+Size: 109736
+MD5sum: bc45b2605af8f5baf57978fddc87bd80
+SHA1: d406a44896ee7f907bf08e28bb29c347f255228d
+SHA256: 7e165b3a9f1fe339fe42ed35b78c4cdfe183605f831af9dba5c8bb4974644aad
+Section: 软件精简
+Description: 贴吧悬浮底栏净化插件，液态玻璃胶囊、搜索圆钮、拖动排序、滚动收起。
+ - 底栏与外观：四槽显隐、原底栏显隐、六至七条外观滑杆顶底联动。
+ - 交互反馈：震动、触发面板震动、拖动震动与等级。
+ - 增强设置：去广告、去直播、H5净化、帖子排序逐项开关。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 贴吧净化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.tieba.donk.json
+
 Package: com.custom.tim
 Version: 1.1
 Architecture: iphoneos-arm64
