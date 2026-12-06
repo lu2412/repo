@@ -1596,6 +1596,50 @@ Author: donk
 Name: Filza增强-RootHide
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.filza.donk.json
 
+Package: com.custom.filza.donk
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.filza.donk
+Replaces: com.custom.filza.donk
+Filename: ./debs/Filza增强-RootHide_1.1.deb
+Size: 42276
+MD5sum: 9d112a9a0de537ddd3155d81997965c7
+SHA1: ce2c3feed23161991328fd7b570569b6827ba1ee
+SHA256: 45bdab1739c43bff9ad2cd7a710050ab667c5119e3011f2664c4d4a960622eff
+Section: 越狱增强
+Description: Filza 滑动多选与快捷入口，官方功能优先。
+ - 滑动多选：编辑态滑动选择圈连续多选。
+ - 选择按钮：切换框内图标，走官方选择与编辑栏。
+ - 粘贴按钮：走官方粘贴入口粘到当前目录。
+ - 搜索避让：搜索时自动隐藏按钮防遮挡。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: Filza增强-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.filza.donk.json
+
+Package: com.custom.filza.donk
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.filza.donk
+Replaces: com.custom.filza.donk
+Filename: ./debs/Filza增强-Rootless_1.1.deb
+Size: 42300
+MD5sum: ea5e040d6b3530ae94a4a7ba4cce3037
+SHA1: 0cf0c5ca06d057d39659f7a2f08b8e69488680a8
+SHA256: 1c2266e484ec22823e279760215a2b276036fb3948d6a694d9084d406d7101b8
+Section: 越狱增强
+Description: Filza 滑动多选与快捷入口，官方功能优先。
+ - 滑动多选：编辑态滑动选择圈连续多选。
+ - 选择按钮：切换框内图标，走官方选择与编辑栏。
+ - 粘贴按钮：走官方粘贴入口粘到当前目录。
+ - 搜索避让：搜索时自动隐藏按钮防遮挡。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: Filza增强-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.filza.donk.json
+
 Package: com.custom.fleamarket.donk
 Version: 2.0
 Architecture: iphoneos-arm64e
