@@ -1552,6 +1552,50 @@ Author: donk
 Name: 小红薯净化-Rootless
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.discover.donk.json
 
+Package: com.custom.filza.donk
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.filza.donk
+Replaces: com.custom.filza.donk
+Filename: ./debs/Filza增强-Rootless_1.0.deb
+Size: 42292
+MD5sum: 0cd8c83a63f4ce52ca4e4371e21ab318
+SHA1: 014cd0e7518ca173b0df2988c4d4888ef4d9e2c0
+SHA256: 0d8346ec4d568b35474ab1930378b82dcd7dcb704a37c2ee01e9dd06728fc929
+Section: 越狱增强
+Description: Filza 滑动多选与快捷入口，官方功能优先。
+ - 滑动多选：编辑态滑动选择圈连续多选。
+ - 选择按钮：切换框内图标，走官方选择与编辑栏。
+ - 粘贴按钮：走官方粘贴入口粘到当前目录。
+ - 搜索避让：搜索时自动隐藏按钮防遮挡。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: Filza增强-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.filza.donk.json
+
+Package: com.custom.filza.donk
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.filza.donk
+Replaces: com.custom.filza.donk
+Filename: ./debs/Filza增强-RootHide_1.0.deb
+Size: 42340
+MD5sum: e3e64635ec2ae4c6972180ec034aba95
+SHA1: de9d3e1c5e8a3c2051281b0648c0463a72d4ec80
+SHA256: 9aa9deb796fe29e40e3e2ac281186d44049293d531631453be78386bf961beba
+Section: 越狱增强
+Description: Filza 滑动多选与快捷入口，官方功能优先。
+ - 滑动多选：编辑态滑动选择圈连续多选。
+ - 选择按钮：切换框内图标，走官方选择与编辑栏。
+ - 粘贴按钮：走官方粘贴入口粘到当前目录。
+ - 搜索避让：搜索时自动隐藏按钮防遮挡。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: Filza增强-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.filza.donk.json
+
 Package: com.custom.fleamarket.donk
 Version: 2.0
 Architecture: iphoneos-arm64e
@@ -2069,6 +2113,50 @@ Name: 拼多多净化-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.pinduoduo.donk.json
 Tag: cydia::commercial
 PaymentProvider: https://127.0.0.1/null
+
+Package: com.custom.pro.donk
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.pro.donk
+Replaces: com.custom.pro.donk
+Filename: ./debs/彩云天气优化-RootHide.deb
+Size: 86896
+MD5sum: 6e171b2e5e2e18b11b21e504a1cb0b10
+SHA1: f71b0dcd3329a4363c0a534b29a17d762bfe69c8
+SHA256: a4061f4a43f8be49b8bcd1b32b92a1cec1ae3906f626178896399f14ab13e196
+Section: 软件增强
+Description: 彩云天气界面重构，普通版与 Pro 通用，简洁清爽。
+ - 新首页：定位胶囊、今日天气、三日预报卡片化展示
+ - 地址手势：单击切换展示信息，长按切换地区
+ - 天气提醒：保留最近降雨与明天降温提示
+ - 净化：移除原底栏、推广及顶栏多余按钮
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 彩云天气优化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.pro.donk.json
+
+Package: com.custom.pro.donk
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.pro.donk
+Replaces: com.custom.pro.donk
+Filename: ./debs/彩云天气优化-Rootless.deb
+Size: 86980
+MD5sum: 2ea17b1a84d9ab8f4883cf67d503dd8a
+SHA1: e9b604261fc727f9ca899895e383cb0ac6ed33c5
+SHA256: 975fc04a35ce82cdd1f93b75358736df3d079ff00f4230c1cc4d966edf1ec976
+Section: 软件增强
+Description: 彩云天气界面重构，普通版与 Pro 通用，简洁清爽。
+ - 新首页：定位胶囊、今日天气、三日预报卡片化展示
+ - 地址手势：单击切换展示信息，长按切换地区
+ - 天气提醒：保留最近降雨与明天降温提示
+ - 净化：移除原底栏、推广及顶栏多余按钮
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 彩云天气优化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.pro.donk.json
 
 Package: com.custom.qdreaderappstore
 Version: 1.0
