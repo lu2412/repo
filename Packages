@@ -1553,50 +1553,6 @@ Name: 小红薯净化-Rootless
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.discover.donk.json
 
 Package: com.custom.filza.donk
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.filza.donk
-Replaces: com.custom.filza.donk
-Filename: ./debs/Filza增强-Rootless_1.0.deb
-Size: 42292
-MD5sum: 0cd8c83a63f4ce52ca4e4371e21ab318
-SHA1: 014cd0e7518ca173b0df2988c4d4888ef4d9e2c0
-SHA256: 0d8346ec4d568b35474ab1930378b82dcd7dcb704a37c2ee01e9dd06728fc929
-Section: 越狱增强
-Description: Filza 滑动多选与快捷入口，官方功能优先。
- - 滑动多选：编辑态滑动选择圈连续多选。
- - 选择按钮：切换框内图标，走官方选择与编辑栏。
- - 粘贴按钮：走官方粘贴入口粘到当前目录。
- - 搜索避让：搜索时自动隐藏按钮防遮挡。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: Filza增强-Rootless
-Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.filza.donk.json
-
-Package: com.custom.filza.donk
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.filza.donk
-Replaces: com.custom.filza.donk
-Filename: ./debs/Filza增强-RootHide_1.0.deb
-Size: 42340
-MD5sum: e3e64635ec2ae4c6972180ec034aba95
-SHA1: de9d3e1c5e8a3c2051281b0648c0463a72d4ec80
-SHA256: 9aa9deb796fe29e40e3e2ac281186d44049293d531631453be78386bf961beba
-Section: 越狱增强
-Description: Filza 滑动多选与快捷入口，官方功能优先。
- - 滑动多选：编辑态滑动选择圈连续多选。
- - 选择按钮：切换框内图标，走官方选择与编辑栏。
- - 粘贴按钮：走官方粘贴入口粘到当前目录。
- - 搜索避让：搜索时自动隐藏按钮防遮挡。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: Filza增强-RootHide
-Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.filza.donk.json
-
-Package: com.custom.filza.donk
 Version: 1.1
 Architecture: iphoneos-arm64e
 Maintainer: donk
@@ -2713,10 +2669,10 @@ Maintainer: donk
 Conflicts: com.custom.wpsoffice.donk
 Replaces: com.custom.wpsoffice.donk
 Filename: ./debs/WPS精简-Rootless_2.0.deb
-Size: 36452
-MD5sum: 867997ee81bee4302e4daa469f26516c
-SHA1: 867e38756cd2f19a5ac1fc268841c0902d3a4e62
-SHA256: 67683c3e2661ab568558a52ae664168019b89da7c88cce32e36c107f85a85932
+Size: 43532
+MD5sum: 737054b5857e6e68a93bab35a0edf903
+SHA1: e8a5d735a41f374ce5190bc430463ec9d8c2c12a
+SHA256: 2ab5b321d1764d1be6db0bcafebcabef7e5550d4c33b34aa18227ef9fadf80d4
 Section: 软件增强
 Description: WPS 首页净化与卡片化插件，界面更清爽。
  - AI按钮：隐藏更新后新增的圆形AI入口
@@ -2735,10 +2691,10 @@ Maintainer: donk
 Conflicts: com.custom.wpsoffice.donk
 Replaces: com.custom.wpsoffice.donk
 Filename: ./debs/WPS精简-RootHide_2.0.deb
-Size: 36516
-MD5sum: 4b41f0a29aee8fb622fec0226ca696fa
-SHA1: 026d715a20e339d12ceee4fe1fae495b15127c8a
-SHA256: d39bb94080d4556220afcc3cea88d5882c184513bcd34933dd1ca3db824453b9
+Size: 43552
+MD5sum: 26313ecb7b0512581ba4acc5f4dae2c3
+SHA1: 7802fced1231645cc33ddf52b5a9a9220826c07a
+SHA256: d68968f86ac20fbd3039134867f3534db2d246a6cab8a1ad2bdc73775dd6080b
 Section: 软件增强
 Description: WPS 首页净化与卡片化插件，界面更清爽。
  - AI按钮：隐藏更新后新增的圆形AI入口
