@@ -2616,52 +2616,6 @@ Author: donk
 Name: WX读书优化-RootHide
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.weread.donk.json
 
-Package: com.custom.wpsoffice
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.wpsoffice
-Replaces: com.custom.wpsoffice
-Filename: ./debs/no_download/protected.deb
-Size: 16380
-MD5sum: aa800828dcfe270d0e7fe0402ed4d657
-SHA1: fad7b3cc4e54414fc0dd0ae525618a71f5b85838
-SHA256: bcff37dbf13cbbf9da7c61388a1ada441d100522c07519aa0e0c32351d3dcc94
-Section: 软件精简
-Description: WPS移动端“查找替换”全局增强助手
- - 首页一键直达：首页底部悬浮搜索栏智能联动最近文档，一秒直达文档内查找替换，告别繁琐翻找。
- - 界面清爽去繁：自动隐藏首页冗余功能区，消除顶部空白，让文件列表视野加倍开阔。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: WPS精简-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.wpsoffice.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.wpsoffice
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.wpsoffice
-Replaces: com.custom.wpsoffice
-Filename: ./debs/no_download/protected.deb
-Size: 16392
-MD5sum: 5111cc8bf908159f6ba839a4c0d499f2
-SHA1: f0acf90d2ad4a256dc3b65e6788e6f4e7fa9f731
-SHA256: 62cd534d0e940ad706a0315ce98b29523058f9bccde4769eaf15892a693bc07b
-Section: 软件精简
-Description: WPS移动端“查找替换”全局增强助手
- - 首页一键直达：首页底部悬浮搜索栏智能联动最近文档，一秒直达文档内查找替换，告别繁琐翻找。
- - 界面清爽去繁：自动隐藏首页冗余功能区，消除顶部空白，让文件列表视野加倍开阔。
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: WPS精简-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.wpsoffice.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
 Package: com.custom.wpsoffice.donk
 Version: 2.0
 Architecture: iphoneos-arm64
