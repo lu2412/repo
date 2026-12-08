@@ -2158,99 +2158,47 @@ Author: donk
 Name: 彩云天气优化-Rootless
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.pro.donk.json
 
-Package: com.custom.qdreaderappstore
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.qdreaderappstore
-Replaces: com.custom.qdreaderappstore
-Filename: ./debs/no_download/protected.deb
-Size: 5360
-MD5sum: 6282adf92fabe42e4b1fe8e2794b290f
-SHA1: 63b74af07fb759a1052e05190771558c17ac7260
-SHA256: f18f6877a2a540895ba37c1f275cc07aeaf664c69386ea037ec3c4fe1ef08f86
-Section: 软件精简
-Description: 去除底部“分享”和“发现”以及“种出好运”浮窗
- - 仅保留底部“书架”-“我”
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 起点精简底栏-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.qdreaderappstore.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
-Package: com.custom.qdreaderappstore
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.qdreaderappstore
-Replaces: com.custom.qdreaderappstore
-Filename: ./debs/no_download/protected.deb
-Size: 5348
-MD5sum: e1a283a3f91a823af861307cfde026ef
-SHA1: 0cc9ebac562b7177bdf7bbfd9705781c5eb0e54b
-SHA256: 1e4f920e0d1c2ccad53c44d06db9e56a113ee2af3e94be5cf27f45b9e669fe42
-Section: 软件精简
-Description: 去除底部“分享”和“发现”以及“种出好运”浮窗
- - 仅保留底部“书架”-“我”
- - 插件无设置项安装即可生效
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 起点精简底栏-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.qdreaderappstore.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
-
 Package: com.custom.qdreaderappstore.donk
-Version: 1.0
+Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.qdreaderappstore.donk
 Replaces: com.custom.qdreaderappstore.donk
-Filename: ./debs/no_download/protected.deb
-Size: 80244
-MD5sum: 07e785941c39805edd8cfeb8d0793200
-SHA1: 6237302d518f259dd563ddb99031ec24668666cd
-SHA256: b864e2785da85733215b553d80defb84d69311279d4937f85b7d2cdd2c673719
+Filename: ./debs/起点优化-RootHide.deb
+Size: 111856
+MD5sum: e3bffbe648f3bde0ef8ed26751fc7878
+SHA1: ffe27ec272634461b3cb92ba9c87e4133fed7191
+SHA256: 5fe7d61c82813830132373336cc6231ec854f282979316111bdcf8d838db77c5
 Section: 软件精简
-Description: 起点读书悬浮底栏与净化插件，界面清爽，找书顺手。
- - 底栏：胶囊磨砂悬浮栏，四槽加搜索圆钮，面板逐项开关。
- - 搜索：跨页点火直接进搜索，搜索页只留搜索历史。
- - 净化：去每日导读、Ai找书、热门搜索和热搜榜。
- - 屏蔽：拦开屏广告，带越狱检测屏蔽。
- - 插件无设置项安装即可生效
+Description: 起点悬浮底栏，液态玻璃胶囊加搜索圆钮
+ - 拖动排序、滚动收起、角标照常显示。
+ - 去开屏广告，书架净化、搜索只留历史。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 起点净化-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.qdreaderappstore.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
+Name: 起点优化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.qdreaderappstore.donk.json
 
 Package: com.custom.qdreaderappstore.donk
-Version: 1.0
+Version: 2.0
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.qdreaderappstore.donk
 Replaces: com.custom.qdreaderappstore.donk
-Filename: ./debs/no_download/protected.deb
-Size: 80044
-MD5sum: 2cee91d3d1c2813aa865de53c513857b
-SHA1: ba9a5927350c00ca20e56def7c05602e4cc996f3
-SHA256: fdc462f54ab9c6a16a20e6d77c236af9bae8d7faab7796e7db9834fe2ebfcb63
+Filename: ./debs/起点优化-Rootless.deb
+Size: 111780
+MD5sum: 916867c2df578c4a3b2fbd0088ff86f7
+SHA1: 1800162bb60c73a891b71248fc80f1777e9769b1
+SHA256: 3eaa48d6fa65e9e3ef4332acf0772b23bc2681ef2ac84b01674a652098542fc3
 Section: 软件精简
-Description: 起点读书悬浮底栏与净化插件，界面清爽，找书顺手。
- - 底栏：胶囊磨砂悬浮栏，四槽加搜索圆钮，面板逐项开关。
- - 搜索：跨页点火直接进搜索，搜索页只留搜索历史。
- - 净化：去每日导读、Ai找书、热门搜索和热搜榜。
- - 屏蔽：拦开屏广告，带越狱检测屏蔽。
- - 插件无设置项安装即可生效
+Description: 起点悬浮底栏，液态玻璃胶囊加搜索圆钮
+ - 拖动排序、滚动收起、角标照常显示。
+ - 去开屏广告，书架净化、搜索只留历史。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
-Name: 起点净化-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.qdreaderappstore.donk.json
-Tag: cydia::commercial
-PaymentProvider: https://127.0.0.1/null
+Name: 起点优化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.qdreaderappstore.donk.json
 
 Package: com.custom.sileostore.donk
 Version: 2.0
@@ -2259,22 +2207,19 @@ Maintainer: donk
 Conflicts: com.custom.sileostore.donk
 Replaces: com.custom.sileostore.donk
 Filename: ./debs/Sileo悬浮底栏-RootHide.deb
-Size: 106616
-MD5sum: 0b130c2dd8e18fe676303eabb8499cc1
-SHA1: cd5982879e41ca98920e89b05295b8ff6a47d838
-SHA256: 372cb22e8f1b1c9a4c84b249f664127f4f65ff292f11d644474fe5d755be6033
+Size: 117904
+MD5sum: 194375a24106b70072410b25ac7c6c28
+SHA1: f8f9830cd994197f499e4a973160a36a39779107
+SHA256: 5dcc0801a238c94ce4b2079e8c0fcd7660a9a0a9a1b2bf33db1c35be7db1bc6a
 Section: 越狱增强
-Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。
- - 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘
- - 卡片风格：精选、新闻、软件源、软件包四页卡片化
- - 槽位定制：长按拖动排序，角标镜像与默认进入页
- - 弹窗屏蔽：拦软件源刷新报错弹窗，返回不闪烁
- - 架构指示：包列表标注 arm64e 与 arm64 色条
- - 插件无设置项安装即可生效
+Description: Sileo 悬浮液态底栏，搜索圆钮在左，官方图标灰盘、选中跟官方色。
+ - 拖动排序和透镜切页，角标照常显示。
+ - 屏蔽的更新默认藏起来，右上眼睛图标点开看。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: Sileo悬浮底栏-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/com.custom.sileostore.donk.json
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.sileostore.donk.json
 
 Package: com.custom.sileostore.donk
 Version: 2.0
@@ -2283,22 +2228,19 @@ Maintainer: donk
 Conflicts: com.custom.sileostore.donk
 Replaces: com.custom.sileostore.donk
 Filename: ./debs/Sileo悬浮底栏-Rootless.deb
-Size: 106620
-MD5sum: 93f83c5183ba0db7169bcf0a353befd7
-SHA1: a582b8bef48848236304fe7cb99011a2cfabaf18
-SHA256: d7053e3890b96ac6f10b5ead179d123dd217e299775dee4b03684d618b3da959
+Size: 117980
+MD5sum: e04840e4c433cf48bc21998d385289db
+SHA1: 6b012e01606f0f4be233f99a3dda338e893ab55f
+SHA256: f7a52204cf1473354760271fe83551cdf1a2654dc0db98a1fc3c05ccbadbc216
 Section: 越狱增强
-Description: Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。
- - 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘
- - 卡片风格：精选、新闻、软件源、软件包四页卡片化
- - 槽位定制：长按拖动排序，角标镜像与默认进入页
- - 弹窗屏蔽：拦软件源刷新报错弹窗，返回不闪烁
- - 架构指示：包列表标注 arm64e 与 arm64 色条
- - 插件无设置项安装即可生效
+Description: Sileo 悬浮液态底栏，搜索圆钮在左，官方图标灰盘、选中跟官方色。
+ - 拖动排序和透镜切页，角标照常显示。
+ - 屏蔽的更新默认藏起来，右上眼睛图标点开看。
+ - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
 Name: Sileo悬浮底栏-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/com.custom.sileostore.donk.json
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.sileostore.donk.json
 
 Package: com.custom.taobao4iphone
 Version: 1.2
@@ -6861,46 +6803,6 @@ Description: 通过控制中心快速切换当前使用的2/3/4/5G蜂窝数据�
 Author: Netskao
 Name: CCCellularRate网络切换-Rootless
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/netskao.cccellularrate-rootless.json
-
-Package: org.coolstar.sileo
-Version: 2.5.1-18
-Architecture: iphoneos-arm64e
-Maintainer: wwg151 <wwg151@users.noreply.github.com>
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Conflicts: org.coolstar.sileo
-Replaces: org.coolstar.sileo
-Filename: ./debs/Sileo增强-RootHide_2.5.1-18.deb
-Size: 3521572
-MD5sum: 18d9fcd1519a96fdd65eceb55794ea66
-SHA1: e319b40b192063a5093158ad256d99eeaf87813a
-SHA256: 474d2459748acac20a353bdcc9e592dccde98a8d568daecf27e7944001f91f7b
-Section: 越狱增强
-Description: M哥在原Sileo基础上增强一些功能
- - 可自行下载体验
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: wwg151 <wwg151@users.noreply.github.com>
-Name: Sileo增强-RootHide
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/org.coolstar.sileo.json
-
-Package: org.coolstar.sileo
-Version: 2.5.1-18
-Architecture: iphoneos-arm64
-Maintainer: wwg151 <wwg151@users.noreply.github.com>
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Conflicts: org.coolstar.sileo
-Replaces: org.coolstar.sileo
-Filename: ./debs/Sileo增强-Rootless_2.5.1-18.deb
-Size: 3488176
-MD5sum: 85c1a816f4b6e61f661f4f2a4014d1a4
-SHA1: cdc53045325856a3effc807905e8c440c3ce3c05
-SHA256: f5a47afe75cf48d65e2a5519b1249cfaa9a63a15e438383095ba39257022f77f
-Section: 越狱增强
-Description: M哥在原Sileo基础上增强一些功能
- - 可自行下载体验
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: wwg151 <wwg151@users.noreply.github.com>
-Name: Sileo增强-Rootless
-Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/rootless/org.coolstar.sileo.json
 
 Package: org.coolstar.sileo
 Version: 2.5.1-19
