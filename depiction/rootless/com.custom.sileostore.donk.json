@@ -16,7 +16,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 插件介绍\n- Sileo 悬浮底栏与页面卡片化插件，底栏显隐跟随官方栏。\n- 悬浮底栏：磨砂胶囊加搜索圆钮，图标全手绘\n- 卡片风格：精选、新闻、软件源、软件包四页卡片化\n- 槽位定制：长按拖动排序，角标镜像与默认进入页\n- 弹窗屏蔽：拦软件源刷新报错弹窗，返回不闪烁\n- 架构指示：包列表标注 arm64e 与 arm64 色条\n- 唤起手势：双指长按任意界面可以唤出插件设置\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
+          "markdown": "### 插件介绍\n- Sileo 悬浮液态底栏，搜索圆钮在左，官方图标灰盘、选中跟官方色。\n- 拖动排序和透镜切页，角标照常显示。\n- 屏蔽的更新默认藏起来，右上眼睛图标点开看。\n- 面板呼出：双指长按页面\n- 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!"
         },
         {
           "class": "DepictionHeaderView",
@@ -25,188 +25,20 @@
           "useBoldText": true,
           "useBottomMargin": false
         },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 16
-        },
-        {
-          "class": "DepictionStackView",
-          "orientation": "landscape",
-          "views": [
-            {
-              "class": "DepictionStackView",
-              "views": [
-                {
-                  "class": "DepictionLabelView",
-                  "text": "插件版本",
-                  "textColor": "#8E8E93",
-                  "fontSize": 15,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{8,0,4,0}"
-                },
-                {
-                  "class": "DepictionLabelView",
-                  "text": "2.0",
-                  "fontWeight": "bold",
-                  "fontSize": 14,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{0,0,8,0}"
-                }
-              ]
-            },
-            {
-              "class": "DepictionStackView",
-              "views": [
-                {
-                  "class": "DepictionLabelView",
-                  "text": "插件更新时间",
-                  "textColor": "#8E8E93",
-                  "fontSize": 15,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{8,0,4,0}"
-                },
-                {
-                  "class": "DepictionLabelView",
-                  "text": "2026-12-04 21:18:05",
-                  "fontWeight": "bold",
-                  "fontSize": 14,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{0,0,8,0}"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 28
-        },
-        {
-          "class": "DepictionStackView",
-          "orientation": "landscape",
-          "views": [
-            {
-              "class": "DepictionStackView",
-              "views": [
-                {
-                  "class": "DepictionLabelView",
-                  "text": "插件大小",
-                  "textColor": "#8E8E93",
-                  "fontSize": 15,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{8,0,4,0}"
-                },
-                {
-                  "class": "DepictionLabelView",
-                  "text": "104 KB",
-                  "fontWeight": "bold",
-                  "fontSize": 14,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{0,0,8,0}"
-                }
-              ]
-            },
-            {
-              "class": "DepictionStackView",
-              "views": [
-                {
-                  "class": "DepictionLabelView",
-                  "text": "插件系统兼容",
-                  "textColor": "#8E8E93",
-                  "fontSize": 15,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{8,0,4,0}"
-                },
-                {
-                  "class": "DepictionLabelView",
-                  "text": "15.4.1 ~ 16.5",
-                  "fontWeight": "bold",
-                  "fontSize": 14,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{0,0,8,0}"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 28
-        },
-        {
-          "class": "DepictionStackView",
-          "orientation": "landscape",
-          "views": [
-            {
-              "class": "DepictionStackView",
-              "views": [
-                {
-                  "class": "DepictionLabelView",
-                  "text": "下载次数",
-                  "textColor": "#8E8E93",
-                  "fontSize": 15,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{8,0,4,0}"
-                },
-                {
-                  "class": "DepictionLabelView",
-                  "text": "__DL_COUNT__",
-                  "fontWeight": "bold",
-                  "fontSize": 14,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{0,0,8,0}"
-                }
-              ]
-            },
-            {
-              "class": "DepictionStackView",
-              "views": [
-                {
-                  "class": "DepictionLabelView",
-                  "text": "上个用户下载时间",
-                  "textColor": "#8E8E93",
-                  "fontSize": 15,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{8,0,4,0}"
-                },
-                {
-                  "class": "DepictionLabelView",
-                  "text": "__DL_TIME__",
-                  "fontWeight": "bold",
-                  "fontSize": 14,
-                  "usePadding": false,
-                  "useMargins": true,
-                  "margins": "{0,0,8,0}"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 20
-        }
+        {"class":"DepictionSpacerView","spacing":16},
+        {"class":"DepictionStackView","orientation":"landscape","views":[{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"插件版本","textColor":"#8E8E93","fontSize":15,"usePadding":false,"useMargins":true,"margins":"{8,0,4,0}"},{"class":"DepictionLabelView","text":"2.0","fontWeight":"bold","fontSize":14,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]},{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"插件更新时间","textColor":"#8E8E93","fontSize":15,"usePadding":false,"useMargins":true,"margins":"{8,0,4,0}"},{"class":"DepictionLabelView","text":"2026-12-08 17:33:13","fontWeight":"bold","fontSize":14,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]}]},
+        {"class":"DepictionSpacerView","spacing":28},
+        {"class":"DepictionStackView","orientation":"landscape","views":[{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"插件大小","textColor":"#8E8E93","fontSize":15,"usePadding":false,"useMargins":true,"margins":"{8,0,4,0}"},{"class":"DepictionLabelView","text":"0.11 MB","fontWeight":"bold","fontSize":14,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]},{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"插件系统兼容","textColor":"#8E8E93","fontSize":15,"usePadding":false,"useMargins":true,"margins":"{8,0,4,0}"},{"class":"DepictionLabelView","text":"15.4.1 ~ 16.5","fontWeight":"bold","fontSize":14,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]}]},
+        {"class":"DepictionSpacerView","spacing":28},
+        {"class":"DepictionStackView","orientation":"landscape","views":[{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"下载次数","textColor":"#8E8E93","fontSize":15,"usePadding":false,"useMargins":true,"margins":"{8,0,4,0}"},{"class":"DepictionLabelView","text":"__DL_COUNT__","fontWeight":"bold","fontSize":14,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]},{"class":"DepictionStackView","views":[{"class":"DepictionLabelView","text":"上个用户下载时间","textColor":"#8E8E93","fontSize":15,"usePadding":false,"useMargins":true,"margins":"{8,0,4,0}"},{"class":"DepictionLabelView","text":"__DL_TIME__","fontWeight":"bold","fontSize":14,"usePadding":false,"useMargins":true,"margins":"{0,0,8,0}"}]}]},
+        {"class":"DepictionSpacerView","spacing":20}
       ]
     },
     {
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "### 版本 2.0\n- 初始版本"
-        }
+        {"class": "DepictionMarkdownView", "markdown": "### 版本 2.0\n- 初始发布"}
       ]
     }
   ]
