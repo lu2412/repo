@@ -2159,16 +2159,16 @@ Name: 彩云天气优化-Rootless
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.pro.donk.json
 
 Package: com.custom.qdreaderappstore.donk
-Version: 2.0
+Version: 2.1
 Architecture: iphoneos-arm64e
 Maintainer: donk
 Conflicts: com.custom.qdreaderappstore.donk
 Replaces: com.custom.qdreaderappstore.donk
 Filename: ./debs/起点优化-RootHide.deb
-Size: 111856
-MD5sum: e3bffbe648f3bde0ef8ed26751fc7878
-SHA1: ffe27ec272634461b3cb92ba9c87e4133fed7191
-SHA256: 5fe7d61c82813830132373336cc6231ec854f282979316111bdcf8d838db77c5
+Size: 111536
+MD5sum: 8fe1e90ba69bb9dabf7a017d1a58c4c0
+SHA1: c3bf4ea87f51766e8eaf04321bb1eb63e0e6c741
+SHA256: 2a2837a90d09f14fd851fbe084abfe26cecda7295a13674fa58cb7d3d5d4c1df
 Section: 软件精简
 Description: 起点悬浮底栏，液态玻璃胶囊加搜索圆钮
  - 拖动排序、滚动收起、角标照常显示。
@@ -2180,16 +2180,16 @@ Name: 起点优化-RootHide
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.qdreaderappstore.donk.json
 
 Package: com.custom.qdreaderappstore.donk
-Version: 2.0
+Version: 2.1
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.qdreaderappstore.donk
 Replaces: com.custom.qdreaderappstore.donk
 Filename: ./debs/起点优化-Rootless.deb
-Size: 111780
-MD5sum: 916867c2df578c4a3b2fbd0088ff86f7
-SHA1: 1800162bb60c73a891b71248fc80f1777e9769b1
-SHA256: 3eaa48d6fa65e9e3ef4332acf0772b23bc2681ef2ac84b01674a652098542fc3
+Size: 111408
+MD5sum: 8be4a9312b9bd016543933a776d798e3
+SHA1: a36d9ac19a58bc6ff43740c8731a5d39aaf76442
+SHA256: 161b80a4170e257874148e3b3185a9e30fa0c9b7be4b9e3c605f2694e651305e
 Section: 软件精简
 Description: 起点悬浮底栏，液态玻璃胶囊加搜索圆钮
  - 拖动排序、滚动收起、角标照常显示。
@@ -6225,6 +6225,48 @@ Description: 长按键盘任意键位置进入触控板模式。
 Author: r_plus
 Name: 键盘光标增强-RootHide
 Sileodepiction: https://raw.githubusercontent.com/liym5238/liym/refs/heads/main/depiction/roothide/jp.r-plus.anykeytrackpad.json
+
+Package: local.apelin.appstorefloatingbar
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Installed-Size: 271
+Depends: firmware (>= 16.0), mobilesubstrate
+Conflicts: local.apelin.appstorefloatingbar
+Replaces: local.apelin.appstorefloatingbar
+Filename: ./debs/App Store底栏-Rootless.deb
+Size: 27280
+MD5sum: 6690d57600cbc87e2ad372f32145a3f8
+SHA1: 7e20f6d1f832d36f344eba7e8b3b6f4d52c46603
+SHA256: b226de9fcac6be4095e81159322e2de5f45c9138406b2fe1c611b13551ea141e
+Section: 系统增强
+Description: 为App Store提供悬浮底栏选项
+ - 双指长按唤出设置界面，有风格可供选择
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: App Store底栏-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/local.apelin.appstorefloatingbar.json
+
+Package: local.apelin.appstorefloatingbar
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Installed-Size: 125
+Depends: firmware (>= 16.0), mobilesubstrate
+Conflicts: local.apelin.appstorefloatingbar
+Replaces: local.apelin.appstorefloatingbar
+Filename: ./debs/App Store底栏-RootHide.deb
+Size: 19504
+MD5sum: 8b337fffc3d6ec53cd71b1294045218d
+SHA1: 1efc484cb93d85453062f3a3485dc1d31ebae6ea
+SHA256: ad2d973d5d70b4df04f6b87d6a3fc1b08e3619f67cbbabd9370ef6b86dfce0b7
+Section: 系统增强
+Description: 为App Store提供悬浮底栏选项
+ - 双指长按唤出设置界面，有风格可供选择
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: App Store底栏-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/local.apelin.appstorefloatingbar.json
 
 Package: lym.atria
 Version: 1.4.1
