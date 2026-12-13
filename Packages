@@ -1234,6 +1234,50 @@ Author: donk
 Name: 高德净化-Rootless
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.amap.donk.json
 
+Package: com.custom.amap.donk
+Version: 2.1
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.amap.donk
+Replaces: com.custom.amap.donk
+Filename: ./debs/高德净化-Rootless_2.1.deb
+Size: 118452
+MD5sum: a128ba8c1f1c478f416841adf2730386
+SHA1: 8ca6db2f44b86a9e7828d0067ecb70ac3088035c
+SHA256: e3cf1eb9394efbf8ecab8e7a718f9421a77ef2b2c415e478a0bab2febcfe6a0f
+Section: 软件增强
+Description: 高德地图首页净化与悬浮底栏。
+ - 悬浮底栏：四种风格、液态透镜拖动、槽位排序，搜索圆钮同材质。
+ - 首页净化：去广告横幅、搜索轮转文字、路线浮窗、打车页截断。
+ - 增强设置：拦截越狱检测计数，带越狱屏蔽。
+ - 面板呼出：首页右上角「+」长按。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 高德净化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.amap.donk.json
+
+Package: com.custom.amap.donk
+Version: 2.1
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.amap.donk
+Replaces: com.custom.amap.donk
+Filename: ./debs/高德净化-RootHide_2.1.deb
+Size: 118108
+MD5sum: bc514fd0c2982eb17044b5e70b2dec6e
+SHA1: 25e9f5685dbd17758c97ac0e56e407f832d1a262
+SHA256: f3a91d308012336cea8fead608353992a5fab0ecaee0282d6b0008feeb67de12
+Section: 软件增强
+Description: 高德地图首页净化与悬浮底栏。
+ - 悬浮底栏：四种风格、液态透镜拖动、槽位排序，搜索圆钮同材质。
+ - 首页净化：去广告横幅、搜索轮转文字、路线浮窗、打车页截断。
+ - 增强设置：拦截越狱检测计数，带越狱屏蔽。
+ - 面板呼出：首页右上角「+」长按。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 高德净化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.amap.donk.json
+
 Package: com.custom.app.donk
 Version: 2.0
 Architecture: iphoneos-arm64
@@ -2552,6 +2596,48 @@ Description: 微信读书悬浮底栏，液态玻璃胶囊配搜索圆钮。
  - 直达阅读：记住上次书，冷启动直进阅读器，失败回退书架。
  - 外观：高度、整体与图标大小、玻璃浓度、磨砂白五滑杆。
  - 增强：默认进入页、震动等级、显示或隐藏原底栏。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: WX读书优化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.weread.donk.json
+
+Package: com.custom.weread.donk
+Version: 1.3
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.weread.donk
+Replaces: com.custom.weread.donk
+Filename: ./debs/WX读书优化-Rootless.deb
+Size: 100296
+MD5sum: f687f215f1b907e056277caa1437143b
+SHA1: d93618412fe556ed9e1e254463f74a52d390d73e
+SHA256: 700bc55eeea12b6c77df2b1eaae716996b3c11681d4a22226f9b99db0c700019
+Section: 软件增强
+Description: 微信读书悬浮底栏，液态玻璃加搜索圆钮。
+ - 书架选择模式自动撤下底栏，移出书架不被挡。
+ - 滚动收起、拖动排序
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: WX读书优化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.weread.donk.json
+
+Package: com.custom.weread.donk
+Version: 1.3
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.weread.donk
+Replaces: com.custom.weread.donk
+Filename: ./debs/WX读书优化-RootHide.deb
+Size: 100316
+MD5sum: 5d5a9342088e1a0e07821e0264f5b313
+SHA1: 92ae48478d474460b35f23dad6b75fd8789bdfaf
+SHA256: 9dffdb5727522ae3a0fd613b78e40941a37ffaeee4274e97df1118233ea5e951
+Section: 软件增强
+Description: 微信读书悬浮底栏，液态玻璃加搜索圆钮。
+ - 书架选择模式自动撤下底栏，移出书架不被挡。
+ - 滚动收起、拖动排序
  - 面板呼出：双指长按页面
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 Author: donk
