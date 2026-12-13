@@ -1191,60 +1191,16 @@ Name: 指南针增强-RootHide
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.crctdd.compass-hook.json
 
 Package: com.custom.amap.donk
-Version: 2.0
-Architecture: iphoneos-arm64e
-Maintainer: donk
-Conflicts: com.custom.amap.donk
-Replaces: com.custom.amap.donk
-Filename: ./debs/高德净化-RootHide_2.0.deb
-Size: 122368
-MD5sum: 6c31c4034962bbd42f21cd80d709eb8e
-SHA1: a4bd9a4bf311194c376fb2d2fa55ccc63f7c9642
-SHA256: 639e3a2d1cf123b279c36f87cbc5f1cb44092690196b41b9029d74254fbf8fb9
-Section: 软件增强
-Description: 高德地图首页净化与悬浮底栏。
- - 悬浮底栏：四种风格、液态透镜拖动、槽位排序，搜索圆钮同材质。
- - 首页净化：去广告横幅、搜索轮转文字、路线浮窗、打车页截断。
- - 增强设置：拦截越狱检测计数，带越狱屏蔽。
- - 面板呼出：首页右上角「+」长按。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 高德净化-RootHide
-Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.amap.donk.json
-
-Package: com.custom.amap.donk
-Version: 2.0
-Architecture: iphoneos-arm64
-Maintainer: donk
-Conflicts: com.custom.amap.donk
-Replaces: com.custom.amap.donk
-Filename: ./debs/高德净化-Rootless_2.0.deb
-Size: 122160
-MD5sum: 9505ce9d06cf9e77c17fbbe3859d7ce5
-SHA1: 0b19673034d30c9511a8c4730d09ec9b1668e69c
-SHA256: fac58a26c94057ea2b3e51ef0d6de92148144dfff603ed70e225dc6498952e6b
-Section: 软件增强
-Description: 高德地图首页净化与悬浮底栏。
- - 悬浮底栏：四种风格、液态透镜拖动、槽位排序，搜索圆钮同材质。
- - 首页净化：去广告横幅、搜索轮转文字、路线浮窗、打车页截断。
- - 增强设置：拦截越狱检测计数，带越狱屏蔽。
- - 面板呼出：首页右上角「+」长按。
- - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
-Author: donk
-Name: 高德净化-Rootless
-Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.amap.donk.json
-
-Package: com.custom.amap.donk
 Version: 2.1
 Architecture: iphoneos-arm64
 Maintainer: donk
 Conflicts: com.custom.amap.donk
 Replaces: com.custom.amap.donk
 Filename: ./debs/高德净化-Rootless_2.1.deb
-Size: 118452
-MD5sum: a128ba8c1f1c478f416841adf2730386
-SHA1: 8ca6db2f44b86a9e7828d0067ecb70ac3088035c
-SHA256: e3cf1eb9394efbf8ecab8e7a718f9421a77ef2b2c415e478a0bab2febcfe6a0f
+Size: 119080
+MD5sum: 3654dd6304d1d4e47891ab1dcdf72494
+SHA1: 19bb68c984075107b1180c316095805e018c66c9
+SHA256: 486e4aabc9dea97fd36a4fec8d67061bf123c7f1cc7fb212b83e42905e2d5b3e
 Section: 软件增强
 Description: 高德地图首页净化与悬浮底栏。
  - 悬浮底栏：四种风格、液态透镜拖动、槽位排序，搜索圆钮同材质。
@@ -1263,10 +1219,10 @@ Maintainer: donk
 Conflicts: com.custom.amap.donk
 Replaces: com.custom.amap.donk
 Filename: ./debs/高德净化-RootHide_2.1.deb
-Size: 118108
-MD5sum: bc514fd0c2982eb17044b5e70b2dec6e
-SHA1: 25e9f5685dbd17758c97ac0e56e407f832d1a262
-SHA256: f3a91d308012336cea8fead608353992a5fab0ecaee0282d6b0008feeb67de12
+Size: 118876
+MD5sum: 2fbfb850c6df32c8c932e0cc78efb7b4
+SHA1: e46f7149525e6def5a5fe7d47eb9314f8c7d6b88
+SHA256: 41b04af0aca89e108d32ae6cf22a6a0c1db24db1fa6c9a9c04eb3feb34cd4049
 Section: 软件增强
 Description: 高德地图首页净化与悬浮底栏。
  - 悬浮底栏：四种风格、液态透镜拖动、槽位排序，搜索圆钮同材质。
@@ -4014,6 +3970,46 @@ Size: 1559852
 MD5sum: fe42f2fcd6141dc0fd07309cc10fb312
 SHA1: 303efc595b5aaece6529a91da1a33134b4538429
 SHA256: 4ca5846d83c94d9315aa367a7dbc0924bd00be0227be238dca25d72af9ed3bc2
+Section: 越狱增强
+Description: 快捷在桌面图标上查看、预览、分享和清理OS日志
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: mlgm
+Name: iLog日志-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.mlgm.ilog.json
+
+Package: com.mlgm.ilog
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 2428
+Depends: firmware (>= 15.0)
+Conflicts: com.mlgm.ilog
+Replaces: com.mlgm.ilog
+Filename: ./debs/iLog日志-Rootless_1.3.2.deb
+Size: 1540784
+MD5sum: a580a9f05cd7d6182ba7c342bd6b73b2
+SHA1: d290b6544f13d1defcf1c3ac3b539c4d4c352ecf
+SHA256: 3e6f537ee21ab62807382f5dd0ad1068e3b91b4a7069165f3f093d2391e0241c
+Section: 越狱增强
+Description: 快捷在桌面图标上查看、预览、分享和清理OS日志
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: mlgm
+Name: iLog日志-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.mlgm.ilog.json
+
+Package: com.mlgm.ilog
+Version: 1.3.2
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 2428
+Depends: firmware (>= 15.0)
+Conflicts: com.mlgm.ilog
+Replaces: com.mlgm.ilog
+Filename: ./debs/iLog日志-RootHide_1.3.2.deb
+Size: 1540924
+MD5sum: ee278b8c0535ba76260d0b736d2012c2
+SHA1: d981f4476f1f4ff10332a85c8b67846a1b38cac1
+SHA256: d3ef4ad133a45043cbf5095e62d0b21816c39f8d7c17976bc81fd1a39aa981ec
 Section: 越狱增强
 Description: 快捷在桌面图标上查看、预览、分享和清理OS日志
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
