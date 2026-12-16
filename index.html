@@ -19,7 +19,10 @@
 .icon{width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:linear-gradient(135deg,#dbeafe,#cffafe);display:grid;place-items:center;font-size:22px}
 .meta{min-width:0;flex:1}.name{font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sub{color:var(--muted);font-size:13px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dl{background:var(--blue);color:#fff;text-decoration:none;font-weight:650;font-size:14px;padding:9px 16px;border-radius:999px;flex:0 0 auto}
+.dl{background:var(--blue);color:#fff;text-decoration:none;font-weight:650;font-size:13px;padding:8px 13px;border-radius:999px;flex:0 0 auto;white-space:nowrap}
+.dls{display:flex;flex-direction:column;gap:6px;flex:0 0 auto;text-align:center}
+.desc{color:var(--muted);font-size:13px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.icon img{width:48px;height:48px;border-radius:14px;object-fit:cover;display:block}
 .count{color:var(--muted);font-size:14px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:10px}
 @media(max-width:520px){.add{grid-template-columns:1fr 1fr 1fr;gap:8px}.add a{font-size:14px;padding:13px 4px}.hero h1{font-size:27px}}
@@ -39,10 +42,14 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px}
 <script>
 const BASE='https://repo.lidahai.dpdns.org/';
 let pkgs=[];
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function parse(t){return t.split(/\n\n+/).map(b=>{const o={};let k=null;b.split('\n').forEach(l=>{const m=l.match(/^([\w-]+):\s?(.*)$/);if(m){k=m[1];o[k]=m[2]}else if(k&&/^\s/.test(l))o[k]+=' '+l.trim()});return o}).filter(o=>o.Package&&o.Filename)}
-function render(f=''){const el=document.getElementById('list');const rows=pkgs.filter(p=>(p.Name||p.Package).toLowerCase().includes(f.toLowerCase()));
+function label(p){if(/roothide/i.test(p.Filename))return 'RootHide';if(/rootless/i.test(p.Filename))return 'Rootless';return (p.Architecture||'下载').replace('iphoneos-','')}
+function group(list){const m=new Map();for(const p of list){const name=(p.Name||p.Package).replace(/[- ]?(RootHide|Rootless)$/i,'');const key=p.Package+'|'+(p.Version||'')+'|'+name;if(!m.has(key))m.set(key,{...p,Name:name,files:[]});const g=m.get(key);if(!g.Icon&&p.Icon)g.Icon=p.Icon;if(!g.files.some(f=>f.Filename===p.Filename))g.files.push(p)}return [...m.values()]}
+function render(f=''){const el=document.getElementById('list');const q=f.trim().toLowerCase();const rows=pkgs.filter(p=>!q||[p.Name,p.Package,p.Section,p.Description,p.Author].join(' ').toLowerCase().includes(q));
 document.getElementById('count').textContent='共 '+rows.length+' 个';
-el.innerHTML=rows.length?rows.map(p=>`<div class="pkg"><div class="icon">🧩</div><div class="meta"><div class="name">${p.Name||p.Package}</div><div class="sub">${p.Version||''} · ${p.Section||''} · ${p.Architecture||''}</div></div><a class="dl" href="${BASE}${p.Filename.replace(/^\.\//,'')}">下载</a></div>`).join(''):'<p>没找到插件。</p>'}
-fetch(BASE+'Packages').then(r=>r.text()).then(t=>{pkgs=parse(t);render()}).catch(()=>{document.getElementById('count').textContent='';document.getElementById('list').innerHTML='<p>本地预览读不到 Packages，上线同域名后自动全量显示。</p>'});
+el.innerHTML=rows.length?rows.map(p=>{const desc=(p.Description||'').split(' - ')[0];const icon=p.Icon&&/^https:\/\//.test(p.Icon)?`<img src="${esc(p.Icon)}" alt="" loading="lazy" onerror="this.parentNode.textContent='🧩'">`:'🧩';
+return `<div class="pkg"><div class="icon">${icon}</div><div class="meta"><div class="name">${esc(p.Name||p.Package)}</div><div class="sub">${esc(p.Version||'')} · ${esc(p.Section||'')}</div>${desc?`<div class="desc">${esc(desc)}</div>`:''}</div><div class="dls">${p.files.map(x=>`<a class="dl" href="${BASE}${encodeURI(x.Filename.replace(/^\.\//,''))}">${esc(label(x))}</a>`).join('')}</div></div>`}).join(''):'<p>没找到插件。</p>'}
+fetch(BASE+'Packages').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{pkgs=group(parse(t));render()}).catch(()=>{document.getElementById('count').textContent='';document.getElementById('list').innerHTML='<p>本地预览读不到 Packages，上线同域名后自动全量显示。</p>'});
 document.getElementById('q').addEventListener('input',e=>render(e.target.value));
 </script></body></html>
