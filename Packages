@@ -1552,6 +1552,52 @@ Author: donk
 Name: 小红薯净化-Rootless
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.discover.donk.json
 
+Package: com.custom.discover.donk
+Version: 2.1
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Conflicts: com.custom.discover.donk
+Replaces: com.custom.discover.donk
+Filename: ./debs/小红薯净化-RootHide_2.1.deb
+Size: 148548
+MD5sum: af1bfd245b7a249bf9127619064d0da8
+SHA1: 8cd4e850800afd5c797dad987b689f9d26d72e77
+SHA256: ed2181732e479046049aa6abffb66826923c2e26ef33eca5771ccaf4b40215be
+Section: 软件增强
+Description: 小红书悬浮液态底栏，搜索在左、胶囊居中靠拢。
+ - 底栏：拖动排序、滚动收起、透镜拖动放大。
+ - 顶栏：液态玻璃，消息页搜索加号同效。
+ - 外观：模糊与不透明度实时调节全部液态。
+ - 增强：纯净模式、无水印保存、禁用点点。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 小红薯净化-RootHide
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.custom.discover.donk.json
+
+Package: com.custom.discover.donk
+Version: 2.1
+Architecture: iphoneos-arm64
+Maintainer: donk
+Conflicts: com.custom.discover.donk
+Replaces: com.custom.discover.donk
+Filename: ./debs/小红薯净化-Rootless_2.1.deb
+Size: 148448
+MD5sum: 09d1cd91a00cdf80644896a38466c2e8
+SHA1: db2db0608b3fc34231ca882aebe72bdd953e6677
+SHA256: 7c36bc80b4f183cf4a45b943c6580797180e2d7459e2c98b604f2ec250b6e6f3
+Section: 软件增强
+Description: 小红书悬浮液态底栏，搜索在左、胶囊居中靠拢。
+ - 底栏：拖动排序、滚动收起、透镜拖动放大。
+ - 顶栏：液态玻璃，消息页搜索加号同效。
+ - 外观：模糊与不透明度实时调节全部液态。
+ - 增强：纯净模式、无水印保存、禁用点点。
+ - 面板呼出：双指长按页面
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 小红薯净化-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.custom.discover.donk.json
+
 Package: com.custom.filza.donk
 Version: 1.1
 Architecture: iphoneos-arm64e
