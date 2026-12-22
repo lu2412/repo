@@ -5359,17 +5359,17 @@ Name: Filza File Manager 64-bit-RootHide
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.tigisoftware.filza64bit.json
 
 Package: com.tsangbaby.merrychristmas
-Version: 0.3.0
+Version: 0.6.0
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: com.tsangbaby.merrychristmas
 Replaces: com.tsangbaby.merrychristmas
 Filename: ./debs/3D圣诞树-RootHide.deb
-Size: 89040
-MD5sum: 66f670efa736369ee3c6b9d94ce1075a
-SHA1: 2a6b8b8ad10580e86ed6980dda2ba00f9f3acf79
-SHA256: fb0aa810aef144cb157fb3060d1bacdbc37830b3f8eaed659f25eeb1aa2ba9a0
+Size: 112520
+MD5sum: dec096dbbfbcf94e4f84143d37fbd347
+SHA1: eb20c77fa2152c9b1e493e30348deade5ab7f969
+SHA256: 220a043fb19661942ccb628309b401070a20bb29a81ca5992731010b6904b2aa
 Section: 系统增强
 Description: 插件介绍
  - 圣诞树：主屏 App 图标飞起拼成自转 3D 圣诞树，树顶星光闪耀、彩灯明灭、闪粉旋转、雪花飘落、夜空偶有烟花。
@@ -5382,6 +5382,31 @@ Description: 插件介绍
 Author: Tsangbaby
 Name: 3D圣诞树-RootHide
 Sileodepiction: https://repo.lidahai.dpdns.org/depiction/roothide/com.tsangbaby.merrychristmas.json
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.6.0
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.tsangbaby.merrychristmas
+Replaces: com.tsangbaby.merrychristmas
+Filename: ./debs/3D圣诞树-Rootless.deb
+Size: 175464
+MD5sum: ba9eddd91d18a45a703bbd40a0436b39
+SHA1: 5cf5250005234ff84189e626561df397d4879f3a
+SHA256: 31a6db2b4ce778acf527753ee70c19be6321961e19854876edc18fed450181e7
+Section: 系统增强
+Description: 插件介绍
+ - 圣诞树：主屏 App 图标飞起拼成自转 3D 圣诞树，树顶星光闪耀、彩灯明灭、闪粉旋转、雪花飘落、夜空偶有烟花。
+ - 范围：当前页、Dock 与其他页面 App 全部加入，停止后原样复位。
+ - 点亮：主屏空白处双指长按点亮圣诞树。
+ - 停止：播放中单击任意处停止并复位。
+ - 面板呼出：播放中长按打开设置面板
+ - 设置：图标数量、自转速度、彩灯多少、飘雪、烟花、壁纸压暗开关，全部即时生效、无需注销。
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: Tsangbaby
+Name: 3D圣诞树-Rootless
+Sileodepiction: https://repo.lidahai.dpdns.org/depiction/rootless/com.tsangbaby.merrychristmas.json
 
 Package: com.tweaksettings
 Version: 1.1-1
